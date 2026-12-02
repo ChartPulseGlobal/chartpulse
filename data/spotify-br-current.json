@@ -1,1806 +1,1806 @@
 {
   "source": "spotify-br",
-  "updatedAt": "2026-12-01T06:27:20.388882",
+  "updatedAt": "2026-12-02T04:00:08.563715",
   "songs": {
     "felipe e rodrigo-pã³s - ao vivo": {
       "rank": 1,
       "pts": 619,
-      "days": 209,
+      "days": 210,
       "peak": 1,
-      "peakCount": 209,
-      "totalPts": 104560,
-      "date": "2026-12-01"
+      "peakCount": 210,
+      "totalPts": 105179,
+      "date": "2026-12-02"
     },
     "joã£o gustavo e murilo-postinho de gasolina (w/ grelo )": {
       "rank": 2,
       "pts": 672,
-      "days": 817,
+      "days": 818,
       "peak": 1,
       "peakCount": 488,
-      "totalPts": 340770,
-      "date": "2026-12-01"
+      "totalPts": 341442,
+      "date": "2026-12-02"
     },
     "mc jvila-geme baixo (w/ menor mc , honaiser , dj dael , dj joão pereira , g.a , galdino )": {
       "rank": 3,
       "pts": 484,
-      "days": 225,
+      "days": 226,
       "peak": 3,
-      "peakCount": 118,
-      "totalPts": 88303,
-      "date": "2026-12-01"
+      "peakCount": 119,
+      "totalPts": 88787,
+      "date": "2026-12-02"
     },
     "felipe e rodrigo-eu me rendo - ao vivo": {
       "rank": 4,
       "pts": 444,
-      "days": 75,
+      "days": 76,
       "peak": 3,
       "peakCount": 39,
-      "totalPts": 31213,
-      "date": "2026-12-01"
+      "totalPts": 31657,
+      "date": "2026-12-02"
     },
     "nattan-aproveita que eu tã´ brigado - ao vivo (w/ zã© vaqueiro )": {
       "rank": 5,
       "pts": 585,
-      "days": 1786,
+      "days": 1787,
       "peak": 5,
-      "peakCount": 156,
-      "totalPts": 649407,
-      "date": "2026-12-01"
+      "peakCount": 157,
+      "totalPts": 649992,
+      "date": "2026-12-02"
     },
     "hugo & guilherme-flash (minha mente) ð (w/ zã© vaqueiro )": {
       "rank": 6,
       "pts": 469,
-      "days": 175,
+      "days": 176,
       "peak": 3,
       "peakCount": 88,
-      "totalPts": 72335,
-      "date": "2026-12-01"
+      "totalPts": 72804,
+      "date": "2026-12-02"
     },
     "netto brito-mega hair - ao vivo (w/ luan pereira )": {
       "rank": 7,
       "pts": 471,
-      "days": 303,
+      "days": 304,
       "peak": 3,
       "peakCount": 135,
-      "totalPts": 120241,
-      "date": "2026-12-01"
+      "totalPts": 120712,
+      "date": "2026-12-02"
     },
     "dg e batidã£o stronda-resenha 011 (w/ mc livinho , mc lele jp , mc jvila , dlima7 , davi motta , iguzin , mc davi , mc don juan , gaab , mc dricka , mc mari )": {
       "rank": 8,
       "pts": 390,
-      "days": 7,
+      "days": 8,
       "peak": 8,
-      "peakCount": 7,
-      "totalPts": 2445,
-      "date": "2026-12-01"
+      "peakCount": 8,
+      "totalPts": 2835,
+      "date": "2026-12-02"
     },
     "danilo e davi-eu nã£o sou terapia - ao vivo": {
       "rank": 9,
       "pts": 548,
-      "days": 1606,
+      "days": 1607,
       "peak": 8,
       "peakCount": 177,
-      "totalPts": 573216,
-      "date": "2026-12-01"
+      "totalPts": 573764,
+      "date": "2026-12-02"
     },
     "hugo & guilherme-flash - ao vivo": {
       "rank": 10,
       "pts": 512,
-      "days": 447,
+      "days": 448,
       "peak": 3,
       "peakCount": 126,
-      "totalPts": 177864,
-      "date": "2026-12-01"
+      "totalPts": 178376,
+      "date": "2026-12-02"
     },
     "zã© neto & cristiano-cadeira cativa - ao vivo": {
       "rank": 11,
       "pts": 744,
-      "days": 1786,
+      "days": 1787,
       "peak": 1,
       "peakCount": 279,
-      "totalPts": 995571,
-      "date": "2026-12-01"
+      "totalPts": 996315,
+      "date": "2026-12-02"
     },
     "mc jvila-puxa o lanã§a (w/ kayblack , veigh , vulgo fk , honaiser , nagalli , stick , toledo )": {
       "rank": 12,
       "pts": 493,
-      "days": 409,
+      "days": 410,
       "peak": 4,
       "peakCount": 51,
-      "totalPts": 172619,
-      "date": "2026-12-01"
+      "totalPts": 173112,
+      "date": "2026-12-02"
     },
     "dg e batidã£o stronda-resenha dos amigos 2.0 ( especial ) (w/ iguzin , dlima7 , bernardo gomes , ana liz , sofia reis , davi motta , camila miranda )": {
       "rank": 13,
       "pts": 387,
-      "days": 40,
+      "days": 41,
       "peak": 13,
-      "peakCount": 34,
-      "totalPts": 11387,
-      "date": "2026-12-01"
+      "peakCount": 35,
+      "totalPts": 11774,
+      "date": "2026-12-02"
     },
     "jeninho-peã£o todo tatuado (w/ mariana fagundes )": {
       "rank": 14,
       "pts": 743,
-      "days": 1786,
+      "days": 1787,
       "peak": 1,
       "peakCount": 437,
-      "totalPts": 1030036,
-      "date": "2026-12-01"
+      "totalPts": 1030779,
+      "date": "2026-12-02"
     },
     "felipe e rodrigo-ignora (ao vivo)": {
       "rank": 15,
       "pts": 784,
-      "days": 1786,
+      "days": 1787,
       "peak": 6,
       "peakCount": 105,
-      "totalPts": 1144909,
-      "date": "2026-12-01"
+      "totalPts": 1145693,
+      "date": "2026-12-02"
     },
     "mc leozinho zs-ta pedindo toma (w/ mc murilo mt , mc dr , dj jhow beats , mc rn do capã£o , mc pelourinho )": {
       "rank": 16,
       "pts": 565,
-      "days": 933,
+      "days": 934,
       "peak": 2,
       "peakCount": 405,
-      "totalPts": 412178,
-      "date": "2026-12-01"
+      "totalPts": 412743,
+      "date": "2026-12-02"
     },
     "zã© neto & cristiano-oi, tudo bem? - ao vivo": {
       "rank": 17,
       "pts": 533,
-      "days": 933,
+      "days": 934,
       "peak": 8,
       "peakCount": 150,
-      "totalPts": 385841,
-      "date": "2026-12-01"
+      "totalPts": 386374,
+      "date": "2026-12-02"
     },
     "tokiodk-desfile bãlico (w/ pietro zucaratto )": {
       "rank": 18,
       "pts": 388,
-      "days": 58,
+      "days": 59,
       "peak": 5,
       "peakCount": 32,
-      "totalPts": 18971,
-      "date": "2026-12-01"
+      "totalPts": 19359,
+      "date": "2026-12-02"
     },
     "felipe e rodrigo-fala pra sua saudade - ao vivo": {
       "rank": 19,
       "pts": 398,
-      "days": 75,
+      "days": 76,
       "peak": 4,
       "peakCount": 19,
-      "totalPts": 28921,
-      "date": "2026-12-01"
+      "totalPts": 29319,
+      "date": "2026-12-02"
     },
     "countrybeat-um peã£o desse (w/ mari fernandez )": {
       "rank": 20,
       "pts": 510,
-      "days": 817,
+      "days": 818,
       "peak": 5,
       "peakCount": 340,
-      "totalPts": 323481,
-      "date": "2026-12-01"
+      "totalPts": 323991,
+      "date": "2026-12-02"
     },
     "zã© felipe-ai bebãª (w/ felipe amorim )": {
       "rank": 21,
       "pts": 372,
-      "days": 18,
+      "days": 19,
       "peak": 14,
       "peakCount": 5,
-      "totalPts": 6583,
-      "date": "2026-12-01"
+      "totalPts": 6955,
+      "date": "2026-12-02"
     },
     "mc gp-nada pra fazer (casa das p*) (w/ mc meno k , mc ig , brenninho vj , aaron modesto , dj glenner , dj menor pr , dj daltin no beat , mc jvila , mc ryan sp , mc dena , mc negã£o original , vulgo fk )": {
       "rank": 22,
       "pts": 396,
-      "days": 163,
+      "days": 164,
       "peak": 14,
       "peakCount": 67,
-      "totalPts": 47898,
-      "date": "2026-12-01"
+      "totalPts": 48294,
+      "date": "2026-12-02"
     },
     "guilherme & benuto-eu duvido - ao vivo (w/ panda )": {
       "rank": 23,
       "pts": 575,
-      "days": 1786,
+      "days": 1787,
       "peak": 14,
       "peakCount": 171,
-      "totalPts": 808585,
-      "date": "2026-12-01"
+      "totalPts": 809160,
+      "date": "2026-12-02"
     },
     "panda-eu te seguro - ao vivo (w/ mj records )": {
       "rank": 24,
       "pts": 1082,
-      "days": 1786,
+      "days": 1787,
       "peak": 1,
       "peakCount": 453,
-      "totalPts": 1719246,
-      "date": "2026-12-01"
+      "totalPts": 1720328,
+      "date": "2026-12-02"
     },
     "mc jvila-exagerado (w/ mc meno k , mc rodrigo do cn , dj glenner )": {
       "rank": 25,
       "pts": 517,
-      "days": 1239,
+      "days": 1240,
       "peak": 5,
       "peakCount": 411,
-      "totalPts": 500416,
-      "date": "2026-12-01"
+      "totalPts": 500933,
+      "date": "2026-12-02"
     },
     "felipe e rodrigo-dois gumes (ao vivo)": {
       "rank": 26,
       "pts": 526,
-      "days": 1786,
+      "days": 1787,
       "peak": 16,
       "peakCount": 221,
-      "totalPts": 680863,
-      "date": "2026-12-01"
+      "totalPts": 681389,
+      "date": "2026-12-02"
     },
     "oldilla-cuida do pet (w/ mc iguinho ct , mc willian , aaron modesto , mc negã£o original , du'l , dj aladin gdb )": {
       "rank": 27,
       "pts": 659,
-      "days": 1461,
+      "days": 1462,
       "peak": 1,
       "peakCount": 859,
-      "totalPts": 765836,
-      "date": "2026-12-01"
+      "totalPts": 766495,
+      "date": "2026-12-02"
     },
     "henrique & juliano-ãltima saudade (ao vivo)": {
       "rank": 28,
       "pts": 560,
-      "days": 1786,
+      "days": 1787,
       "peak": 14,
       "peakCount": 68,
-      "totalPts": 811394,
-      "date": "2026-12-01"
+      "totalPts": 811954,
+      "date": "2026-12-02"
     },
     "mc jacareì-pau pra toda obra (w/ mc ryan sp , mc lele jp , mc ig )": {
       "rank": 29,
       "pts": 579,
-      "days": 1302,
+      "days": 1303,
       "peak": 1,
       "peakCount": 99,
-      "totalPts": 638442,
-      "date": "2026-12-01"
+      "totalPts": 639021,
+      "date": "2026-12-02"
     },
     "jãºnior e cã©zar-cheiro de culpado - ao vivo": {
       "rank": 30,
       "pts": 705,
-      "days": 1786,
+      "days": 1787,
       "peak": 3,
       "peakCount": 100,
-      "totalPts": 1095292,
-      "date": "2026-12-01"
+      "totalPts": 1095997,
+      "date": "2026-12-02"
     },
     "murilo huff-sã³ com ela - ao vivo (w/ matheus fernandes )": {
       "rank": 31,
       "pts": 527,
-      "days": 1325,
+      "days": 1326,
       "peak": 6,
       "peakCount": 188,
-      "totalPts": 594029,
-      "date": "2026-12-01"
+      "totalPts": 594556,
+      "date": "2026-12-02"
     },
     "dj biel do furduncinho-mentira ou verdade (w/ mc jvila )": {
       "rank": 32,
       "pts": 411,
-      "days": 213,
+      "days": 214,
       "peak": 13,
       "peakCount": 36,
-      "totalPts": 83542,
-      "date": "2026-12-01"
+      "totalPts": 83953,
+      "date": "2026-12-02"
     },
     "countrybeat-pegada bruta (w/ mariana fagundes )": {
       "rank": 33,
       "pts": 383,
-      "days": 234,
+      "days": 235,
       "peak": 30,
       "peakCount": 92,
-      "totalPts": 78184,
-      "date": "2026-12-01"
+      "totalPts": 78567,
+      "date": "2026-12-02"
     },
     "luan santana-olha a moral - ao vivo": {
       "rank": 34,
       "pts": 348,
-      "days": 54,
+      "days": 55,
       "peak": 32,
       "peakCount": 15,
-      "totalPts": 16838,
-      "date": "2026-12-01"
+      "totalPts": 17186,
+      "date": "2026-12-02"
     },
     "zã© neto & cristiano-plano c - ao vivo": {
       "rank": 35,
       "pts": 403,
-      "days": 397,
+      "days": 398,
       "peak": 18,
       "peakCount": 66,
-      "totalPts": 132295,
-      "date": "2026-12-01"
+      "totalPts": 132698,
+      "date": "2026-12-02"
     },
     "mc lele jp-famoso ãmã£ | o poderoso chatã£o (w/ mc poze do rodo , mc leozinho zs , dj gordinho da vf )": {
       "rank": 36,
       "pts": 665,
-      "days": 1786,
+      "days": 1787,
       "peak": 2,
       "peakCount": 64,
-      "totalPts": 1051598,
-      "date": "2026-12-01"
+      "totalPts": 1052263,
+      "date": "2026-12-02"
     },
     "pedro e benicio-lembranã§a boa": {
       "rank": 37,
       "pts": 466,
-      "days": 1124,
+      "days": 1125,
       "peak": 17,
       "peakCount": 215,
-      "totalPts": 399446,
-      "date": "2026-12-01"
+      "totalPts": 399912,
+      "date": "2026-12-02"
     },
     "mc vn cria-ritmo era uma vez (fantasy) (w/ mc bf , dj oreia 074 , fortuna music group )": {
       "rank": 38,
       "pts": 367,
-      "days": 156,
+      "days": 157,
       "peak": 15,
       "peakCount": 37,
-      "totalPts": 55788,
-      "date": "2026-12-01"
+      "totalPts": 56155,
+      "date": "2026-12-02"
     },
     "mari fernandez-telefone sem fio - ao vivo": {
       "rank": 39,
       "pts": 406,
-      "days": 293,
+      "days": 294,
       "peak": 15,
       "peakCount": 74,
-      "totalPts": 110414,
-      "date": "2026-12-01"
+      "totalPts": 110820,
+      "date": "2026-12-02"
     },
     "dg e batidã£o stronda-resenha dos amigos 3.0 ( especial ) (w/ iguzin , dlima7 , bernardo gomes , davi motta , du love , ana liz , sofia reis )": {
       "rank": 40,
       "pts": 326,
-      "days": 18,
+      "days": 19,
       "peak": 40,
-      "peakCount": 18,
-      "totalPts": 3433,
-      "date": "2026-12-01"
+      "peakCount": 19,
+      "totalPts": 3759,
+      "date": "2026-12-02"
     },
     "dj andreoli-menos foco mais ansiedade (ce ta nervosa) (w/ mc jacareì , mc ryan sp , mc luuky , mc lele jp , zanolini )": {
       "rank": 41,
       "pts": 505,
-      "days": 1461,
+      "days": 1462,
       "peak": 8,
       "peakCount": 202,
-      "totalPts": 634726,
-      "date": "2026-12-01"
+      "totalPts": 635231,
+      "date": "2026-12-02"
     },
     "wesley safadã£o-displicente - ao vivo (w/ rey vaqueiro )": {
       "rank": 42,
       "pts": 443,
-      "days": 1593,
+      "days": 1594,
       "peak": 24,
       "peakCount": 118,
-      "totalPts": 526986,
-      "date": "2026-12-01"
+      "totalPts": 527429,
+      "date": "2026-12-02"
     },
     "danilo e davi-mulher nunca foi pra menino - ao vivo": {
       "rank": 43,
       "pts": 393,
-      "days": 899,
+      "days": 900,
       "peak": 25,
       "peakCount": 69,
-      "totalPts": 254624,
-      "date": "2026-12-01"
+      "totalPts": 255017,
+      "date": "2026-12-02"
     },
     "mc ig-contagem regressiva 2 (w/ mc ryan sp , menã³ prodã­gio , mc meno k , dj tc , mc jvila , muc4 , mc lele jp )": {
       "rank": 44,
       "pts": 341,
-      "days": 181,
+      "days": 182,
       "peak": 37,
       "peakCount": 67,
-      "totalPts": 37307,
-      "date": "2026-12-01"
+      "totalPts": 37648,
+      "date": "2026-12-02"
     },
     "panda-baqueado - ao vivo (w/ ãcaro e gilmar , mj records )": {
       "rank": 45,
       "pts": 878,
-      "days": 1786,
+      "days": 1787,
       "peak": 21,
       "peakCount": 49,
-      "totalPts": 1455411,
-      "date": "2026-12-01"
+      "totalPts": 1456289,
+      "date": "2026-12-02"
     },
     "zezã© di camargo & luciano-irmã£o da lua, amigo das estrelas": {
       "rank": 46,
       "pts": 450,
-      "days": 1506,
+      "days": 1507,
       "peak": 11,
       "peakCount": 123,
-      "totalPts": 536074,
-      "date": "2026-12-01"
+      "totalPts": 536524,
+      "date": "2026-12-02"
     },
     "dj oreia-diã¡rio de um cafajeste (w/ mc lele jp , mc meno k , mc ryan sp , mc tuto , mc negã£o original )": {
       "rank": 47,
       "pts": 800,
-      "days": 1786,
+      "days": 1787,
       "peak": 1,
       "peakCount": 151,
-      "totalPts": 1365421,
-      "date": "2026-12-01"
+      "totalPts": 1366221,
+      "date": "2026-12-02"
     },
     "grupo menos ã mais-p do pecado - ao vivo (w/ simone mendes )": {
       "rank": 48,
       "pts": 1289,
-      "days": 1786,
+      "days": 1787,
       "peak": 7,
       "peakCount": 55,
-      "totalPts": 2282802,
-      "date": "2026-12-01"
+      "totalPts": 2284091,
+      "date": "2026-12-02"
     },
     "felipe e rodrigo-cuidar de mim - ao vivo": {
       "rank": 49,
       "pts": 321,
-      "days": 75,
+      "days": 76,
       "peak": 40,
       "peakCount": 13,
-      "totalPts": 21972,
-      "date": "2026-12-01"
+      "totalPts": 22293,
+      "date": "2026-12-02"
     },
     "jorge & mateus-primavera": {
       "rank": 50,
       "pts": 333,
-      "days": 135,
+      "days": 136,
       "peak": 20,
       "peakCount": 36,
-      "totalPts": 44422,
-      "date": "2026-12-01"
+      "totalPts": 44755,
+      "date": "2026-12-02"
     },
     "mc jacareì-carnã­voro (w/ mc lele jp , mc negã£o original , dj japa nk )": {
       "rank": 51,
       "pts": 687,
-      "days": 1786,
+      "days": 1787,
       "peak": 7,
       "peakCount": 117,
-      "totalPts": 1161446,
-      "date": "2026-12-01"
+      "totalPts": 1162133,
+      "date": "2026-12-02"
     },
     "mc iguinho ct-grwm (w/ dj aladin gdb , mc willian , mc luuky , mc gp , du'l )": {
       "rank": 52,
       "pts": 402,
-      "days": 595,
+      "days": 596,
       "peak": 10,
       "peakCount": 158,
-      "totalPts": 229597,
-      "date": "2026-12-01"
+      "totalPts": 229999,
+      "date": "2026-12-02"
     },
     "vitinho imperador-eu me apaixonei": {
       "rank": 53,
       "pts": 869,
-      "days": 1786,
+      "days": 1787,
       "peak": 13,
       "peakCount": 49,
-      "totalPts": 1500084,
-      "date": "2026-12-01"
+      "totalPts": 1500953,
+      "date": "2026-12-02"
     },
     "kaique e felipe-imagina se me odiasse - ao vivo": {
       "rank": 54,
       "pts": 336,
-      "days": 345,
+      "days": 346,
       "peak": 50,
       "peakCount": 44,
-      "totalPts": 74270,
-      "date": "2026-12-01"
+      "totalPts": 74606,
+      "date": "2026-12-02"
     },
     "joã£o gustavo e murilo-nem balancei (w/ panda )": {
       "rank": 55,
       "pts": 335,
-      "days": 209,
+      "days": 210,
       "peak": 28,
       "peakCount": 61,
-      "totalPts": 70850,
-      "date": "2026-12-01"
+      "totalPts": 71185,
+      "date": "2026-12-02"
     },
     "diego & victor hugo-tubarãµes - ao vivo": {
       "rank": 56,
       "pts": 1221,
-      "days": 1786,
+      "days": 1787,
       "peak": 18,
       "peakCount": 56,
-      "totalPts": 2162414,
-      "date": "2026-12-01"
+      "totalPts": 2163635,
+      "date": "2026-12-02"
     },
     "turma do pagode-bebe e vem me procurar / quem ama sente saudade (ao vivo) (w/ grupo menos ã mais )": {
       "rank": 57,
       "pts": 808,
-      "days": 1786,
+      "days": 1787,
       "peak": 51,
       "peakCount": 53,
-      "totalPts": 1209454,
-      "date": "2026-12-01"
+      "totalPts": 1210262,
+      "date": "2026-12-02"
     },
     "iguzin-oh galega da porra | meu vã­cio ã© galega (w/ dlima7 )": {
       "rank": 58,
       "pts": 288,
-      "days": 10,
+      "days": 11,
       "peak": 58,
-      "peakCount": 10,
-      "totalPts": 1797,
-      "date": "2026-12-01"
+      "peakCount": 11,
+      "totalPts": 2085,
+      "date": "2026-12-02"
     },
     "kaique e felipe-role perfeito - ao vivo (w/ countrybeat )": {
       "rank": 59,
       "pts": 351,
-      "days": 534,
+      "days": 535,
       "peak": 49,
       "peakCount": 83,
-      "totalPts": 139201,
-      "date": "2026-12-01"
+      "totalPts": 139552,
+      "date": "2026-12-02"
     },
     "danilo e davi-nã£o mexe nas minhas gavetas - ao vivo": {
       "rank": 60,
       "pts": 543,
-      "days": 1786,
+      "days": 1787,
       "peak": 8,
       "peakCount": 118,
-      "totalPts": 914073,
-      "date": "2026-12-01"
+      "totalPts": 914616,
+      "date": "2026-12-02"
     },
     "mc ryan sp-set boca 09 (w/ mc meno k , mc gp , dj daltin no beat , mc jvila , mc lele jp , mc leozin , mc bruninho da praia , dj glenner )": {
       "rank": 61,
       "pts": 358,
-      "days": 493,
+      "days": 494,
       "peak": 21,
       "peakCount": 103,
-      "totalPts": 169573,
-      "date": "2026-12-01"
+      "totalPts": 169931,
+      "date": "2026-12-02"
     },
     "henry freitas-me fala qual necessidade - ao vivo": {
       "rank": 62,
       "pts": 475,
-      "days": 1786,
+      "days": 1787,
       "peak": 12,
       "peakCount": 180,
-      "totalPts": 740604,
-      "date": "2026-12-01"
+      "totalPts": 741079,
+      "date": "2026-12-02"
     },
     "zã© vaqueiro-traidor (w/ paula fernandes )": {
       "rank": 63,
       "pts": 316,
-      "days": 270,
+      "days": 271,
       "peak": 45,
       "peakCount": 72,
-      "totalPts": 73584,
-      "date": "2026-12-01"
+      "totalPts": 73900,
+      "date": "2026-12-02"
     },
     "mc neguinho do morro-quando eu tomo gin de 10 (w/ mc nina , mitos entretenimento )": {
       "rank": 64,
       "pts": 381,
-      "days": 1151,
+      "days": 1152,
       "peak": 22,
       "peakCount": 291,
-      "totalPts": 392222,
-      "date": "2026-12-01"
+      "totalPts": 392603,
+      "date": "2026-12-02"
     },
     "dj japa nk-posso atã© nã£o te dar flores (w/ mc meno k , mc ryan sp , mc jacareì , dj davi dogdog )": {
       "rank": 65,
       "pts": 1119,
-      "days": 1786,
+      "days": 1787,
       "peak": 10,
       "peakCount": 17,
-      "totalPts": 2040685,
-      "date": "2026-12-01"
+      "totalPts": 2041804,
+      "date": "2026-12-02"
     },
     "dg e batidã£o stronda-resenha dos amigos 1.0 ( especial ) (w/ iguzin , dlima7 , bernardo gomes , davi motta , sofia reis , ana liz )": {
       "rank": 66,
       "pts": 273,
-      "days": 13,
+      "days": 14,
       "peak": 66,
-      "peakCount": 13,
-      "totalPts": 2145,
-      "date": "2026-12-01"
+      "peakCount": 14,
+      "totalPts": 2418,
+      "date": "2026-12-02"
     },
     "henrique & juliano-saudade de quem eu sou (ao vivo)": {
       "rank": 67,
       "pts": 406,
-      "days": 1786,
+      "days": 1787,
       "peak": 42,
       "peakCount": 66,
-      "totalPts": 593809,
-      "date": "2026-12-01"
+      "totalPts": 594215,
+      "date": "2026-12-02"
     },
     "diego & victor hugo-moã§a pra casar - ao vivo": {
       "rank": 68,
       "pts": 349,
-      "days": 328,
+      "days": 329,
       "peak": 30,
       "peakCount": 67,
-      "totalPts": 100894,
-      "date": "2026-12-01"
+      "totalPts": 101243,
+      "date": "2026-12-02"
     },
     "grupo menos ã mais-coraã§ã£o partido (corazã³n partã­o) - ao vivo": {
       "rank": 69,
       "pts": 1254,
-      "days": 1786,
+      "days": 1787,
       "peak": 30,
       "peakCount": 64,
-      "totalPts": 2163348,
-      "date": "2026-12-01"
+      "totalPts": 2164602,
+      "date": "2026-12-02"
     },
     "george henrique & rodrigo-uma galera chora - ao vivo (w/ zã© neto & cristiano )": {
       "rank": 70,
       "pts": 291,
-      "days": 175,
+      "days": 176,
       "peak": 42,
       "peakCount": 36,
-      "totalPts": 48370,
-      "date": "2026-12-01"
+      "totalPts": 48661,
+      "date": "2026-12-02"
     },
     "murilo huff-saudade estranha - du nada - ao vivo": {
       "rank": 71,
       "pts": 339,
-      "days": 438,
+      "days": 439,
       "peak": 13,
       "peakCount": 10,
-      "totalPts": 163348,
-      "date": "2026-12-01"
+      "totalPts": 163687,
+      "date": "2026-12-02"
     },
     "danilo e davi-apaga apaga apaga - ao vivo": {
       "rank": 72,
       "pts": 1055,
-      "days": 1786,
+      "days": 1787,
       "peak": 12,
       "peakCount": 42,
-      "totalPts": 1943054,
-      "date": "2026-12-01"
+      "totalPts": 1944109,
+      "date": "2026-12-02"
     },
     "deu bã£o-exigente (w/ luan pereira , bison e comassetto )": {
       "rank": 73,
       "pts": 275,
-      "days": 82,
+      "days": 83,
       "peak": 33,
       "peakCount": 35,
-      "totalPts": 24659,
-      "date": "2026-12-01"
+      "totalPts": 24934,
+      "date": "2026-12-02"
     },
     "marã­lia mendonã§a-foi por conveniãªncia": {
       "rank": 74,
       "pts": 442,
-      "days": 1786,
+      "days": 1787,
       "peak": 15,
       "peakCount": 76,
-      "totalPts": 741551,
-      "date": "2026-12-01"
+      "totalPts": 741993,
+      "date": "2026-12-02"
     },
     "pedro e benicio-os cara mexe (w/ diego & victor hugo )": {
       "rank": 75,
       "pts": 273,
-      "days": 111,
+      "days": 112,
       "peak": 51,
       "peakCount": 67,
-      "totalPts": 26622,
-      "date": "2026-12-01"
+      "totalPts": 26895,
+      "date": "2026-12-02"
     },
     "henrique & juliano-seja ex (ao vivo)": {
       "rank": 76,
       "pts": 389,
-      "days": 1786,
+      "days": 1787,
       "peak": 41,
       "peakCount": 45,
-      "totalPts": 605422,
-      "date": "2026-12-01"
+      "totalPts": 605811,
+      "date": "2026-12-02"
     },
     "matheus vargas-desocupa (w/ cleber & cauan )": {
       "rank": 77,
       "pts": 480,
-      "days": 288,
+      "days": 289,
       "peak": 60,
       "peakCount": 52,
-      "totalPts": 114922,
-      "date": "2026-12-01"
+      "totalPts": 115402,
+      "date": "2026-12-02"
     },
     "matheus & kauan-meu silãªncio - ao vivo (w/ simone mendes )": {
       "rank": 78,
       "pts": 387,
-      "days": 1606,
+      "days": 1607,
       "peak": 23,
       "peakCount": 156,
-      "totalPts": 558682,
-      "date": "2026-12-01"
+      "totalPts": 559069,
+      "date": "2026-12-02"
     },
     "ãcaro e gilmar-imagina vocãª": {
       "rank": 79,
       "pts": 315,
-      "days": 397,
+      "days": 398,
       "peak": 20,
       "peakCount": 68,
-      "totalPts": 135423,
-      "date": "2026-12-01"
+      "totalPts": 135738,
+      "date": "2026-12-02"
     },
     "2zdinizz-beatriz (w/ leborato , hhr )": {
       "rank": 80,
       "pts": 468,
-      "days": 1786,
+      "days": 1787,
       "peak": 12,
       "peakCount": 92,
-      "totalPts": 822719,
-      "date": "2026-12-01"
+      "totalPts": 823187,
+      "date": "2026-12-02"
     },
     "ferrugem-arrependidaã§o": {
       "rank": 81,
       "pts": 419,
-      "days": 1786,
+      "days": 1787,
       "peak": 22,
       "peakCount": 1,
-      "totalPts": 707477,
-      "date": "2026-12-01"
+      "totalPts": 707896,
+      "date": "2026-12-02"
     },
     "mc jacareì-ã ruim ver os outros vivendo (ex ã ex) (w/ mc ig , mc tuto )": {
       "rank": 82,
       "pts": 275,
-      "days": 282,
+      "days": 283,
       "peak": 59,
       "peakCount": 68,
-      "totalPts": 58624,
-      "date": "2026-12-01"
+      "totalPts": 58899,
+      "date": "2026-12-02"
     },
     "henrique & juliano-atã© vocãª voltar": {
       "rank": 83,
       "pts": 525,
-      "days": 1786,
+      "days": 1787,
       "peak": 39,
       "peakCount": 68,
-      "totalPts": 883390,
-      "date": "2026-12-01"
+      "totalPts": 883915,
+      "date": "2026-12-02"
     },
     "pedro sampaio-bate coxa (w/ mc iguinho ct , gordinho bolado , mc marsha )": {
       "rank": 84,
       "pts": 236,
-      "days": 7,
+      "days": 8,
       "peak": 67,
       "peakCount": 3,
-      "totalPts": 1676,
-      "date": "2026-12-01"
+      "totalPts": 1912,
+      "date": "2026-12-02"
     },
     "legiã£o urbana-tempo perdido": {
       "rank": 85,
       "pts": 667,
-      "days": 1786,
+      "days": 1787,
       "peak": 40,
       "peakCount": 100,
-      "totalPts": 1080610,
-      "date": "2026-12-01"
+      "totalPts": 1081277,
+      "date": "2026-12-02"
     },
     "hugo & guilherme-no peito do cara - ao vivo": {
       "rank": 86,
       "pts": 243,
-      "days": 66,
+      "days": 67,
       "peak": 42,
       "peakCount": 24,
-      "totalPts": 16194,
-      "date": "2026-12-01"
+      "totalPts": 16437,
+      "date": "2026-12-02"
     },
     "kamisa 10-5 letras - ao vivo": {
       "rank": 87,
       "pts": 264,
-      "days": 249,
+      "days": 250,
       "peak": 57,
       "peakCount": 45,
-      "totalPts": 47841,
-      "date": "2026-12-01"
+      "totalPts": 48105,
+      "date": "2026-12-02"
     },
     "panda-calcinha de renda - ao vivo (w/ gusttavo lima , mj records )": {
       "rank": 88,
       "pts": 449,
-      "days": 13,
+      "days": 14,
       "peak": 87,
       "peakCount": 12,
-      "totalPts": 4976,
-      "date": "2026-12-01"
+      "totalPts": 5425,
+      "date": "2026-12-02"
     },
     "rincon-nã£o ã© pressa, ã© pressã£o (w/ ana castela , dj boss )": {
       "rank": 89,
       "pts": 304,
-      "days": 556,
+      "days": 557,
       "peak": 8,
       "peakCount": 133,
-      "totalPts": 187437,
-      "date": "2026-12-01"
+      "totalPts": 187741,
+      "date": "2026-12-02"
     },
     "mc negã£o original-vou pela madrugada (w/ mc jvila , mc willian , dj japa nk , mc meno k , dj guh mix )": {
       "rank": 90,
       "pts": 535,
-      "days": 229,
+      "days": 230,
       "peak": 73,
       "peakCount": 31,
-      "totalPts": 109294,
-      "date": "2026-12-01"
+      "totalPts": 109829,
+      "date": "2026-12-02"
     },
     "luan pereira-hollywood - ao vivo (w/ heitor santos )": {
       "rank": 91,
       "pts": 224,
-      "days": 27,
+      "days": 28,
       "peak": 91,
-      "peakCount": 16,
-      "totalPts": 3512,
-      "date": "2026-12-01"
+      "peakCount": 17,
+      "totalPts": 3736,
+      "date": "2026-12-02"
     },
     "mc ig-mente barulhenta (w/ mc lele jp , dj oreia , dj noiskita )": {
       "rank": 92,
       "pts": 401,
-      "days": 1730,
+      "days": 1731,
       "peak": 9,
       "peakCount": 335,
-      "totalPts": 717730,
-      "date": "2026-12-01"
+      "totalPts": 718131,
+      "date": "2026-12-02"
     },
     "lucas & higor-flash - ao vivo": {
       "rank": 93,
       "pts": 290,
-      "days": 859,
+      "days": 860,
       "peak": 13,
       "peakCount": 228,
-      "totalPts": 222877,
-      "date": "2026-12-01"
+      "totalPts": 223167,
+      "date": "2026-12-02"
     },
     "heitor santos-noite fracassada": {
       "rank": 94,
       "pts": 274,
-      "days": 579,
+      "days": 580,
       "peak": 35,
       "peakCount": 169,
-      "totalPts": 150861,
-      "date": "2026-12-01"
+      "totalPts": 151135,
+      "date": "2026-12-02"
     },
     "mc ryan sp-bandoleira (w/ nego trufa , dj glenner , dj daltin no beat , mc meno k , mc lele jp , mc jvila )": {
       "rank": 95,
       "pts": 246,
-      "days": 181,
+      "days": 182,
       "peak": 23,
       "peakCount": 31,
-      "totalPts": 55262,
-      "date": "2026-12-01"
+      "totalPts": 55508,
+      "date": "2026-12-02"
     },
     "henrique & juliano-amor dos outros (ao vivo)": {
       "rank": 96,
       "pts": 309,
-      "days": 1472,
+      "days": 1473,
       "peak": 57,
       "peakCount": 86,
-      "totalPts": 384079,
-      "date": "2026-12-01"
+      "totalPts": 384388,
+      "date": "2026-12-02"
     },
     "felipe e rodrigo-caos de alguã©m (ao vivo)": {
       "rank": 97,
       "pts": 301,
-      "days": 249,
+      "days": 250,
       "peak": 57,
       "peakCount": 63,
-      "totalPts": 68011,
-      "date": "2026-12-01"
+      "totalPts": 68312,
+      "date": "2026-12-02"
     },
     "1kilo-deixe me ir - acãºstico": {
       "rank": 98,
       "pts": 747,
-      "days": 1239,
+      "days": 1240,
       "peak": 34,
       "peakCount": 176,
-      "totalPts": 950226,
-      "date": "2026-12-01"
+      "totalPts": 950973,
+      "date": "2026-12-02"
     },
     "o rappa-anjos (pra quem tem fã©)": {
       "rank": 99,
       "pts": 361,
-      "days": 1352,
+      "days": 1353,
       "peak": 34,
       "peakCount": 180,
-      "totalPts": 427190,
-      "date": "2026-12-01"
+      "totalPts": 427551,
+      "date": "2026-12-02"
     },
     "pedro sampaio-jetski (w/ mc meno k , melody )": {
       "rank": 100,
       "pts": 579,
-      "days": 1786,
+      "days": 1787,
       "peak": 31,
       "peakCount": 45,
-      "totalPts": 953053,
-      "date": "2026-12-01"
+      "totalPts": 953632,
+      "date": "2026-12-02"
     },
     "mari fernandez-saudade do carai (w/ grelo , natanzinho lima )": {
       "rank": 101,
       "pts": 461,
-      "days": 1786,
+      "days": 1787,
       "peak": 33,
       "peakCount": 1,
-      "totalPts": 733619,
-      "date": "2026-12-01"
+      "totalPts": 734080,
+      "date": "2026-12-02"
     },
     "rafa e junior-ama um maloqueiro (w/ hugo & guilherme , dj ari sl )": {
       "rank": 102,
       "pts": 758,
-      "days": 915,
+      "days": 916,
       "peak": 38,
       "peakCount": 45,
-      "totalPts": 693128,
-      "date": "2026-12-01"
+      "totalPts": 693886,
+      "date": "2026-12-02"
     },
     "dj andreoli-menos foco mais ansiedade 2 (w/ mc jacareì , mc ryan sp , mc iguinho ct , mc ig , mc lele jp , oldilla , mc luuky , mc menor da vg , zanolini )": {
       "rank": 103,
       "pts": 249,
-      "days": 351,
+      "days": 352,
       "peak": 30,
       "peakCount": 56,
-      "totalPts": 110537,
-      "date": "2026-12-01"
+      "totalPts": 110786,
+      "date": "2026-12-02"
     },
     "murilo huff-+18 - ao vivo (w/ ludmilla )": {
       "rank": 104,
       "pts": 196,
-      "days": 7,
+      "days": 8,
       "peak": 99,
       "peakCount": 3,
-      "totalPts": 1414,
-      "date": "2026-12-01"
+      "totalPts": 1610,
+      "date": "2026-12-02"
     },
     "mari fernandez-farra ã comigo (w/ eduardinho dos teclados )": {
       "rank": 105,
       "pts": 203,
-      "days": 54,
+      "days": 55,
       "peak": 75,
       "peakCount": 30,
-      "totalPts": 10089,
-      "date": "2026-12-01"
+      "totalPts": 10292,
+      "date": "2026-12-02"
     },
     "diego & victor hugo-entregador de flor - ao vivo em brasã­lia": {
       "rank": 106,
       "pts": 770,
-      "days": 1786,
+      "days": 1787,
       "peak": 48,
       "peakCount": 119,
-      "totalPts": 1405997,
-      "date": "2026-12-01"
+      "totalPts": 1406767,
+      "date": "2026-12-02"
     },
     "diggo-fogo e gasolina / fala baixinho": {
       "rank": 107,
       "pts": 203,
-      "days": 58,
+      "days": 59,
       "peak": 106,
       "peakCount": 18,
-      "totalPts": 6766,
-      "date": "2026-12-01"
+      "totalPts": 6969,
+      "date": "2026-12-02"
     },
     "felipe e rodrigo-gosta de rua (ao vivo)": {
       "rank": 108,
       "pts": 238,
-      "days": 213,
+      "days": 214,
       "peak": 48,
       "peakCount": 58,
-      "totalPts": 46933,
-      "date": "2026-12-01"
+      "totalPts": 47171,
+      "date": "2026-12-02"
     },
     "simaria-tã´ bem - ao vivo": {
       "rank": 109,
       "pts": 190,
-      "days": 13,
+      "days": 14,
       "peak": 109,
-      "peakCount": 13,
-      "totalPts": 1648,
-      "date": "2026-12-01"
+      "peakCount": 14,
+      "totalPts": 1838,
+      "date": "2026-12-02"
     },
     "zã© neto & cristiano-barulho do foguete - ao vivo": {
       "rank": 110,
       "pts": 887,
-      "days": 114,
+      "days": 115,
       "peak": 60,
       "peakCount": 15,
-      "totalPts": 101646,
-      "date": "2026-12-01"
+      "totalPts": 102533,
+      "date": "2026-12-02"
     },
     "danilo e davi-boneco de pano - ao vivo": {
       "rank": 111,
       "pts": 192,
-      "days": 75,
+      "days": 76,
       "peak": 77,
       "peakCount": 18,
-      "totalPts": 14576,
-      "date": "2026-12-01"
+      "totalPts": 14768,
+      "date": "2026-12-02"
     },
     "xand aviã£o-a mais amada do brasil (w/ lã©o foguete )": {
       "rank": 112,
       "pts": 196,
-      "days": 97,
+      "days": 98,
       "peak": 43,
       "peakCount": 31,
-      "totalPts": 23325,
-      "date": "2026-12-01"
+      "totalPts": 23521,
+      "date": "2026-12-02"
     },
     "preta gil-sinais de fogo": {
       "rank": 113,
       "pts": 274,
-      "days": 1020,
+      "days": 1021,
       "peak": 46,
       "peakCount": 180,
-      "totalPts": 296450,
-      "date": "2026-12-01"
+      "totalPts": 296724,
+      "date": "2026-12-02"
     },
     "dj gm-set dj gm 6.0 (w/ mc paiva zs , triz , mc paulin da capital , mc lipi , mc lele jp , mc ryan sp , gabb mc , mc daniel , mc cebezinho , mc gh do 7 , mc marks , grego , mc negã£o original )": {
       "rank": 114,
       "pts": 318,
-      "days": 579,
+      "days": 580,
       "peak": 35,
       "peakCount": 144,
-      "totalPts": 175277,
-      "date": "2026-12-01"
+      "totalPts": 175595,
+      "date": "2026-12-02"
     },
     "joã£o gustavo e murilo-marca de batom (w/ israel & rodolffo )": {
       "rank": 115,
       "pts": 173,
-      "days": 7,
+      "days": 8,
       "peak": 112,
       "peakCount": 6,
-      "totalPts": 1058,
-      "date": "2026-12-01"
+      "totalPts": 1231,
+      "date": "2026-12-02"
     },
     "kaique e felipe-exagerada - ao vivo (w/ israel & rodolffo , filtr music brasil )": {
       "rank": 116,
       "pts": 176,
-      "days": 30,
+      "days": 31,
       "peak": 101,
       "peakCount": 12,
-      "totalPts": 4130,
-      "date": "2026-12-01"
+      "totalPts": 4306,
+      "date": "2026-12-02"
     },
     "diego & arnaldo-vai cair ãgua - ao vivo (w/ zã© neto & cristiano )": {
       "rank": 117,
       "pts": 414,
-      "days": 30,
+      "days": 31,
       "peak": 117,
-      "peakCount": 10,
-      "totalPts": 9991,
-      "date": "2026-12-01"
+      "peakCount": 11,
+      "totalPts": 10405,
+      "date": "2026-12-02"
     },
     "henrique & diego-suã­te 14 - ao vivo (w/ mc guimãª )": {
       "rank": 118,
       "pts": 341,
-      "days": 111,
+      "days": 112,
       "peak": 94,
       "peakCount": 25,
-      "totalPts": 28912,
-      "date": "2026-12-01"
+      "totalPts": 29253,
+      "date": "2026-12-02"
     },
     "sorriso maroto-nã£o mereã§o ser amante - ao vivo (w/ ludmilla , kamisa 10 )": {
       "rank": 119,
       "pts": 205,
-      "days": 7,
+      "days": 8,
       "peak": 119,
-      "peakCount": 7,
-      "totalPts": 1123,
-      "date": "2026-12-01"
+      "peakCount": 8,
+      "totalPts": 1328,
+      "date": "2026-12-02"
     },
     "dj japa nk-set do japa nk 2.0 (w/ mc ryan sp , mc meno k , mc ig , mc luuky , mc jacareì , mc rodrigo do cn , mc gh do 7 , mc lele jp , mc jvila , oruam )": {
       "rank": 120,
       "pts": 520,
-      "days": 1786,
+      "days": 1787,
       "peak": 23,
       "peakCount": 1,
-      "totalPts": 1018400,
-      "date": "2026-12-01"
+      "totalPts": 1018920,
+      "date": "2026-12-02"
     },
     "cristiano araãºjo-caso indefinido - ao vivo": {
       "rank": 121,
       "pts": 281,
-      "days": 432,
+      "days": 433,
       "peak": 93,
       "peakCount": 30,
-      "totalPts": 99900,
-      "date": "2026-12-01"
+      "totalPts": 100181,
+      "date": "2026-12-02"
     },
     "marã­lia mendonã§a-troca de calã§ada": {
       "rank": 122,
       "pts": 544,
-      "days": 114,
+      "days": 115,
       "peak": 90,
       "peakCount": 26,
-      "totalPts": 63008,
-      "date": "2026-12-01"
+      "totalPts": 63552,
+      "date": "2026-12-02"
     },
     "bts-swim": {
       "rank": 123,
       "pts": 401,
-      "days": 1786,
+      "days": 1787,
       "peak": 3,
       "peakCount": 1,
-      "totalPts": 886570,
-      "date": "2026-12-01"
+      "totalPts": 886971,
+      "date": "2026-12-02"
     },
     "grupo menos ã mais-pot-pourri: melhor eu ir / ligando os fatos / sonho de amor / deixa eu te querer - ao vivo (w/ di propã³sito , vou zuar )": {
       "rank": 124,
       "pts": 620,
-      "days": 7,
+      "days": 8,
       "peak": 124,
-      "peakCount": 7,
-      "totalPts": 4112,
-      "date": "2026-12-01"
+      "peakCount": 8,
+      "totalPts": 4732,
+      "date": "2026-12-02"
     },
     "lauana prado-trem lindo - ao vivo": {
       "rank": 125,
       "pts": 159,
-      "days": 36,
+      "days": 37,
       "peak": 105,
       "peakCount": 12,
-      "totalPts": 5629,
-      "date": "2026-12-01"
+      "totalPts": 5788,
+      "date": "2026-12-02"
     },
     "murilo huff-dois enganados (w/ marã­lia mendonã§a )": {
       "rank": 126,
       "pts": 418,
-      "days": 1786,
+      "days": 1787,
       "peak": 19,
       "peakCount": 18,
-      "totalPts": 919933,
-      "date": "2026-12-01"
+      "totalPts": 920351,
+      "date": "2026-12-02"
     },
     "baco exu do blues-mon amour (w/ marina sena )": {
       "rank": 127,
       "pts": 161,
-      "days": 66,
+      "days": 67,
       "peak": 46,
       "peakCount": 16,
-      "totalPts": 16129,
-      "date": "2026-12-01"
+      "totalPts": 16290,
+      "date": "2026-12-02"
     },
     "murilo huff-deixa eu - ao vivo": {
       "rank": 128,
       "pts": 680,
-      "days": 1786,
+      "days": 1787,
       "peak": 6,
       "peakCount": 66,
-      "totalPts": 1448853,
-      "date": "2026-12-01"
+      "totalPts": 1449533,
+      "date": "2026-12-02"
     },
     "emmanuel cortes-amor": {
       "rank": 129,
       "pts": 163,
-      "days": 119,
+      "days": 120,
       "peak": 57,
       "peakCount": 44,
-      "totalPts": 25218,
-      "date": "2026-12-01"
+      "totalPts": 25381,
+      "date": "2026-12-02"
     },
     "lã©o foguete-ãltima noite": {
       "rank": 130,
       "pts": 653,
-      "days": 40,
+      "days": 41,
       "peak": 130,
-      "peakCount": 19,
-      "totalPts": 24592,
-      "date": "2026-12-01"
+      "peakCount": 20,
+      "totalPts": 25245,
+      "date": "2026-12-02"
     },
     "jorge & mateus-pra sempre com vocãª - ao vivo": {
       "rank": 131,
       "pts": 420,
-      "days": 114,
+      "days": 115,
       "peak": 58,
       "peakCount": 36,
-      "totalPts": 56003,
-      "date": "2026-12-01"
+      "totalPts": 56423,
+      "date": "2026-12-02"
     },
     "julliany souza-ah, jesus / coraãão igual ao teu": {
       "rank": 132,
       "pts": 273,
-      "days": 1542,
+      "days": 1543,
       "peak": 12,
       "peakCount": 65,
-      "totalPts": 579059,
-      "date": "2026-12-01"
+      "totalPts": 579332,
+      "date": "2026-12-02"
     },
     "simone mendes-cãª perdeu (igual eu) - ao vivo": {
       "rank": 133,
       "pts": 153,
-      "days": 10,
+      "days": 11,
       "peak": 131,
       "peakCount": 9,
-      "totalPts": 1011,
-      "date": "2026-12-01"
+      "totalPts": 1164,
+      "date": "2026-12-02"
     },
     "hungria-amor e fã© - acãºstico": {
       "rank": 134,
       "pts": 363,
-      "days": 13,
+      "days": 14,
       "peak": 134,
-      "peakCount": 13,
-      "totalPts": 4326,
-      "date": "2026-12-01"
+      "peakCount": 14,
+      "totalPts": 4689,
+      "date": "2026-12-02"
     },
     "lã©o foguete-alguns defeitos (w/ panda )": {
       "rank": 135,
       "pts": 207,
-      "days": 924,
+      "days": 925,
       "peak": 16,
       "peakCount": 141,
-      "totalPts": 289766,
-      "date": "2026-12-01"
+      "totalPts": 289973,
+      "date": "2026-12-02"
     },
     "delacruz-poesia acãºstica #2: sobre nã³s (w/ maria , ducon , luiz lins , diomedes chinaski , bk , kayuã¡ , pineapple stormtv )": {
       "rank": 136,
       "pts": 301,
-      "days": 1178,
+      "days": 1179,
       "peak": 46,
       "peakCount": 129,
-      "totalPts": 380903,
-      "date": "2026-12-01"
+      "totalPts": 381204,
+      "date": "2026-12-02"
     },
     "netto brito-quase foi - ao vivo (w/ kamisa 10 )": {
       "rank": 137,
       "pts": 129,
-      "days": 4,
+      "days": 5,
       "peak": 137,
-      "peakCount": 4,
-      "totalPts": 429,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "totalPts": 558,
+      "date": "2026-12-02"
     },
     "marã­lia mendonã§a-o que falta em vocãª sou eu - ao vivo": {
       "rank": 138,
       "pts": 196,
-      "days": 197,
+      "days": 198,
       "peak": 90,
       "peakCount": 30,
-      "totalPts": 37419,
-      "date": "2026-12-01"
+      "totalPts": 37615,
+      "date": "2026-12-02"
     },
     "ferrugem-apaguei pra todos - ao vivo (w/ sorriso maroto )": {
       "rank": 139,
       "pts": 762,
-      "days": 7,
+      "days": 8,
       "peak": 139,
-      "peakCount": 7,
-      "totalPts": 5178,
-      "date": "2026-12-01"
+      "peakCount": 8,
+      "totalPts": 5940,
+      "date": "2026-12-02"
     },
     "grupo menos ã mais-lapada dela - ao vivo (w/ matheus fernandes )": {
       "rank": 140,
       "pts": 1122,
-      "days": 7,
+      "days": 8,
       "peak": 140,
-      "peakCount": 7,
-      "totalPts": 7446,
-      "date": "2026-12-01"
+      "peakCount": 8,
+      "totalPts": 8568,
+      "date": "2026-12-02"
     },
     "matheus & kauan-ilusã£o de ãtica - ao vivo (w/ ana castela )": {
       "rank": 141,
       "pts": 700,
-      "days": 7,
+      "days": 8,
       "peak": 139,
       "peakCount": 6,
-      "totalPts": 4672,
-      "date": "2026-12-01"
+      "totalPts": 5372,
+      "date": "2026-12-02"
     },
     "justice-flower in a hurricane (w/ tame impala , sza , grand theft auto vi , king gizzard & the lizard wizard )": {
       "rank": 142,
       "pts": 125,
-      "days": 36,
+      "days": 37,
       "peak": 45,
       "peakCount": 11,
-      "totalPts": 7864,
-      "date": "2026-12-01"
+      "totalPts": 7989,
+      "date": "2026-12-02"
     },
     "wesley safadã£o-mentira estampada (w/ natanzinho lima )": {
       "rank": 143,
       "pts": 499,
-      "days": 4,
+      "days": 5,
       "peak": 143,
-      "peakCount": 4,
-      "totalPts": 1918,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "totalPts": 2417,
+      "date": "2026-12-02"
     },
     "clayton & romã¡rio-se eu te perdoar - ao vivo (w/ zã© felipe )": {
       "rank": 144,
       "pts": 369,
-      "days": 16,
+      "days": 17,
       "peak": 144,
-      "peakCount": 7,
-      "totalPts": 5223,
-      "date": "2026-12-01"
+      "peakCount": 8,
+      "totalPts": 5592,
+      "date": "2026-12-02"
     },
     "matheus & kauan-coraã§ã£o de plantã£o - ao vivo": {
       "rank": 145,
       "pts": 115,
-      "days": 13,
+      "days": 14,
       "peak": 137,
       "peakCount": 12,
-      "totalPts": 1174,
-      "date": "2026-12-01"
+      "totalPts": 1289,
+      "date": "2026-12-02"
     },
     "dj jz-mtg pra ficar legal (w/ mc fael halls , mc menor thalis )": {
       "rank": 146,
       "pts": 228,
-      "days": 1515,
+      "days": 1516,
       "peak": 20,
       "peakCount": 188,
-      "totalPts": 499387,
-      "date": "2026-12-01"
+      "totalPts": 499615,
+      "date": "2026-12-02"
     },
     "nuzio medeiros-finja que nem me viu (w/ henry freitas , kadu martins , augeboys )": {
       "rank": 147,
       "pts": 114,
-      "days": 36,
+      "days": 37,
       "peak": 123,
       "peakCount": 14,
-      "totalPts": 2900,
-      "date": "2026-12-01"
+      "totalPts": 3014,
+      "date": "2026-12-02"
     },
     "henrique & juliano-logo logo (ao vivo)": {
       "rank": 148,
       "pts": 182,
-      "days": 4,
+      "days": 5,
       "peak": 144,
       "peakCount": 3,
-      "totalPts": 752,
-      "date": "2026-12-01"
+      "totalPts": 934,
+      "date": "2026-12-02"
     },
     "zã© neto & cristiano-oi balde - ao vivo": {
       "rank": 149,
       "pts": 693,
-      "days": 13,
+      "days": 14,
       "peak": 126,
       "peakCount": 9,
-      "totalPts": 9450,
-      "date": "2026-12-01"
+      "totalPts": 10143,
+      "date": "2026-12-02"
     },
     "eric land-pilantra e meio (w/ natanzinho lima )": {
       "rank": 150,
       "pts": 392,
-      "days": 4,
+      "days": 5,
       "peak": 150,
-      "peakCount": 4,
-      "totalPts": 1412,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "totalPts": 1804,
+      "date": "2026-12-02"
     },
     "zezã© di camargo & luciano-sem medo de ser feliz": {
       "rank": 151,
       "pts": 198,
-      "days": 4,
+      "days": 5,
       "peak": 151,
-      "peakCount": 4,
-      "totalPts": 630,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "totalPts": 828,
+      "date": "2026-12-02"
     },
     "henrique & juliano-amigo da minha saudade (ao vivo)": {
       "rank": 152,
       "pts": 159,
-      "days": 13,
+      "days": 14,
       "peak": 133,
       "peakCount": 9,
-      "totalPts": 1881,
-      "date": "2026-12-01"
+      "totalPts": 2040,
+      "date": "2026-12-02"
     },
     "grupo menos ã mais-pela ãltima vez - ao vivo (w/ nattan )": {
       "rank": 153,
       "pts": 621,
-      "days": 7,
+      "days": 8,
       "peak": 149,
       "peakCount": 6,
-      "totalPts": 4239,
-      "date": "2026-12-01"
+      "totalPts": 4860,
+      "date": "2026-12-02"
     },
     "dj gu-reliquia do 2t (w/ mc vine7 , mc tuto , mc joã£ozinho vt , mc dkziin , mc fr da norte )": {
       "rank": 154,
       "pts": 488,
-      "days": 1786,
+      "days": 1787,
       "peak": 1,
       "peakCount": 105,
-      "totalPts": 1188846,
-      "date": "2026-12-01"
+      "totalPts": 1189334,
+      "date": "2026-12-02"
     },
     "sotam-foi assim (w/ rob )": {
       "rank": 155,
       "pts": 246,
-      "days": 18,
+      "days": 19,
       "peak": 74,
       "peakCount": 11,
-      "totalPts": 6015,
-      "date": "2026-12-01"
+      "totalPts": 6261,
+      "date": "2026-12-02"
     },
     "rey vaqueiro-body splash": {
       "rank": 156,
       "pts": 143,
-      "days": 4,
+      "days": 5,
       "peak": 156,
-      "peakCount": 4,
-      "totalPts": 473,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "totalPts": 616,
+      "date": "2026-12-02"
     },
     "dj japa nk-amo minha favela (w/ mc meno k )": {
       "rank": 157,
       "pts": 460,
-      "days": 1786,
+      "days": 1787,
       "peak": 12,
       "peakCount": 13,
-      "totalPts": 1061820,
-      "date": "2026-12-01"
+      "totalPts": 1062280,
+      "date": "2026-12-02"
     },
     "gusttavo lima-assunto que dã³i": {
       "rank": 158,
       "pts": 250,
-      "days": 4,
+      "days": 5,
       "peak": 152,
       "peakCount": 3,
-      "totalPts": 1036,
-      "date": "2026-12-01"
+      "totalPts": 1286,
+      "date": "2026-12-02"
     },
     "lywie-nã£o sabe se ã© (w/ mc jhey )": {
       "rank": 159,
       "pts": 86,
-      "days": 10,
+      "days": 11,
       "peak": 135,
       "peakCount": 6,
-      "totalPts": 944,
-      "date": "2026-12-01"
+      "totalPts": 1030,
+      "date": "2026-12-02"
     },
     "dj topo-por aã (w/ mc livinho )": {
       "rank": 160,
       "pts": 154,
-      "days": 16,
+      "days": 17,
       "peak": 115,
       "peakCount": 9,
-      "totalPts": 3148,
-      "date": "2026-12-01"
+      "totalPts": 3302,
+      "date": "2026-12-02"
     },
     "vanessa rangel-palpite": {
       "rank": 161,
       "pts": 102,
-      "days": 40,
+      "days": 41,
       "peak": 88,
       "peakCount": 13,
-      "totalPts": 7015,
-      "date": "2026-12-01"
+      "totalPts": 7117,
+      "date": "2026-12-02"
     },
     "matuãª-a morte do autotune": {
       "rank": 162,
       "pts": 514,
-      "days": 24,
+      "days": 25,
       "peak": 97,
       "peakCount": 11,
-      "totalPts": 13686,
-      "date": "2026-12-01"
+      "totalPts": 14200,
+      "date": "2026-12-02"
     },
     "mc cabelinho-poesia acãºstica #6 era uma vez (w/ bob do contra , azzy , filipe ret , dudu , xamã£ , orochi , maquiny , pineapple stormtv )": {
       "rank": 163,
       "pts": 203,
-      "days": 1178,
+      "days": 1179,
       "peak": 49,
       "peakCount": 194,
-      "totalPts": 320499,
-      "date": "2026-12-01"
+      "totalPts": 320702,
+      "date": "2026-12-02"
     },
     "marã­lia mendonã§a-como faz com ela - ao vivo": {
       "rank": 164,
       "pts": 226,
-      "days": 102,
+      "days": 103,
       "peak": 113,
       "peakCount": 30,
-      "totalPts": 26579,
-      "date": "2026-12-01"
+      "totalPts": 26805,
+      "date": "2026-12-02"
     },
     "pedro sampaio-sequãncia feiticeira (w/ mc gw , mc jhey , mc rodrigo do cn , mc nito )": {
       "rank": 165,
       "pts": 515,
-      "days": 7,
+      "days": 8,
       "peak": 165,
-      "peakCount": 7,
-      "totalPts": 3353,
-      "date": "2026-12-01"
+      "peakCount": 8,
+      "totalPts": 3868,
+      "date": "2026-12-02"
     },
     "felipe e rodrigo-passo no escuro - ao vivo": {
       "rank": 166,
       "pts": 71,
-      "days": 10,
+      "days": 11,
       "peak": 166,
-      "peakCount": 10,
-      "totalPts": 353,
-      "date": "2026-12-01"
+      "peakCount": 11,
+      "totalPts": 424,
+      "date": "2026-12-02"
     },
     "arapuca hits-boa noite vida arrocha - resenha dos amigos vol 2": {
       "rank": 167,
       "pts": 73,
-      "days": 7,
+      "days": 8,
       "peak": 167,
-      "peakCount": 7,
-      "totalPts": 295,
-      "date": "2026-12-01"
+      "peakCount": 8,
+      "totalPts": 368,
+      "date": "2026-12-02"
     },
     "mc lele jp-toma gostosona (w/ dj guh mix )": {
       "rank": 168,
       "pts": 297,
-      "days": 13,
+      "days": 14,
       "peak": 162,
       "peakCount": 3,
-      "totalPts": 3927,
-      "date": "2026-12-01"
+      "totalPts": 4224,
+      "date": "2026-12-02"
     },
     "brandã£o85-noite perfeita": {
       "rank": 169,
       "pts": 118,
-      "days": 18,
+      "days": 19,
       "peak": 96,
       "peakCount": 8,
-      "totalPts": 3565,
-      "date": "2026-12-01"
+      "totalPts": 3683,
+      "date": "2026-12-02"
     },
     "lu & rayane-se for chorar manda ãudio (w/ felipe e rodrigo )": {
       "rank": 170,
       "pts": 78,
-      "days": 13,
+      "days": 14,
       "peak": 160,
       "peakCount": 9,
-      "totalPts": 819,
-      "date": "2026-12-01"
+      "totalPts": 897,
+      "date": "2026-12-02"
     },
     "matheus & kauan-quarta cadeira - ao vivo (w/ jorge & mateus )": {
       "rank": 171,
       "pts": 554,
-      "days": 82,
+      "days": 83,
       "peak": 138,
       "peakCount": 22,
-      "totalPts": 46961,
-      "date": "2026-12-01"
+      "totalPts": 47515,
+      "date": "2026-12-02"
     },
     "veigh-talvez vocãª precise de mim (w/ supernova ent )": {
       "rank": 172,
       "pts": 376,
-      "days": 18,
+      "days": 19,
       "peak": 111,
       "peakCount": 8,
-      "totalPts": 7881,
-      "date": "2026-12-01"
+      "totalPts": 8257,
+      "date": "2026-12-02"
     },
     "aaron modesto-pra nã£o esquecer de mim (w/ mc magal , mc meno k , dj glenner )": {
       "rank": 173,
       "pts": 258,
-      "days": 1786,
+      "days": 1787,
       "peak": 6,
       "peakCount": 127,
-      "totalPts": 822425,
-      "date": "2026-12-01"
+      "totalPts": 822683,
+      "date": "2026-12-02"
     },
     "joã£o gustavo e murilo-olhares imprecisos": {
       "rank": 174,
       "pts": 61,
-      "days": 4,
+      "days": 5,
       "peak": 173,
       "peakCount": 3,
-      "totalPts": 247,
-      "date": "2026-12-01"
+      "totalPts": 308,
+      "date": "2026-12-02"
     },
     "matheus & kauan-admita - ao vivo (w/ lauana prado )": {
       "rank": 175,
       "pts": 221,
-      "days": 10,
+      "days": 11,
       "peak": 163,
       "peakCount": 9,
-      "totalPts": 2303,
-      "date": "2026-12-01"
+      "totalPts": 2524,
+      "date": "2026-12-02"
     },
     "charlie brown jr.-sã³ os loucos sabem": {
       "rank": 176,
       "pts": 273,
-      "days": 42,
+      "days": 43,
       "peak": 137,
       "peakCount": 11,
-      "totalPts": 12179,
-      "date": "2026-12-01"
+      "totalPts": 12452,
+      "date": "2026-12-02"
     },
     "natiruts-tudo vai dar certo (w/ amani kush )": {
       "rank": 177,
       "pts": 124,
-      "days": 18,
+      "days": 19,
       "peak": 116,
       "peakCount": 5,
-      "totalPts": 3031,
-      "date": "2026-12-01"
+      "totalPts": 3155,
+      "date": "2026-12-02"
     },
     "zã© vaqueiro-mini eu - ao vivo em belã©m": {
       "rank": 178,
       "pts": 47,
-      "days": 7,
+      "days": 8,
       "peak": 140,
       "peakCount": 3,
-      "totalPts": 602,
-      "date": "2026-12-01"
+      "totalPts": 649,
+      "date": "2026-12-02"
     },
     "dj japa nk-gauchinha (w/ mc meno k , mc ryan sp , mc brinquedo , mc luuky )": {
       "rank": 179,
       "pts": 350,
-      "days": 16,
+      "days": 17,
       "peak": 150,
       "peakCount": 6,
-      "totalPts": 5951,
-      "date": "2026-12-01"
+      "totalPts": 6301,
+      "date": "2026-12-02"
     },
     "zã© vaqueiro-melatonina - ao vivo em belã©m (w/ wesley safadã£o )": {
       "rank": 180,
       "pts": 43,
-      "days": 4,
+      "days": 5,
       "peak": 179,
       "peakCount": 3,
-      "totalPts": 175,
-      "date": "2026-12-01"
+      "totalPts": 218,
+      "date": "2026-12-02"
     },
     "panda-oxe - ao vivo (w/ humberto & ronaldo , mj records )": {
       "rank": 181,
       "pts": 54,
-      "days": 4,
+      "days": 5,
       "peak": 181,
-      "peakCount": 4,
-      "totalPts": 210,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "totalPts": 264,
+      "date": "2026-12-02"
     },
     "jotavãª-quero ã© distã¢ncia - ao vivo": {
       "rank": 182,
       "pts": 41,
-      "days": 4,
+      "days": 5,
       "peak": 182,
-      "peakCount": 4,
-      "totalPts": 140,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "totalPts": 181,
+      "date": "2026-12-02"
     },
     "guilherme & benuto-quarto 67 - ao vivo (w/ luan santana )": {
       "rank": 183,
       "pts": 195,
-      "days": 7,
+      "days": 8,
       "peak": 168,
       "peakCount": 6,
-      "totalPts": 1467,
-      "date": "2026-12-01"
+      "totalPts": 1662,
+      "date": "2026-12-02"
     },
     "luan santana-amãm - ao vivo": {
       "rank": 184,
       "pts": 38,
-      "days": 4,
+      "days": 5,
       "peak": 184,
-      "peakCount": 4,
-      "totalPts": 131,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "totalPts": 169,
+      "date": "2026-12-02"
     },
     "henrique & juliano-traumatizei (ao vivo em brasã­lia)": {
       "rank": 185,
       "pts": 48,
-      "days": 10,
+      "days": 11,
       "peak": 152,
       "peakCount": 3,
-      "totalPts": 579,
-      "date": "2026-12-01"
+      "totalPts": 627,
+      "date": "2026-12-02"
     },
     "netto brito-a cena (w/ pablo )": {
       "rank": 186,
       "pts": 43,
-      "days": 1,
+      "days": 2,
       "peak": 186,
-      "peakCount": 1,
-      "totalPts": 43,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "totalPts": 86,
+      "date": "2026-12-02"
     },
     "guns n' roses-sweet child o' mine": {
       "rank": 187,
       "pts": 273,
-      "days": 119,
+      "days": 120,
       "peak": 130,
       "peakCount": 24,
-      "totalPts": 40166,
-      "date": "2026-12-01"
+      "totalPts": 40439,
+      "date": "2026-12-02"
     },
     "mc tuto-faz parte de mim (w/ dj oreia )": {
       "rank": 188,
       "pts": 144,
-      "days": 7,
+      "days": 8,
       "peak": 188,
-      "peakCount": 7,
-      "totalPts": 948,
-      "date": "2026-12-01"
+      "peakCount": 8,
+      "totalPts": 1092,
+      "date": "2026-12-02"
     },
     "natanzinho lima-sonho de amor - ao vivo": {
       "rank": 189,
       "pts": 187,
-      "days": 1,
+      "days": 2,
       "peak": 189,
-      "peakCount": 1,
-      "totalPts": 187,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "totalPts": 374,
+      "date": "2026-12-02"
     },
     "mc livinho-se saudade sentir (se prepara 3) (w/ mc pedrinho , perera dj , dj jb mix )": {
       "rank": 190,
       "pts": 194,
-      "days": 13,
+      "days": 14,
       "peak": 184,
       "peakCount": 6,
-      "totalPts": 2540,
-      "date": "2026-12-01"
+      "totalPts": 2734,
+      "date": "2026-12-02"
     },
     "bison e comassetto-mundã£o moderno": {
       "rank": 191,
       "pts": 104,
-      "days": 4,
+      "days": 5,
       "peak": 191,
-      "peakCount": 4,
-      "totalPts": 410,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "totalPts": 514,
+      "date": "2026-12-02"
     },
     "the police-every breath you take": {
       "rank": 192,
       "pts": 335,
-      "days": 42,
+      "days": 43,
       "peak": 126,
       "peakCount": 12,
-      "totalPts": 16554,
-      "date": "2026-12-01"
+      "totalPts": 16889,
+      "date": "2026-12-02"
     },
     "joã£o gustavo e murilo-lenã§ol dobrado (w/ analaga )": {
       "rank": 193,
       "pts": 464,
-      "days": 4,
+      "days": 5,
       "peak": 191,
       "peakCount": 3,
-      "totalPts": 1868,
-      "date": "2026-12-01"
+      "totalPts": 2332,
+      "date": "2026-12-02"
     },
     "ludmilla-bi festinha (w/ hitmaker , puterrier )": {
       "rank": 194,
       "pts": 15,
-      "days": 1,
+      "days": 2,
       "peak": 194,
-      "peakCount": 1,
-      "totalPts": 15,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "totalPts": 30,
+      "date": "2026-12-02"
     },
     "brenno & matheus-pisquei": {
       "rank": 195,
       "pts": 12,
-      "days": 1,
+      "days": 2,
       "peak": 195,
-      "peakCount": 1,
-      "totalPts": 12,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "totalPts": 24,
+      "date": "2026-12-02"
     },
     "natanzinho lima-um beijo por minuto (25 milhãµes) - ao vivo": {
       "rank": 196,
       "pts": 26,
-      "days": 1,
+      "days": 2,
       "peak": 196,
-      "peakCount": 1,
-      "totalPts": 26,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "totalPts": 52,
+      "date": "2026-12-02"
     },
     "manzzy-moreninha tropical (w/ mc gp , $cam )": {
       "rank": 197,
       "pts": 10,
-      "days": 4,
+      "days": 5,
       "peak": 197,
-      "peakCount": 4,
-      "totalPts": 25,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "totalPts": 35,
+      "date": "2026-12-02"
     },
     "clayton & romã¡rio-nã£o namora - ao vivo (w/ zã© neto & cristiano )": {
       "rank": 198,
       "pts": 168,
-      "days": 4,
+      "days": 5,
       "peak": 195,
       "peakCount": 3,
-      "totalPts": 687,
-      "date": "2026-12-01"
+      "totalPts": 855,
+      "date": "2026-12-02"
     },
     "2zdinizz-te encontrar na lapa (w/ camila zasoul , hhr )": {
       "rank": 199,
       "pts": 66,
-      "days": 18,
+      "days": 19,
       "peak": 109,
       "peakCount": 8,
-      "totalPts": 3089,
-      "date": "2026-12-01"
+      "totalPts": 3155,
+      "date": "2026-12-02"
     },
     "lã©o foguete-cã³pia proibida": {
       "rank": 200,
       "pts": 557,
-      "days": 7,
+      "days": 8,
       "peak": 190,
       "peakCount": 3,
-      "totalPts": 3977,
-      "date": "2026-12-01"
+      "totalPts": 4534,
+      "date": "2026-12-02"
     }
   },
   "rows": [
@@ -1813,13 +1813,13 @@
       "streams": 107325808,
       "pts": 619,
       "move": "=",
-      "days": 209,
+      "days": 210,
       "peak": 1,
-      "peakCount": 209,
-      "ptsPlus": 4,
-      "totalPts": 104560,
-      "tpts": 104.56,
-      "date": "2026-12-01"
+      "peakCount": 210,
+      "ptsPlus": 0,
+      "totalPts": 105179,
+      "tpts": 105.179,
+      "date": "2026-12-02"
     },
     {
       "id": "joã£o gustavo e murilo-postinho de gasolina (w/ grelo )",
@@ -1830,13 +1830,13 @@
       "streams": 134354489,
       "pts": 672,
       "move": "=",
-      "days": 817,
+      "days": 818,
       "peak": 1,
       "peakCount": 488,
-      "ptsPlus": 3,
-      "totalPts": 340770,
-      "tpts": 340.77,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 341442,
+      "tpts": 341.442,
+      "date": "2026-12-02"
     },
     {
       "id": "mc jvila-geme baixo (w/ menor mc , honaiser , dj dael , dj joão pereira , g.a , galdino )",
@@ -1846,14 +1846,14 @@
       "track": "Geme Baixo (w/ Menor MC , Honaiser , DJ Dael , DJ JOÃO PEREIRA , G.A , Galdino )",
       "streams": 42996678,
       "pts": 484,
-      "move": "+1",
-      "days": 225,
+      "move": "=",
+      "days": 226,
       "peak": 3,
-      "peakCount": 118,
-      "ptsPlus": 4,
-      "totalPts": 88303,
-      "tpts": 88.303,
-      "date": "2026-12-01"
+      "peakCount": 119,
+      "ptsPlus": 0,
+      "totalPts": 88787,
+      "tpts": 88.787,
+      "date": "2026-12-02"
     },
     {
       "id": "felipe e rodrigo-eu me rendo - ao vivo",
@@ -1863,14 +1863,14 @@
       "track": "Eu Me Rendo - Ao Vivo",
       "streams": 24662677,
       "pts": 444,
-      "move": "-1",
-      "days": 75,
+      "move": "=",
+      "days": 76,
       "peak": 3,
       "peakCount": 39,
       "ptsPlus": 0,
-      "totalPts": 31213,
-      "tpts": 31.213,
-      "date": "2026-12-01"
+      "totalPts": 31657,
+      "tpts": 31.657,
+      "date": "2026-12-02"
     },
     {
       "id": "nattan-aproveita que eu tã´ brigado - ao vivo (w/ zã© vaqueiro )",
@@ -1880,14 +1880,14 @@
       "track": "Aproveita Que Eu TÃ´ Brigado - Ao Vivo (w/ ZÃ© Vaqueiro )",
       "streams": 94476004,
       "pts": 585,
-      "move": "+1",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 5,
-      "peakCount": 156,
-      "ptsPlus": 4,
-      "totalPts": 649407,
-      "tpts": 649.407,
-      "date": "2026-12-01"
+      "peakCount": 157,
+      "ptsPlus": 0,
+      "totalPts": 649992,
+      "tpts": 649.992,
+      "date": "2026-12-02"
     },
     {
       "id": "hugo & guilherme-flash (minha mente) ð (w/ zã© vaqueiro )",
@@ -1897,14 +1897,14 @@
       "track": "Flash (Minha Mente) ð (w/ ZÃ© Vaqueiro )",
       "streams": 38853968,
       "pts": 469,
-      "move": "-1",
-      "days": 175,
+      "move": "=",
+      "days": 176,
       "peak": 3,
       "peakCount": 88,
       "ptsPlus": 0,
-      "totalPts": 72335,
-      "tpts": 72.335,
-      "date": "2026-12-01"
+      "totalPts": 72804,
+      "tpts": 72.804,
+      "date": "2026-12-02"
     },
     {
       "id": "netto brito-mega hair - ao vivo (w/ luan pereira )",
@@ -1915,13 +1915,13 @@
       "streams": 40515216,
       "pts": 471,
       "move": "=",
-      "days": 303,
+      "days": 304,
       "peak": 3,
       "peakCount": 135,
-      "ptsPlus": 2,
-      "totalPts": 120241,
-      "tpts": 120.241,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 120712,
+      "tpts": 120.712,
+      "date": "2026-12-02"
     },
     {
       "id": "dg e batidã£o stronda-resenha 011 (w/ mc livinho , mc lele jp , mc jvila , dlima7 , davi motta , iguzin , mc davi , mc don juan , gaab , mc dricka , mc mari )",
@@ -1931,14 +1931,14 @@
       "track": "Resenha 011 (w/ Mc Livinho , Mc Lele JP , MC Jvila , DLIMA7 , Davi Motta , Iguzin , Mc Davi , Mc Don Juan , Gaab , MC Dricka , MC Mari )",
       "streams": 1904450,
       "pts": 390,
-      "move": "+10",
-      "days": 7,
+      "move": "=",
+      "days": 8,
       "peak": 8,
-      "peakCount": 7,
-      "ptsPlus": 22,
-      "totalPts": 2445,
-      "tpts": 2.445,
-      "date": "2026-12-01"
+      "peakCount": 8,
+      "ptsPlus": 0,
+      "totalPts": 2835,
+      "tpts": 2.835,
+      "date": "2026-12-02"
     },
     {
       "id": "danilo e davi-eu nã£o sou terapia - ao vivo",
@@ -1949,13 +1949,13 @@
       "streams": 80723096,
       "pts": 548,
       "move": "=",
-      "days": 1606,
+      "days": 1607,
       "peak": 8,
       "peakCount": 177,
-      "ptsPlus": 1,
-      "totalPts": 573216,
-      "tpts": 573.216,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 573764,
+      "tpts": 573.764,
+      "date": "2026-12-02"
     },
     {
       "id": "hugo & guilherme-flash - ao vivo",
@@ -1965,14 +1965,14 @@
       "track": "Flash - Ao Vivo",
       "streams": 63963692,
       "pts": 512,
-      "move": "+1",
-      "days": 447,
+      "move": "=",
+      "days": 448,
       "peak": 3,
       "peakCount": 126,
-      "ptsPlus": 3,
-      "totalPts": 177864,
-      "tpts": 177.864,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 178376,
+      "tpts": 178.376,
+      "date": "2026-12-02"
     },
     {
       "id": "zã© neto & cristiano-cadeira cativa - ao vivo",
@@ -1982,14 +1982,14 @@
       "track": "Cadeira Cativa - Ao Vivo",
       "streams": 178665864,
       "pts": 744,
-      "move": "-1",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 1,
       "peakCount": 279,
-      "ptsPlus": -1,
-      "totalPts": 995571,
-      "tpts": 995.571,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 996315,
+      "tpts": 996.315,
+      "date": "2026-12-02"
     },
     {
       "id": "mc jvila-puxa o lanã§a (w/ kayblack , veigh , vulgo fk , honaiser , nagalli , stick , toledo )",
@@ -1999,14 +1999,14 @@
       "track": "Puxa o LanÃ§a (w/ KayBlack , Veigh , Vulgo FK , Honaiser , Nagalli , Stick , Toledo )",
       "streams": 56669833,
       "pts": 493,
-      "move": "-4",
-      "days": 409,
+      "move": "=",
+      "days": 410,
       "peak": 4,
       "peakCount": 51,
-      "ptsPlus": -7,
-      "totalPts": 172619,
-      "tpts": 172.619,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 173112,
+      "tpts": 173.112,
+      "date": "2026-12-02"
     },
     {
       "id": "dg e batidã£o stronda-resenha dos amigos 2.0 ( especial ) (w/ iguzin , dlima7 , bernardo gomes , ana liz , sofia reis , davi motta , camila miranda )",
@@ -2016,14 +2016,14 @@
       "track": "Resenha dos Amigos 2.0 ( Especial ) (w/ Iguzin , DLIMA7 , Bernardo Gomes , Ana Liz , Sofia Reis , Davi Motta , Camila Miranda )",
       "streams": 5641362,
       "pts": 387,
-      "move": "+1",
-      "days": 40,
+      "move": "=",
+      "days": 41,
       "peak": 13,
-      "peakCount": 34,
-      "ptsPlus": 3,
-      "totalPts": 11387,
-      "tpts": 11.387,
-      "date": "2026-12-01"
+      "peakCount": 35,
+      "ptsPlus": 0,
+      "totalPts": 11774,
+      "tpts": 11.774,
+      "date": "2026-12-02"
     },
     {
       "id": "jeninho-peã£o todo tatuado (w/ mariana fagundes )",
@@ -2033,14 +2033,14 @@
       "track": "PeÃ£o Todo Tatuado (w/ Mariana Fagundes )",
       "streams": 180980339,
       "pts": 743,
-      "move": "+3",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 1,
       "peakCount": 437,
-      "ptsPlus": 7,
-      "totalPts": 1030036,
-      "tpts": 1030.036,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1030779,
+      "tpts": 1030.779,
+      "date": "2026-12-02"
     },
     {
       "id": "felipe e rodrigo-ignora (ao vivo)",
@@ -2050,14 +2050,14 @@
       "track": "Ignora (Ao Vivo)",
       "streams": 202382696,
       "pts": 784,
-      "move": "-3",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 6,
       "peakCount": 105,
-      "ptsPlus": -5,
-      "totalPts": 1144909,
-      "tpts": 1144.909,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1145693,
+      "tpts": 1145.693,
+      "date": "2026-12-02"
     },
     {
       "id": "mc leozinho zs-ta pedindo toma (w/ mc murilo mt , mc dr , dj jhow beats , mc rn do capã£o , mc pelourinho )",
@@ -2067,14 +2067,14 @@
       "track": "Ta Pedindo Toma (w/ MC Murilo MT , Mc DR , DJ JHOW BEATS , MC RN do CapÃ£o , Mc Pelourinho )",
       "streams": 95606683,
       "pts": 565,
-      "move": "-1",
-      "days": 933,
+      "move": "=",
+      "days": 934,
       "peak": 2,
       "peakCount": 405,
-      "ptsPlus": -1,
-      "totalPts": 412178,
-      "tpts": 412.178,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 412743,
+      "tpts": 412.743,
+      "date": "2026-12-02"
     },
     {
       "id": "zã© neto & cristiano-oi, tudo bem? - ao vivo",
@@ -2084,14 +2084,14 @@
       "track": "Oi, Tudo Bem? - Ao Vivo",
       "streams": 80780167,
       "pts": 533,
-      "move": "-1",
-      "days": 933,
+      "move": "=",
+      "days": 934,
       "peak": 8,
       "peakCount": 150,
       "ptsPlus": 0,
-      "totalPts": 385841,
-      "tpts": 385.841,
-      "date": "2026-12-01"
+      "totalPts": 386374,
+      "tpts": 386.374,
+      "date": "2026-12-02"
     },
     {
       "id": "tokiodk-desfile bãlico (w/ pietro zucaratto )",
@@ -2101,14 +2101,14 @@
       "track": "DESFILE BÃLICO (w/ Pietro Zucaratto )",
       "streams": 10993478,
       "pts": 388,
-      "move": "-5",
-      "days": 58,
+      "move": "=",
+      "days": 59,
       "peak": 5,
       "peakCount": 32,
-      "ptsPlus": -9,
-      "totalPts": 18971,
-      "tpts": 18.971,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 19359,
+      "tpts": 19.359,
+      "date": "2026-12-02"
     },
     {
       "id": "felipe e rodrigo-fala pra sua saudade - ao vivo",
@@ -2119,13 +2119,13 @@
       "streams": 16443977,
       "pts": 398,
       "move": "=",
-      "days": 75,
+      "days": 76,
       "peak": 4,
       "peakCount": 19,
-      "ptsPlus": 2,
-      "totalPts": 28921,
-      "tpts": 28.921,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 29319,
+      "tpts": 29.319,
+      "date": "2026-12-02"
     },
     {
       "id": "countrybeat-um peã£o desse (w/ mari fernandez )",
@@ -2135,14 +2135,14 @@
       "track": "Um PeÃ£o Desse (w/ Mari Fernandez )",
       "streams": 72586101,
       "pts": 510,
-      "move": "+1",
-      "days": 817,
+      "move": "=",
+      "days": 818,
       "peak": 5,
       "peakCount": 340,
-      "ptsPlus": 3,
-      "totalPts": 323481,
-      "tpts": 323.481,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 323991,
+      "tpts": 323.991,
+      "date": "2026-12-02"
     },
     {
       "id": "zã© felipe-ai bebãª (w/ felipe amorim )",
@@ -2152,14 +2152,14 @@
       "track": "Ai BebÃª (w/ Felipe Amorim )",
       "streams": 5992502,
       "pts": 372,
-      "move": "-1",
-      "days": 18,
+      "move": "=",
+      "days": 19,
       "peak": 14,
       "peakCount": 5,
-      "ptsPlus": -1,
-      "totalPts": 6583,
-      "tpts": 6.583,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 6955,
+      "tpts": 6.955,
+      "date": "2026-12-02"
     },
     {
       "id": "mc gp-nada pra fazer (casa das p*) (w/ mc meno k , mc ig , brenninho vj , aaron modesto , dj glenner , dj menor pr , dj daltin no beat , mc jvila , mc ryan sp , mc dena , mc negã£o original , vulgo fk )",
@@ -2170,13 +2170,13 @@
       "streams": 18723208,
       "pts": 396,
       "move": "=",
-      "days": 163,
+      "days": 164,
       "peak": 14,
       "peakCount": 67,
-      "ptsPlus": 1,
-      "totalPts": 47898,
-      "tpts": 47.898,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 48294,
+      "tpts": 48.294,
+      "date": "2026-12-02"
     },
     {
       "id": "guilherme & benuto-eu duvido - ao vivo (w/ panda )",
@@ -2187,13 +2187,13 @@
       "streams": 107371956,
       "pts": 575,
       "move": "=",
-      "days": 1786,
+      "days": 1787,
       "peak": 14,
       "peakCount": 171,
-      "ptsPlus": 1,
-      "totalPts": 808585,
-      "tpts": 808.585,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 809160,
+      "tpts": 809.16,
+      "date": "2026-12-02"
     },
     {
       "id": "panda-eu te seguro - ao vivo (w/ mj records )",
@@ -2204,13 +2204,13 @@
       "streams": 357453553,
       "pts": 1082,
       "move": "=",
-      "days": 1786,
+      "days": 1787,
       "peak": 1,
       "peakCount": 453,
       "ptsPlus": 0,
-      "totalPts": 1719246,
-      "tpts": 1719.246,
-      "date": "2026-12-01"
+      "totalPts": 1720328,
+      "tpts": 1720.328,
+      "date": "2026-12-02"
     },
     {
       "id": "mc jvila-exagerado (w/ mc meno k , mc rodrigo do cn , dj glenner )",
@@ -2221,13 +2221,13 @@
       "streams": 81107167,
       "pts": 517,
       "move": "=",
-      "days": 1239,
+      "days": 1240,
       "peak": 5,
       "peakCount": 411,
-      "ptsPlus": 1,
-      "totalPts": 500416,
-      "tpts": 500.416,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 500933,
+      "tpts": 500.933,
+      "date": "2026-12-02"
     },
     {
       "id": "felipe e rodrigo-dois gumes (ao vivo)",
@@ -2237,14 +2237,14 @@
       "track": "Dois Gumes (Ao Vivo)",
       "streams": 86544248,
       "pts": 526,
-      "move": "+1",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 16,
       "peakCount": 221,
-      "ptsPlus": 3,
-      "totalPts": 680863,
-      "tpts": 680.863,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 681389,
+      "tpts": 681.389,
+      "date": "2026-12-02"
     },
     {
       "id": "oldilla-cuida do pet (w/ mc iguinho ct , mc willian , aaron modesto , mc negã£o original , du'l , dj aladin gdb )",
@@ -2254,14 +2254,14 @@
       "track": "Cuida do Pet (w/ Mc Iguinho Ct , MC Willian , Aaron Modesto , Mc NegÃ£o Original , DU'L , Dj Aladin GDB )",
       "streams": 152591191,
       "pts": 659,
-      "move": "-1",
-      "days": 1461,
+      "move": "=",
+      "days": 1462,
       "peak": 1,
       "peakCount": 859,
-      "ptsPlus": -1,
-      "totalPts": 765836,
-      "tpts": 765.836,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 766495,
+      "tpts": 766.495,
+      "date": "2026-12-02"
     },
     {
       "id": "henrique & juliano-ãltima saudade (ao vivo)",
@@ -2271,14 +2271,14 @@
       "track": "Ãltima Saudade (Ao Vivo)",
       "streams": 104913478,
       "pts": 560,
-      "move": "+2",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 14,
       "peakCount": 68,
-      "ptsPlus": 5,
-      "totalPts": 811394,
-      "tpts": 811.394,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 811954,
+      "tpts": 811.954,
+      "date": "2026-12-02"
     },
     {
       "id": "mc jacareì-pau pra toda obra (w/ mc ryan sp , mc lele jp , mc ig )",
@@ -2288,14 +2288,14 @@
       "track": "Pau Pra Toda Obra (w/ MC Ryan SP , Mc Lele JP , Mc IG )",
       "streams": 115183843,
       "pts": 579,
-      "move": "-1",
-      "days": 1302,
+      "move": "=",
+      "days": 1303,
       "peak": 1,
       "peakCount": 99,
-      "ptsPlus": -1,
-      "totalPts": 638442,
-      "tpts": 638.442,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 639021,
+      "tpts": 639.021,
+      "date": "2026-12-02"
     },
     {
       "id": "jãºnior e cã©zar-cheiro de culpado - ao vivo",
@@ -2305,14 +2305,14 @@
       "track": "Cheiro De Culpado - Ao Vivo",
       "streams": 178239674,
       "pts": 705,
-      "move": "-1",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 3,
       "peakCount": 100,
-      "ptsPlus": -1,
-      "totalPts": 1095292,
-      "tpts": 1095.292,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1095997,
+      "tpts": 1095.997,
+      "date": "2026-12-02"
     },
     {
       "id": "murilo huff-sã³ com ela - ao vivo (w/ matheus fernandes )",
@@ -2323,13 +2323,13 @@
       "streams": 91666670,
       "pts": 527,
       "move": "=",
-      "days": 1325,
+      "days": 1326,
       "peak": 6,
       "peakCount": 188,
-      "ptsPlus": 1,
-      "totalPts": 594029,
-      "tpts": 594.029,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 594556,
+      "tpts": 594.556,
+      "date": "2026-12-02"
     },
     {
       "id": "dj biel do furduncinho-mentira ou verdade (w/ mc jvila )",
@@ -2340,13 +2340,13 @@
       "streams": 35960543,
       "pts": 411,
       "move": "=",
-      "days": 213,
+      "days": 214,
       "peak": 13,
       "peakCount": 36,
-      "ptsPlus": 1,
-      "totalPts": 83542,
-      "tpts": 83.542,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 83953,
+      "tpts": 83.953,
+      "date": "2026-12-02"
     },
     {
       "id": "countrybeat-pegada bruta (w/ mariana fagundes )",
@@ -2357,13 +2357,13 @@
       "streams": 23207913,
       "pts": 383,
       "move": "=",
-      "days": 234,
+      "days": 235,
       "peak": 30,
       "peakCount": 92,
-      "ptsPlus": 1,
-      "totalPts": 78184,
-      "tpts": 78.184,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 78567,
+      "tpts": 78.567,
+      "date": "2026-12-02"
     },
     {
       "id": "luan santana-olha a moral - ao vivo",
@@ -2374,13 +2374,13 @@
       "streams": 6941897,
       "pts": 348,
       "move": "=",
-      "days": 54,
+      "days": 55,
       "peak": 32,
       "peakCount": 15,
-      "ptsPlus": 1,
-      "totalPts": 16838,
-      "tpts": 16.838,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 17186,
+      "tpts": 17.186,
+      "date": "2026-12-02"
     },
     {
       "id": "zã© neto & cristiano-plano c - ao vivo",
@@ -2391,13 +2391,13 @@
       "streams": 34810381,
       "pts": 403,
       "move": "=",
-      "days": 397,
+      "days": 398,
       "peak": 18,
       "peakCount": 66,
-      "ptsPlus": 1,
-      "totalPts": 132295,
-      "tpts": 132.295,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 132698,
+      "tpts": 132.698,
+      "date": "2026-12-02"
     },
     {
       "id": "mc lele jp-famoso ãmã£ | o poderoso chatã£o (w/ mc poze do rodo , mc leozinho zs , dj gordinho da vf )",
@@ -2407,14 +2407,14 @@
       "track": "Famoso ÃmÃ£ | O poderoso chatÃ£o (w/ Mc Poze do Rodo , MC Leozinho ZS , DJ GORDINHO DA VF )",
       "streams": 164265296,
       "pts": 665,
-      "move": "+1",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 2,
       "peakCount": 64,
-      "ptsPlus": 3,
-      "totalPts": 1051598,
-      "tpts": 1051.598,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1052263,
+      "tpts": 1052.263,
+      "date": "2026-12-02"
     },
     {
       "id": "pedro e benicio-lembranã§a boa",
@@ -2424,14 +2424,14 @@
       "track": "LembranÃ§a Boa",
       "streams": 67781888,
       "pts": 466,
-      "move": "+1",
-      "days": 1124,
+      "move": "=",
+      "days": 1125,
       "peak": 17,
       "peakCount": 215,
-      "ptsPlus": 3,
-      "totalPts": 399446,
-      "tpts": 399.446,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 399912,
+      "tpts": 399.912,
+      "date": "2026-12-02"
     },
     {
       "id": "mc vn cria-ritmo era uma vez (fantasy) (w/ mc bf , dj oreia 074 , fortuna music group )",
@@ -2441,14 +2441,14 @@
       "track": "Ritmo Era Uma Vez (Fantasy) (w/ MC BF , DJ Oreia 074 , Fortuna Music Group )",
       "streams": 20016068,
       "pts": 367,
-      "move": "-2",
-      "days": 156,
+      "move": "=",
+      "days": 157,
       "peak": 15,
       "peakCount": 37,
-      "ptsPlus": -3,
-      "totalPts": 55788,
-      "tpts": 55.788,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 56155,
+      "tpts": 56.155,
+      "date": "2026-12-02"
     },
     {
       "id": "mari fernandez-telefone sem fio - ao vivo",
@@ -2458,14 +2458,14 @@
       "track": "Telefone Sem Fio - Ao Vivo",
       "streams": 40401063,
       "pts": 406,
-      "move": "+1",
-      "days": 293,
+      "move": "=",
+      "days": 294,
       "peak": 15,
       "peakCount": 74,
-      "ptsPlus": 2,
-      "totalPts": 110414,
-      "tpts": 110.414,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 110820,
+      "tpts": 110.82,
+      "date": "2026-12-02"
     },
     {
       "id": "dg e batidã£o stronda-resenha dos amigos 3.0 ( especial ) (w/ iguzin , dlima7 , bernardo gomes , davi motta , du love , ana liz , sofia reis )",
@@ -2475,14 +2475,14 @@
       "track": "Resenha dos Amigos 3.0 ( Especial ) (w/ Iguzin , DLIMA7 , Bernardo Gomes , Davi Motta , Du Love , Ana Liz , Sofia Reis )",
       "streams": 1893905,
       "pts": 326,
-      "move": "+10",
-      "days": 18,
+      "move": "=",
+      "days": 19,
       "peak": 40,
-      "peakCount": 18,
-      "ptsPlus": 21,
-      "totalPts": 3433,
-      "tpts": 3.433,
-      "date": "2026-12-01"
+      "peakCount": 19,
+      "ptsPlus": 0,
+      "totalPts": 3759,
+      "tpts": 3.759,
+      "date": "2026-12-02"
     },
     {
       "id": "dj andreoli-menos foco mais ansiedade (ce ta nervosa) (w/ mc jacareì , mc ryan sp , mc luuky , mc lele jp , zanolini )",
@@ -2492,14 +2492,14 @@
       "track": "Menos Foco Mais Ansiedade (Ce Ta Nervosa) (w/ Mc JacareÌ , MC Ryan SP , MC LUUKY , Mc Lele JP , ZANOLINI )",
       "streams": 90789879,
       "pts": 505,
-      "move": "-2",
-      "days": 1461,
+      "move": "=",
+      "days": 1462,
       "peak": 8,
       "peakCount": 202,
-      "ptsPlus": -3,
-      "totalPts": 634726,
-      "tpts": 634.726,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 635231,
+      "tpts": 635.231,
+      "date": "2026-12-02"
     },
     {
       "id": "wesley safadã£o-displicente - ao vivo (w/ rey vaqueiro )",
@@ -2509,14 +2509,14 @@
       "track": "Displicente - Ao Vivo (w/ Rey Vaqueiro )",
       "streams": 61187115,
       "pts": 443,
-      "move": "+1",
-      "days": 1593,
+      "move": "=",
+      "days": 1594,
       "peak": 24,
       "peakCount": 118,
-      "ptsPlus": 3,
-      "totalPts": 526986,
-      "tpts": 526.986,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 527429,
+      "tpts": 527.429,
+      "date": "2026-12-02"
     },
     {
       "id": "danilo e davi-mulher nunca foi pra menino - ao vivo",
@@ -2526,14 +2526,14 @@
       "track": "Mulher Nunca Foi Pra Menino - Ao Vivo",
       "streams": 37849976,
       "pts": 393,
-      "move": "-2",
-      "days": 899,
+      "move": "=",
+      "days": 900,
       "peak": 25,
       "peakCount": 69,
-      "ptsPlus": -3,
-      "totalPts": 254624,
-      "tpts": 254.624,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 255017,
+      "tpts": 255.017,
+      "date": "2026-12-02"
     },
     {
       "id": "mc ig-contagem regressiva 2 (w/ mc ryan sp , menã³ prodã­gio , mc meno k , dj tc , mc jvila , muc4 , mc lele jp )",
@@ -2543,14 +2543,14 @@
       "track": "Contagem Regressiva 2 (w/ MC Ryan SP , MenÃ³ ProdÃ­gio , MC Meno K , Dj TC , MC Jvila , MUC4 , Mc Lele JP )",
       "streams": 13024064,
       "pts": 341,
-      "move": "+4",
-      "days": 181,
+      "move": "=",
+      "days": 182,
       "peak": 37,
       "peakCount": 67,
-      "ptsPlus": 9,
-      "totalPts": 37307,
-      "tpts": 37.307,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 37648,
+      "tpts": 37.648,
+      "date": "2026-12-02"
     },
     {
       "id": "panda-baqueado - ao vivo (w/ ãcaro e gilmar , mj records )",
@@ -2560,14 +2560,14 @@
       "track": "Baqueado - Ao Vivo (w/ Ãcaro e Gilmar , MJ Records )",
       "streams": 277873419,
       "pts": 878,
-      "move": "+1",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 21,
       "peakCount": 49,
-      "ptsPlus": 2,
-      "totalPts": 1455411,
-      "tpts": 1455.411,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1456289,
+      "tpts": 1456.289,
+      "date": "2026-12-02"
     },
     {
       "id": "zezã© di camargo & luciano-irmã£o da lua, amigo das estrelas",
@@ -2577,14 +2577,14 @@
       "track": "IrmÃ£o da Lua, Amigo das Estrelas",
       "streams": 68487247,
       "pts": 450,
-      "move": "+10",
-      "days": 1506,
+      "move": "=",
+      "days": 1507,
       "peak": 11,
       "peakCount": 123,
-      "ptsPlus": 21,
-      "totalPts": 536074,
-      "tpts": 536.074,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 536524,
+      "tpts": 536.524,
+      "date": "2026-12-02"
     },
     {
       "id": "dj oreia-diã¡rio de um cafajeste (w/ mc lele jp , mc meno k , mc ryan sp , mc tuto , mc negã£o original )",
@@ -2595,13 +2595,13 @@
       "streams": 241697698,
       "pts": 800,
       "move": "=",
-      "days": 1786,
+      "days": 1787,
       "peak": 1,
       "peakCount": 151,
       "ptsPlus": 0,
-      "totalPts": 1365421,
-      "tpts": 1365.421,
-      "date": "2026-12-01"
+      "totalPts": 1366221,
+      "tpts": 1366.221,
+      "date": "2026-12-02"
     },
     {
       "id": "grupo menos ã mais-p do pecado - ao vivo (w/ simone mendes )",
@@ -2611,14 +2611,14 @@
       "track": "P do Pecado - Ao Vivo (w/ Simone Mendes )",
       "streams": 482493732,
       "pts": 1289,
-      "move": "+5",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 7,
       "peakCount": 55,
-      "ptsPlus": 10,
-      "totalPts": 2282802,
-      "tpts": 2282.802,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 2284091,
+      "tpts": 2284.091,
+      "date": "2026-12-02"
     },
     {
       "id": "felipe e rodrigo-cuidar de mim - ao vivo",
@@ -2628,14 +2628,14 @@
       "track": "Cuidar de Mim - Ao Vivo",
       "streams": 8321153,
       "pts": 321,
-      "move": "-7",
-      "days": 75,
+      "move": "=",
+      "days": 76,
       "peak": 40,
       "peakCount": 13,
-      "ptsPlus": -13,
-      "totalPts": 21972,
-      "tpts": 21.972,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 22293,
+      "tpts": 22.293,
+      "date": "2026-12-02"
     },
     {
       "id": "jorge & mateus-primavera",
@@ -2645,14 +2645,14 @@
       "track": "Primavera",
       "streams": 15293472,
       "pts": 333,
-      "move": "-5",
-      "days": 135,
+      "move": "=",
+      "days": 136,
       "peak": 20,
       "peakCount": 36,
-      "ptsPlus": -9,
-      "totalPts": 44422,
-      "tpts": 44.422,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 44755,
+      "tpts": 44.755,
+      "date": "2026-12-02"
     },
     {
       "id": "mc jacareì-carnã­voro (w/ mc lele jp , mc negã£o original , dj japa nk )",
@@ -2662,14 +2662,14 @@
       "track": "CarnÃ­voro (w/ Mc Lele JP , Mc NegÃ£o Original , DJ Japa NK )",
       "streams": 190099304,
       "pts": 687,
-      "move": "-2",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 7,
       "peakCount": 117,
-      "ptsPlus": -4,
-      "totalPts": 1161446,
-      "tpts": 1161.446,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1162133,
+      "tpts": 1162.133,
+      "date": "2026-12-02"
     },
     {
       "id": "mc iguinho ct-grwm (w/ dj aladin gdb , mc willian , mc luuky , mc gp , du'l )",
@@ -2679,14 +2679,14 @@
       "track": "GRWM (w/ Dj Aladin GDB , MC Willian , MC LUUKY , MC GP , DU'L )",
       "streams": 51153253,
       "pts": 402,
-      "move": "-8",
-      "days": 595,
+      "move": "=",
+      "days": 596,
       "peak": 10,
       "peakCount": 158,
-      "ptsPlus": -16,
-      "totalPts": 229597,
-      "tpts": 229.597,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 229999,
+      "tpts": 229.999,
+      "date": "2026-12-02"
     },
     {
       "id": "vitinho imperador-eu me apaixonei",
@@ -2696,14 +2696,14 @@
       "track": "Eu Me Apaixonei",
       "streams": 281232438,
       "pts": 869,
-      "move": "+5",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 13,
       "peakCount": 49,
-      "ptsPlus": 10,
-      "totalPts": 1500084,
-      "tpts": 1500.084,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1500953,
+      "tpts": 1500.953,
+      "date": "2026-12-02"
     },
     {
       "id": "kaique e felipe-imagina se me odiasse - ao vivo",
@@ -2713,14 +2713,14 @@
       "track": "Imagina Se Me Odiasse - Ao Vivo",
       "streams": 20563183,
       "pts": 336,
-      "move": "-3",
-      "days": 345,
+      "move": "=",
+      "days": 346,
       "peak": 50,
       "peakCount": 44,
-      "ptsPlus": -5,
-      "totalPts": 74270,
-      "tpts": 74.27,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 74606,
+      "tpts": 74.606,
+      "date": "2026-12-02"
     },
     {
       "id": "joã£o gustavo e murilo-nem balancei (w/ panda )",
@@ -2730,14 +2730,14 @@
       "track": "Nem Balancei (w/ Panda )",
       "streams": 20935943,
       "pts": 335,
-      "move": "-3",
-      "days": 209,
+      "move": "=",
+      "days": 210,
       "peak": 28,
       "peakCount": 61,
-      "ptsPlus": -5,
-      "totalPts": 70850,
-      "tpts": 70.85,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 71185,
+      "tpts": 71.185,
+      "date": "2026-12-02"
     },
     {
       "id": "diego & victor hugo-tubarãµes - ao vivo",
@@ -2747,14 +2747,14 @@
       "track": "TubarÃµes - Ao Vivo",
       "streams": 457015168,
       "pts": 1221,
-      "move": "-2",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 18,
       "peakCount": 56,
-      "ptsPlus": -4,
-      "totalPts": 2162414,
-      "tpts": 2162.414,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 2163635,
+      "tpts": 2163.635,
+      "date": "2026-12-02"
     },
     {
       "id": "turma do pagode-bebe e vem me procurar / quem ama sente saudade (ao vivo) (w/ grupo menos ã mais )",
@@ -2764,14 +2764,14 @@
       "track": "Bebe e Vem Me Procurar / Quem Ama Sente Saudade (Ao Vivo) (w/ Grupo Menos Ã Mais )",
       "streams": 255216414,
       "pts": 808,
-      "move": "+8",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 51,
       "peakCount": 53,
-      "ptsPlus": 16,
-      "totalPts": 1209454,
-      "tpts": 1209.454,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1210262,
+      "tpts": 1210.262,
+      "date": "2026-12-02"
     },
     {
       "id": "iguzin-oh galega da porra | meu vã­cio ã© galega (w/ dlima7 )",
@@ -2781,14 +2781,14 @@
       "track": "Oh Galega da Porra | Meu VÃ­cio Ã© Galega (w/ DLIMA7 )",
       "streams": 1076119,
       "pts": 288,
-      "move": "+20",
-      "days": 10,
+      "move": "=",
+      "days": 11,
       "peak": 58,
-      "peakCount": 10,
-      "ptsPlus": 40,
-      "totalPts": 1797,
-      "tpts": 1.797,
-      "date": "2026-12-01"
+      "peakCount": 11,
+      "ptsPlus": 0,
+      "totalPts": 2085,
+      "tpts": 2.085,
+      "date": "2026-12-02"
     },
     {
       "id": "kaique e felipe-role perfeito - ao vivo (w/ countrybeat )",
@@ -2798,14 +2798,14 @@
       "track": "Role Perfeito - Ao Vivo (w/ CountryBeat )",
       "streams": 32787074,
       "pts": 351,
-      "move": "-4",
-      "days": 534,
+      "move": "=",
+      "days": 535,
       "peak": 49,
       "peakCount": 83,
-      "ptsPlus": -7,
-      "totalPts": 139201,
-      "tpts": 139.201,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 139552,
+      "tpts": 139.552,
+      "date": "2026-12-02"
     },
     {
       "id": "danilo e davi-nã£o mexe nas minhas gavetas - ao vivo",
@@ -2815,14 +2815,14 @@
       "track": "NÃ£o Mexe nas Minhas Gavetas - Ao Vivo",
       "streams": 128054472,
       "pts": 543,
-      "move": "+7",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 8,
       "peakCount": 118,
-      "ptsPlus": 15,
-      "totalPts": 914073,
-      "tpts": 914.073,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 914616,
+      "tpts": 914.616,
+      "date": "2026-12-02"
     },
     {
       "id": "mc ryan sp-set boca 09 (w/ mc meno k , mc gp , dj daltin no beat , mc jvila , mc lele jp , mc leozin , mc bruninho da praia , dj glenner )",
@@ -2832,14 +2832,14 @@
       "track": "SET BOCA 09 (w/ MC Meno K , MC GP , Dj Daltin no Beat , MC Jvila , Mc Lele JP , Mc Leozin , Mc Bruninho da Praia , DJ Glenner )",
       "streams": 38241269,
       "pts": 358,
-      "move": "-2",
-      "days": 493,
+      "move": "=",
+      "days": 494,
       "peak": 21,
       "peakCount": 103,
-      "ptsPlus": -3,
-      "totalPts": 169573,
-      "tpts": 169.573,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 169931,
+      "tpts": 169.931,
+      "date": "2026-12-02"
     },
     {
       "id": "henry freitas-me fala qual necessidade - ao vivo",
@@ -2850,13 +2850,13 @@
       "streams": 96656625,
       "pts": 475,
       "move": "=",
-      "days": 1786,
+      "days": 1787,
       "peak": 12,
       "peakCount": 180,
-      "ptsPlus": 1,
-      "totalPts": 740604,
-      "tpts": 740.604,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 741079,
+      "tpts": 741.079,
+      "date": "2026-12-02"
     },
     {
       "id": "zã© vaqueiro-traidor (w/ paula fernandes )",
@@ -2866,14 +2866,14 @@
       "track": "Traidor (w/ Paula Fernandes )",
       "streams": 19858565,
       "pts": 316,
-      "move": "-6",
-      "days": 270,
+      "move": "=",
+      "days": 271,
       "peak": 45,
       "peakCount": 72,
-      "ptsPlus": -12,
-      "totalPts": 73584,
-      "tpts": 73.584,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 73900,
+      "tpts": 73.9,
+      "date": "2026-12-02"
     },
     {
       "id": "mc neguinho do morro-quando eu tomo gin de 10 (w/ mc nina , mitos entretenimento )",
@@ -2884,13 +2884,13 @@
       "streams": 52347721,
       "pts": 381,
       "move": "=",
-      "days": 1151,
+      "days": 1152,
       "peak": 22,
       "peakCount": 291,
-      "ptsPlus": 1,
-      "totalPts": 392222,
-      "tpts": 392.222,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 392603,
+      "tpts": 392.603,
+      "date": "2026-12-02"
     },
     {
       "id": "dj japa nk-posso atã© nã£o te dar flores (w/ mc meno k , mc ryan sp , mc jacareì , dj davi dogdog )",
@@ -2900,14 +2900,14 @@
       "track": "Posso AtÃ© NÃ£o Te Dar Flores (w/ MC Meno K , MC Ryan SP , Mc JacareÌ , DJ DAVI DOGDOG )",
       "streams": 415445235,
       "pts": 1119,
-      "move": "-2",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 10,
       "peakCount": 17,
-      "ptsPlus": -3,
-      "totalPts": 2040685,
-      "tpts": 2040.685,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 2041804,
+      "tpts": 2041.804,
+      "date": "2026-12-02"
     },
     {
       "id": "dg e batidã£o stronda-resenha dos amigos 1.0 ( especial ) (w/ iguzin , dlima7 , bernardo gomes , davi motta , sofia reis , ana liz )",
@@ -2917,14 +2917,14 @@
       "track": "Resenha dos Amigos 1.0 ( Especial ) (w/ Iguzin , DLIMA7 , Bernardo Gomes , Davi Motta , Sofia Reis , Ana Liz )",
       "streams": 1278469,
       "pts": 273,
-      "move": "+15",
-      "days": 13,
+      "move": "=",
+      "days": 14,
       "peak": 66,
-      "peakCount": 13,
-      "ptsPlus": 31,
-      "totalPts": 2145,
-      "tpts": 2.145,
-      "date": "2026-12-01"
+      "peakCount": 14,
+      "ptsPlus": 0,
+      "totalPts": 2418,
+      "tpts": 2.418,
+      "date": "2026-12-02"
     },
     {
       "id": "henrique & juliano-saudade de quem eu sou (ao vivo)",
@@ -2934,14 +2934,14 @@
       "track": "Saudade De Quem Eu Sou (Ao Vivo)",
       "streams": 67870244,
       "pts": 406,
-      "move": "-7",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 42,
       "peakCount": 66,
-      "ptsPlus": -14,
-      "totalPts": 593809,
-      "tpts": 593.809,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 594215,
+      "tpts": 594.215,
+      "date": "2026-12-02"
     },
     {
       "id": "diego & victor hugo-moã§a pra casar - ao vivo",
@@ -2951,14 +2951,14 @@
       "track": "MoÃ§a Pra Casar - Ao Vivo",
       "streams": 40689084,
       "pts": 349,
-      "move": "-2",
-      "days": 328,
+      "move": "=",
+      "days": 329,
       "peak": 30,
       "peakCount": 67,
-      "ptsPlus": -3,
-      "totalPts": 100894,
-      "tpts": 100.894,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 101243,
+      "tpts": 101.243,
+      "date": "2026-12-02"
     },
     {
       "id": "grupo menos ã mais-coraã§ã£o partido (corazã³n partã­o) - ao vivo",
@@ -2968,14 +2968,14 @@
       "track": "CoraÃ§Ã£o Partido (CorazÃ³n PartÃ­o) - Ao Vivo",
       "streams": 485827399,
       "pts": 1254,
-      "move": "+6",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 30,
       "peakCount": 64,
-      "ptsPlus": 12,
-      "totalPts": 2163348,
-      "tpts": 2163.348,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 2164602,
+      "tpts": 2164.602,
+      "date": "2026-12-02"
     },
     {
       "id": "george henrique & rodrigo-uma galera chora - ao vivo (w/ zã© neto & cristiano )",
@@ -2985,14 +2985,14 @@
       "track": "Uma Galera Chora - Ao Vivo (w/ ZÃ© Neto & Cristiano )",
       "streams": 14106868,
       "pts": 291,
-      "move": "-2",
-      "days": 175,
+      "move": "=",
+      "days": 176,
       "peak": 42,
       "peakCount": 36,
-      "ptsPlus": -3,
-      "totalPts": 48370,
-      "tpts": 48.37,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 48661,
+      "tpts": 48.661,
+      "date": "2026-12-02"
     },
     {
       "id": "murilo huff-saudade estranha - du nada - ao vivo",
@@ -3002,14 +3002,14 @@
       "track": "Saudade Estranha - Du Nada - Ao Vivo",
       "streams": 38952785,
       "pts": 339,
-      "move": "-10",
-      "days": 438,
+      "move": "=",
+      "days": 439,
       "peak": 13,
       "peakCount": 10,
-      "ptsPlus": -20,
-      "totalPts": 163348,
-      "tpts": 163.348,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 163687,
+      "tpts": 163.687,
+      "date": "2026-12-02"
     },
     {
       "id": "danilo e davi-apaga apaga apaga - ao vivo",
@@ -3019,14 +3019,14 @@
       "track": "Apaga Apaga Apaga - Ao Vivo",
       "streams": 391186026,
       "pts": 1055,
-      "move": "-3",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 12,
       "peakCount": 42,
-      "ptsPlus": -6,
-      "totalPts": 1943054,
-      "tpts": 1943.054,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1944109,
+      "tpts": 1944.109,
+      "date": "2026-12-02"
     },
     {
       "id": "deu bã£o-exigente (w/ luan pereira , bison e comassetto )",
@@ -3036,14 +3036,14 @@
       "track": "Exigente (w/ Luan Pereira , Bison e Comassetto )",
       "streams": 9293491,
       "pts": 275,
-      "move": "-1",
-      "days": 82,
+      "move": "=",
+      "days": 83,
       "peak": 33,
       "peakCount": 35,
-      "ptsPlus": -1,
-      "totalPts": 24659,
-      "tpts": 24.659,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 24934,
+      "tpts": 24.934,
+      "date": "2026-12-02"
     },
     {
       "id": "marã­lia mendonã§a-foi por conveniãªncia",
@@ -3053,14 +3053,14 @@
       "track": "Foi por ConveniÃªncia",
       "streams": 92107592,
       "pts": 442,
-      "move": "-3",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 15,
       "peakCount": 76,
-      "ptsPlus": -5,
-      "totalPts": 741551,
-      "tpts": 741.551,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 741993,
+      "tpts": 741.993,
+      "date": "2026-12-02"
     },
     {
       "id": "pedro e benicio-os cara mexe (w/ diego & victor hugo )",
@@ -3070,14 +3070,14 @@
       "track": "OS CARA MEXE (w/ Diego & Victor Hugo )",
       "streams": 10081999,
       "pts": 273,
-      "move": "-5",
-      "days": 111,
+      "move": "=",
+      "days": 112,
       "peak": 51,
       "peakCount": 67,
-      "ptsPlus": -9,
-      "totalPts": 26622,
-      "tpts": 26.622,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 26895,
+      "tpts": 26.895,
+      "date": "2026-12-02"
     },
     {
       "id": "henrique & juliano-seja ex (ao vivo)",
@@ -3087,14 +3087,14 @@
       "track": "Seja Ex (Ao Vivo)",
       "streams": 68219124,
       "pts": 389,
-      "move": "+4",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 41,
       "peakCount": 45,
-      "ptsPlus": 9,
-      "totalPts": 605422,
-      "tpts": 605.422,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 605811,
+      "tpts": 605.811,
+      "date": "2026-12-02"
     },
     {
       "id": "matheus vargas-desocupa (w/ cleber & cauan )",
@@ -3104,14 +3104,14 @@
       "track": "Desocupa (w/ Cleber & Cauan )",
       "streams": 113691687,
       "pts": 480,
-      "move": "+2",
-      "days": 288,
+      "move": "=",
+      "days": 289,
       "peak": 60,
       "peakCount": 52,
-      "ptsPlus": 5,
-      "totalPts": 114922,
-      "tpts": 114.922,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 115402,
+      "tpts": 115.402,
+      "date": "2026-12-02"
     },
     {
       "id": "matheus & kauan-meu silãªncio - ao vivo (w/ simone mendes )",
@@ -3121,14 +3121,14 @@
       "track": "Meu SilÃªncio - Ao Vivo (w/ Simone Mendes )",
       "streams": 68987027,
       "pts": 387,
-      "move": "-4",
-      "days": 1606,
+      "move": "=",
+      "days": 1607,
       "peak": 23,
       "peakCount": 156,
-      "ptsPlus": -7,
-      "totalPts": 558682,
-      "tpts": 558.682,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 559069,
+      "tpts": 559.069,
+      "date": "2026-12-02"
     },
     {
       "id": "ãcaro e gilmar-imagina vocãª",
@@ -3138,14 +3138,14 @@
       "track": "Imagina VocÃª",
       "streams": 34601950,
       "pts": 315,
-      "move": "-6",
-      "days": 397,
+      "move": "=",
+      "days": 398,
       "peak": 20,
       "peakCount": 68,
-      "ptsPlus": -11,
-      "totalPts": 135423,
-      "tpts": 135.423,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 135738,
+      "tpts": 135.738,
+      "date": "2026-12-02"
     },
     {
       "id": "2zdinizz-beatriz (w/ leborato , hhr )",
@@ -3155,14 +3155,14 @@
       "track": "Beatriz (w/ Leborato , HHR )",
       "streams": 111119756,
       "pts": 468,
-      "move": "-3",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 12,
       "peakCount": 92,
-      "ptsPlus": -6,
-      "totalPts": 822719,
-      "tpts": 822.719,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 823187,
+      "tpts": 823.187,
+      "date": "2026-12-02"
     },
     {
       "id": "ferrugem-arrependidaã§o",
@@ -3172,14 +3172,14 @@
       "track": "ArrependidaÃ§o",
       "streams": 87627049,
       "pts": 419,
-      "move": "+3",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 22,
       "peakCount": 1,
-      "ptsPlus": 7,
-      "totalPts": 707477,
-      "tpts": 707.477,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 707896,
+      "tpts": 707.896,
+      "date": "2026-12-02"
     },
     {
       "id": "mc jacareì-ã ruim ver os outros vivendo (ex ã ex) (w/ mc ig , mc tuto )",
@@ -3189,14 +3189,14 @@
       "track": "Ã Ruim Ver Os Outros Vivendo (Ex Ã Ex) (w/ Mc IG , MC Tuto )",
       "streams": 18221464,
       "pts": 275,
-      "move": "+1",
-      "days": 282,
+      "move": "=",
+      "days": 283,
       "peak": 59,
       "peakCount": 68,
-      "ptsPlus": 2,
-      "totalPts": 58624,
-      "tpts": 58.624,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 58899,
+      "tpts": 58.899,
+      "date": "2026-12-02"
     },
     {
       "id": "henrique & juliano-atã© vocãª voltar",
@@ -3206,14 +3206,14 @@
       "track": "AtÃ© VocÃª Voltar",
       "streams": 141617823,
       "pts": 525,
-      "move": "+7",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 39,
       "peakCount": 68,
-      "ptsPlus": 15,
-      "totalPts": 883390,
-      "tpts": 883.39,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 883915,
+      "tpts": 883.915,
+      "date": "2026-12-02"
     },
     {
       "id": "pedro sampaio-bate coxa (w/ mc iguinho ct , gordinho bolado , mc marsha )",
@@ -3223,14 +3223,14 @@
       "track": "BATE COXA (w/ Mc Iguinho Ct , Gordinho Bolado , MC Marsha )",
       "streams": 869066,
       "pts": 236,
-      "move": "+12",
-      "days": 7,
+      "move": "=",
+      "days": 8,
       "peak": 67,
       "peakCount": 3,
-      "ptsPlus": 25,
-      "totalPts": 1676,
-      "tpts": 1.676,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1912,
+      "tpts": 1.912,
+      "date": "2026-12-02"
     },
     {
       "id": "legiã£o urbana-tempo perdido",
@@ -3240,14 +3240,14 @@
       "track": "Tempo Perdido",
       "streams": 213291611,
       "pts": 667,
-      "move": "+6",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 40,
       "peakCount": 100,
-      "ptsPlus": 13,
-      "totalPts": 1080610,
-      "tpts": 1080.61,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1081277,
+      "tpts": 1081.277,
+      "date": "2026-12-02"
     },
     {
       "id": "hugo & guilherme-no peito do cara - ao vivo",
@@ -3257,14 +3257,14 @@
       "track": "No Peito do Cara - Ao Vivo",
       "streams": 6418534,
       "pts": 243,
-      "move": "-10",
-      "days": 66,
+      "move": "=",
+      "days": 67,
       "peak": 42,
       "peakCount": 24,
-      "ptsPlus": -20,
-      "totalPts": 16194,
-      "tpts": 16.194,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 16437,
+      "tpts": 16.437,
+      "date": "2026-12-02"
     },
     {
       "id": "kamisa 10-5 letras - ao vivo",
@@ -3274,14 +3274,14 @@
       "track": "5 Letras - Ao Vivo",
       "streams": 17813132,
       "pts": 264,
-      "move": "+1",
-      "days": 249,
+      "move": "=",
+      "days": 250,
       "peak": 57,
       "peakCount": 45,
-      "ptsPlus": 2,
-      "totalPts": 47841,
-      "tpts": 47.841,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 48105,
+      "tpts": 48.105,
+      "date": "2026-12-02"
     },
     {
       "id": "panda-calcinha de renda - ao vivo (w/ gusttavo lima , mj records )",
@@ -3291,14 +3291,14 @@
       "track": "Calcinha de Renda - Ao Vivo (w/ Gusttavo Lima , MJ Records )",
       "streams": 109532050,
       "pts": 449,
-      "move": "-1",
-      "days": 13,
+      "move": "=",
+      "days": 14,
       "peak": 87,
       "peakCount": 12,
-      "ptsPlus": -2,
-      "totalPts": 4976,
-      "tpts": 4.976,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 5425,
+      "tpts": 5.425,
+      "date": "2026-12-02"
     },
     {
       "id": "rincon-nã£o ã© pressa, ã© pressã£o (w/ ana castela , dj boss )",
@@ -3309,13 +3309,13 @@
       "streams": 39330328,
       "pts": 304,
       "move": "=",
-      "days": 556,
+      "days": 557,
       "peak": 8,
       "peakCount": 133,
       "ptsPlus": 0,
-      "totalPts": 187437,
-      "tpts": 187.437,
-      "date": "2026-12-01"
+      "totalPts": 187741,
+      "tpts": 187.741,
+      "date": "2026-12-02"
     },
     {
       "id": "mc negã£o original-vou pela madrugada (w/ mc jvila , mc willian , dj japa nk , mc meno k , dj guh mix )",
@@ -3325,14 +3325,14 @@
       "track": "Vou pela Madrugada (w/ MC Jvila , MC Willian , DJ Japa NK , MC Meno K , DJ Guh Mix )",
       "streams": 153764832,
       "pts": 535,
-      "move": "+3",
-      "days": 229,
+      "move": "=",
+      "days": 230,
       "peak": 73,
       "peakCount": 31,
-      "ptsPlus": 6,
-      "totalPts": 109294,
-      "tpts": 109.294,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 109829,
+      "tpts": 109.829,
+      "date": "2026-12-02"
     },
     {
       "id": "luan pereira-hollywood - ao vivo (w/ heitor santos )",
@@ -3342,14 +3342,14 @@
       "track": "HOLLYWOOD - Ao Vivo (w/ Heitor Santos )",
       "streams": 2166955,
       "pts": 224,
-      "move": "+9",
-      "days": 27,
+      "move": "=",
+      "days": 28,
       "peak": 91,
-      "peakCount": 16,
-      "ptsPlus": 18,
-      "totalPts": 3512,
-      "tpts": 3.512,
-      "date": "2026-12-01"
+      "peakCount": 17,
+      "ptsPlus": 0,
+      "totalPts": 3736,
+      "tpts": 3.736,
+      "date": "2026-12-02"
     },
     {
       "id": "mc ig-mente barulhenta (w/ mc lele jp , dj oreia , dj noiskita )",
@@ -3359,14 +3359,14 @@
       "track": "Mente Barulhenta (w/ Mc Lele JP , DJ Oreia , DJ Noiskita )",
       "streams": 89864285,
       "pts": 401,
-      "move": "-7",
-      "days": 1730,
+      "move": "=",
+      "days": 1731,
       "peak": 9,
       "peakCount": 335,
-      "ptsPlus": -14,
-      "totalPts": 717730,
-      "tpts": 717.73,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 718131,
+      "tpts": 718.131,
+      "date": "2026-12-02"
     },
     {
       "id": "lucas & higor-flash - ao vivo",
@@ -3376,14 +3376,14 @@
       "track": "Flash - Ao Vivo",
       "streams": 36298444,
       "pts": 290,
-      "move": "-11",
-      "days": 859,
+      "move": "=",
+      "days": 860,
       "peak": 13,
       "peakCount": 228,
-      "ptsPlus": -21,
-      "totalPts": 222877,
-      "tpts": 222.877,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 223167,
+      "tpts": 223.167,
+      "date": "2026-12-02"
     },
     {
       "id": "heitor santos-noite fracassada",
@@ -3393,14 +3393,14 @@
       "track": "Noite Fracassada",
       "streams": 29348296,
       "pts": 274,
-      "move": "+3",
-      "days": 579,
+      "move": "=",
+      "days": 580,
       "peak": 35,
       "peakCount": 169,
-      "ptsPlus": 7,
-      "totalPts": 150861,
-      "tpts": 150.861,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 151135,
+      "tpts": 151.135,
+      "date": "2026-12-02"
     },
     {
       "id": "mc ryan sp-bandoleira (w/ nego trufa , dj glenner , dj daltin no beat , mc meno k , mc lele jp , mc jvila )",
@@ -3410,14 +3410,14 @@
       "track": "Bandoleira (w/ Nego Trufa , DJ Glenner , Dj Daltin no Beat , MC Meno K , Mc Lele JP , MC Jvila )",
       "streams": 16444755,
       "pts": 246,
-      "move": "-9",
-      "days": 181,
+      "move": "=",
+      "days": 182,
       "peak": 23,
       "peakCount": 31,
-      "ptsPlus": -17,
-      "totalPts": 55262,
-      "tpts": 55.262,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 55508,
+      "tpts": 55.508,
+      "date": "2026-12-02"
     },
     {
       "id": "henrique & juliano-amor dos outros (ao vivo)",
@@ -3427,14 +3427,14 @@
       "track": "Amor Dos Outros (Ao Vivo)",
       "streams": 48343607,
       "pts": 309,
-      "move": "-1",
-      "days": 1472,
+      "move": "=",
+      "days": 1473,
       "peak": 57,
       "peakCount": 86,
-      "ptsPlus": -1,
-      "totalPts": 384079,
-      "tpts": 384.079,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 384388,
+      "tpts": 384.388,
+      "date": "2026-12-02"
     },
     {
       "id": "felipe e rodrigo-caos de alguã©m (ao vivo)",
@@ -3444,14 +3444,14 @@
       "track": "Caos De AlguÃ©m (Ao Vivo)",
       "streams": 45685267,
       "pts": 301,
-      "move": "-5",
-      "days": 249,
+      "move": "=",
+      "days": 250,
       "peak": 57,
       "peakCount": 63,
-      "ptsPlus": -10,
-      "totalPts": 68011,
-      "tpts": 68.011,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 68312,
+      "tpts": 68.312,
+      "date": "2026-12-02"
     },
     {
       "id": "1kilo-deixe me ir - acãºstico",
@@ -3461,14 +3461,14 @@
       "track": "Deixe Me Ir - AcÃºstico",
       "streams": 265270674,
       "pts": 747,
-      "move": "-4",
-      "days": 1239,
+      "move": "=",
+      "days": 1240,
       "peak": 34,
       "peakCount": 176,
-      "ptsPlus": -7,
-      "totalPts": 950226,
-      "tpts": 950.226,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 950973,
+      "tpts": 950.973,
+      "date": "2026-12-02"
     },
     {
       "id": "o rappa-anjos (pra quem tem fã©)",
@@ -3478,14 +3478,14 @@
       "track": "Anjos (Pra quem tem fÃ©)",
       "streams": 77128530,
       "pts": 361,
-      "move": "-1",
-      "days": 1352,
+      "move": "=",
+      "days": 1353,
       "peak": 34,
       "peakCount": 180,
-      "ptsPlus": -2,
-      "totalPts": 427190,
-      "tpts": 427.19,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 427551,
+      "tpts": 427.551,
+      "date": "2026-12-02"
     },
     {
       "id": "pedro sampaio-jetski (w/ mc meno k , melody )",
@@ -3495,14 +3495,14 @@
       "track": "JETSKI (w/ MC Meno K , Melody )",
       "streams": 185150373,
       "pts": 579,
-      "move": "+10",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 31,
       "peakCount": 45,
-      "ptsPlus": 20,
-      "totalPts": 953053,
-      "tpts": 953.053,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 953632,
+      "tpts": 953.632,
+      "date": "2026-12-02"
     },
     {
       "id": "mari fernandez-saudade do carai (w/ grelo , natanzinho lima )",
@@ -3512,14 +3512,14 @@
       "track": "Saudade do Carai (w/ Grelo , Natanzinho Lima )",
       "streams": 127874536,
       "pts": 461,
-      "move": "+15",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 33,
       "peakCount": 1,
-      "ptsPlus": 31,
-      "totalPts": 733619,
-      "tpts": 733.619,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 734080,
+      "tpts": 734.08,
+      "date": "2026-12-02"
     },
     {
       "id": "rafa e junior-ama um maloqueiro (w/ hugo & guilherme , dj ari sl )",
@@ -3529,14 +3529,14 @@
       "track": "Ama Um Maloqueiro (w/ Hugo & Guilherme , DJ Ari SL )",
       "streams": 274749008,
       "pts": 758,
-      "move": "+3",
-      "days": 915,
+      "move": "=",
+      "days": 916,
       "peak": 38,
       "peakCount": 45,
-      "ptsPlus": 6,
-      "totalPts": 693128,
-      "tpts": 693.128,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 693886,
+      "tpts": 693.886,
+      "date": "2026-12-02"
     },
     {
       "id": "dj andreoli-menos foco mais ansiedade 2 (w/ mc jacareì , mc ryan sp , mc iguinho ct , mc ig , mc lele jp , oldilla , mc luuky , mc menor da vg , zanolini )",
@@ -3546,14 +3546,14 @@
       "track": "Menos Foco Mais Ansiedade 2 (w/ Mc JacareÌ , MC Ryan SP , Mc Iguinho Ct , Mc IG , Mc Lele JP , Oldilla , MC LUUKY , MC Menor da VG , ZANOLINI )",
       "streams": 26100932,
       "pts": 249,
-      "move": "-4",
-      "days": 351,
+      "move": "=",
+      "days": 352,
       "peak": 30,
       "peakCount": 56,
-      "ptsPlus": -8,
-      "totalPts": 110537,
-      "tpts": 110.537,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 110786,
+      "tpts": 110.786,
+      "date": "2026-12-02"
     },
     {
       "id": "murilo huff-+18 - ao vivo (w/ ludmilla )",
@@ -3563,14 +3563,14 @@
       "track": "+18 - Ao Vivo (w/ LUDMILLA )",
       "streams": 771308,
       "pts": 196,
-      "move": "-3",
-      "days": 7,
+      "move": "=",
+      "days": 8,
       "peak": 99,
       "peakCount": 3,
-      "ptsPlus": -5,
-      "totalPts": 1414,
-      "tpts": 1.414,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1610,
+      "tpts": 1.61,
+      "date": "2026-12-02"
     },
     {
       "id": "mari fernandez-farra ã comigo (w/ eduardinho dos teclados )",
@@ -3580,14 +3580,14 @@
       "track": "Farra Ã Comigo (w/ Eduardinho dos Teclados )",
       "streams": 5191066,
       "pts": 203,
-      "move": "-1",
-      "days": 54,
+      "move": "=",
+      "days": 55,
       "peak": 75,
       "peakCount": 30,
-      "ptsPlus": -1,
-      "totalPts": 10089,
-      "tpts": 10.089,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 10292,
+      "tpts": 10.292,
+      "date": "2026-12-02"
     },
     {
       "id": "diego & victor hugo-entregador de flor - ao vivo em brasã­lia",
@@ -3598,13 +3598,13 @@
       "streams": 284644110,
       "pts": 770,
       "move": "=",
-      "days": 1786,
+      "days": 1787,
       "peak": 48,
       "peakCount": 119,
       "ptsPlus": 0,
-      "totalPts": 1405997,
-      "tpts": 1405.997,
-      "date": "2026-12-01"
+      "totalPts": 1406767,
+      "tpts": 1406.767,
+      "date": "2026-12-02"
     },
     {
       "id": "diggo-fogo e gasolina / fala baixinho",
@@ -3614,14 +3614,14 @@
       "track": "Fogo e Gasolina / Fala Baixinho",
       "streams": 7255922,
       "pts": 203,
-      "move": "+4",
-      "days": 58,
+      "move": "=",
+      "days": 59,
       "peak": 106,
       "peakCount": 18,
-      "ptsPlus": 9,
-      "totalPts": 6766,
-      "tpts": 6.766,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 6969,
+      "tpts": 6.969,
+      "date": "2026-12-02"
     },
     {
       "id": "felipe e rodrigo-gosta de rua (ao vivo)",
@@ -3631,14 +3631,14 @@
       "track": "Gosta De Rua (Ao Vivo)",
       "streams": 25617987,
       "pts": 238,
-      "move": "-6",
-      "days": 213,
+      "move": "=",
+      "days": 214,
       "peak": 48,
       "peakCount": 58,
-      "ptsPlus": -12,
-      "totalPts": 46933,
-      "tpts": 46.933,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 47171,
+      "tpts": 47.171,
+      "date": "2026-12-02"
     },
     {
       "id": "simaria-tã´ bem - ao vivo",
@@ -3648,14 +3648,14 @@
       "track": "TÃ´ Bem - Ao Vivo",
       "streams": 2734247,
       "pts": 190,
-      "move": "+4",
-      "days": 13,
+      "move": "=",
+      "days": 14,
       "peak": 109,
-      "peakCount": 13,
-      "ptsPlus": 9,
-      "totalPts": 1648,
-      "tpts": 1.648,
-      "date": "2026-12-01"
+      "peakCount": 14,
+      "ptsPlus": 0,
+      "totalPts": 1838,
+      "tpts": 1.838,
+      "date": "2026-12-02"
     },
     {
       "id": "zã© neto & cristiano-barulho do foguete - ao vivo",
@@ -3665,14 +3665,14 @@
       "track": "Barulho Do Foguete - Ao Vivo",
       "streams": 346081753,
       "pts": 887,
-      "move": "-3",
-      "days": 114,
+      "move": "=",
+      "days": 115,
       "peak": 60,
       "peakCount": 15,
-      "ptsPlus": -6,
-      "totalPts": 101646,
-      "tpts": 101.646,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 102533,
+      "tpts": 102.533,
+      "date": "2026-12-02"
     },
     {
       "id": "danilo e davi-boneco de pano - ao vivo",
@@ -3682,14 +3682,14 @@
       "track": "Boneco de Pano - Ao Vivo",
       "streams": 6109465,
       "pts": 192,
-      "move": "-8",
-      "days": 75,
+      "move": "=",
+      "days": 76,
       "peak": 77,
       "peakCount": 18,
-      "ptsPlus": -16,
-      "totalPts": 14576,
-      "tpts": 14.576,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 14768,
+      "tpts": 14.768,
+      "date": "2026-12-02"
     },
     {
       "id": "xand aviã£o-a mais amada do brasil (w/ lã©o foguete )",
@@ -3699,14 +3699,14 @@
       "track": "A Mais Amada Do Brasil (w/ LÃ©o Foguete )",
       "streams": 8871592,
       "pts": 196,
-      "move": "-4",
-      "days": 97,
+      "move": "=",
+      "days": 98,
       "peak": 43,
       "peakCount": 31,
-      "ptsPlus": -8,
-      "totalPts": 23325,
-      "tpts": 23.325,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 23521,
+      "tpts": 23.521,
+      "date": "2026-12-02"
     },
     {
       "id": "preta gil-sinais de fogo",
@@ -3716,14 +3716,14 @@
       "track": "Sinais de fogo",
       "streams": 48284822,
       "pts": 274,
-      "move": "+6",
-      "days": 1020,
+      "move": "=",
+      "days": 1021,
       "peak": 46,
       "peakCount": 180,
-      "ptsPlus": 12,
-      "totalPts": 296450,
-      "tpts": 296.45,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 296724,
+      "tpts": 296.724,
+      "date": "2026-12-02"
     },
     {
       "id": "dj gm-set dj gm 6.0 (w/ mc paiva zs , triz , mc paulin da capital , mc lipi , mc lele jp , mc ryan sp , gabb mc , mc daniel , mc cebezinho , mc gh do 7 , mc marks , grego , mc negã£o original )",
@@ -3733,14 +3733,14 @@
       "track": "Set Dj Gm 6.0 (w/ Mc Paiva ZS , Triz , MC Paulin da Capital , Mc Lipi , Mc Lele JP , MC Ryan SP , Gabb MC , Mc Daniel , MC Cebezinho , MC GH do 7 , MC Marks , GREGO , Mc NegÃ£o Original )",
       "streams": 70498028,
       "pts": 318,
-      "move": "-5",
-      "days": 579,
+      "move": "=",
+      "days": 580,
       "peak": 35,
       "peakCount": 144,
-      "ptsPlus": -9,
-      "totalPts": 175277,
-      "tpts": 175.277,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 175595,
+      "tpts": 175.595,
+      "date": "2026-12-02"
     },
     {
       "id": "joã£o gustavo e murilo-marca de batom (w/ israel & rodolffo )",
@@ -3750,14 +3750,14 @@
       "track": "Marca de Batom (w/ Israel & Rodolffo )",
       "streams": 702685,
       "pts": 173,
-      "move": "-3",
-      "days": 7,
+      "move": "=",
+      "days": 8,
       "peak": 112,
       "peakCount": 6,
-      "ptsPlus": -6,
-      "totalPts": 1058,
-      "tpts": 1.058,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1231,
+      "tpts": 1.231,
+      "date": "2026-12-02"
     },
     {
       "id": "kaique e felipe-exagerada - ao vivo (w/ israel & rodolffo , filtr music brasil )",
@@ -3767,14 +3767,14 @@
       "track": "Exagerada - Ao Vivo (w/ Israel & Rodolffo , Filtr Music Brasil )",
       "streams": 2899345,
       "pts": 176,
-      "move": "+1",
-      "days": 30,
+      "move": "=",
+      "days": 31,
       "peak": 101,
       "peakCount": 12,
-      "ptsPlus": 3,
-      "totalPts": 4130,
-      "tpts": 4.13,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 4306,
+      "tpts": 4.306,
+      "date": "2026-12-02"
     },
     {
       "id": "diego & arnaldo-vai cair ãgua - ao vivo (w/ zã© neto & cristiano )",
@@ -3784,14 +3784,14 @@
       "track": "Vai Cair Ãgua - Ao Vivo (w/ ZÃ© Neto & Cristiano )",
       "streams": 120916942,
       "pts": 414,
-      "move": "+6",
-      "days": 30,
+      "move": "=",
+      "days": 31,
       "peak": 117,
-      "peakCount": 10,
-      "ptsPlus": 12,
-      "totalPts": 9991,
-      "tpts": 9.991,
-      "date": "2026-12-01"
+      "peakCount": 11,
+      "ptsPlus": 0,
+      "totalPts": 10405,
+      "tpts": 10.405,
+      "date": "2026-12-02"
     },
     {
       "id": "henrique & diego-suã­te 14 - ao vivo (w/ mc guimãª )",
@@ -3801,14 +3801,14 @@
       "track": "SuÃ­te 14 - Ao Vivo (w/ MC GuimÃª )",
       "streams": 85763261,
       "pts": 341,
-      "move": "+49",
-      "days": 111,
+      "move": "=",
+      "days": 112,
       "peak": 94,
       "peakCount": 25,
-      "ptsPlus": 99,
-      "totalPts": 28912,
-      "tpts": 28.912,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 29253,
+      "tpts": 29.253,
+      "date": "2026-12-02"
     },
     {
       "id": "sorriso maroto-nã£o mereã§o ser amante - ao vivo (w/ ludmilla , kamisa 10 )",
@@ -3818,14 +3818,14 @@
       "track": "NÃ£o MereÃ§o Ser Amante - Ao Vivo (w/ LUDMILLA , Kamisa 10 )",
       "streams": 20034748,
       "pts": 205,
-      "move": "+3",
-      "days": 7,
+      "move": "=",
+      "days": 8,
       "peak": 119,
-      "peakCount": 7,
-      "ptsPlus": 7,
-      "totalPts": 1123,
-      "tpts": 1.123,
-      "date": "2026-12-01"
+      "peakCount": 8,
+      "ptsPlus": 0,
+      "totalPts": 1328,
+      "tpts": 1.328,
+      "date": "2026-12-02"
     },
     {
       "id": "dj japa nk-set do japa nk 2.0 (w/ mc ryan sp , mc meno k , mc ig , mc luuky , mc jacareì , mc rodrigo do cn , mc gh do 7 , mc lele jp , mc jvila , oruam )",
@@ -3835,14 +3835,14 @@
       "track": "SET DO JAPA NK 2.0 (w/ MC Ryan SP , MC Meno K , Mc IG , MC LUUKY , Mc JacareÌ , Mc Rodrigo do CN , MC GH do 7 , Mc Lele JP , MC Jvila , Oruam )",
       "streams": 175679246,
       "pts": 520,
-      "move": "+4",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 23,
       "peakCount": 1,
-      "ptsPlus": 8,
-      "totalPts": 1018400,
-      "tpts": 1018.4,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1018920,
+      "tpts": 1018.92,
+      "date": "2026-12-02"
     },
     {
       "id": "cristiano araãºjo-caso indefinido - ao vivo",
@@ -3852,14 +3852,14 @@
       "track": "Caso Indefinido - Ao Vivo",
       "streams": 59418973,
       "pts": 281,
-      "move": "-3",
-      "days": 432,
+      "move": "=",
+      "days": 433,
       "peak": 93,
       "peakCount": 30,
-      "ptsPlus": -6,
-      "totalPts": 99900,
-      "tpts": 99.9,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 100181,
+      "tpts": 100.181,
+      "date": "2026-12-02"
     },
     {
       "id": "marã­lia mendonã§a-troca de calã§ada",
@@ -3869,14 +3869,14 @@
       "track": "Troca de CalÃ§ada",
       "streams": 189238865,
       "pts": 544,
-      "move": "+5",
-      "days": 114,
+      "move": "=",
+      "days": 115,
       "peak": 90,
       "peakCount": 26,
-      "ptsPlus": 11,
-      "totalPts": 63008,
-      "tpts": 63.008,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 63552,
+      "tpts": 63.552,
+      "date": "2026-12-02"
     },
     {
       "id": "bts-swim",
@@ -3886,14 +3886,14 @@
       "track": "SWIM",
       "streams": 120005995,
       "pts": 401,
-      "move": "+12",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 3,
       "peakCount": 1,
-      "ptsPlus": 25,
-      "totalPts": 886570,
-      "tpts": 886.57,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 886971,
+      "tpts": 886.971,
+      "date": "2026-12-02"
     },
     {
       "id": "grupo menos ã mais-pot-pourri: melhor eu ir / ligando os fatos / sonho de amor / deixa eu te querer - ao vivo (w/ di propã³sito , vou zuar )",
@@ -3903,14 +3903,14 @@
       "track": "Pot-Pourri: Melhor Eu Ir / Ligando Os Fatos / Sonho de Amor / Deixa Eu Te Querer - Ao Vivo (w/ Di PropÃ³sito , Vou Zuar )",
       "streams": 228847794,
       "pts": 620,
-      "move": "+12",
-      "days": 7,
+      "move": "=",
+      "days": 8,
       "peak": 124,
-      "peakCount": 7,
-      "ptsPlus": 24,
-      "totalPts": 4112,
-      "tpts": 4.112,
-      "date": "2026-12-01"
+      "peakCount": 8,
+      "ptsPlus": 0,
+      "totalPts": 4732,
+      "tpts": 4.732,
+      "date": "2026-12-02"
     },
     {
       "id": "lauana prado-trem lindo - ao vivo",
@@ -3920,14 +3920,14 @@
       "track": "Trem Lindo - Ao Vivo",
       "streams": 3521522,
       "pts": 159,
-      "move": "-10",
-      "days": 36,
+      "move": "=",
+      "days": 37,
       "peak": 105,
       "peakCount": 12,
-      "ptsPlus": -20,
-      "totalPts": 5629,
-      "tpts": 5.629,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 5788,
+      "tpts": 5.788,
+      "date": "2026-12-02"
     },
     {
       "id": "murilo huff-dois enganados (w/ marã­lia mendonã§a )",
@@ -3937,14 +3937,14 @@
       "track": "Dois Enganados (w/ MarÃ­lia MendonÃ§a )",
       "streams": 131529203,
       "pts": 418,
-      "move": "-12",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 19,
       "peakCount": 18,
-      "ptsPlus": -24,
-      "totalPts": 919933,
-      "tpts": 919.933,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 920351,
+      "tpts": 920.351,
+      "date": "2026-12-02"
     },
     {
       "id": "baco exu do blues-mon amour (w/ marina sena )",
@@ -3954,14 +3954,14 @@
       "track": "Mon Amour (w/ Marina Sena )",
       "streams": 6357803,
       "pts": 161,
-      "move": "-1",
-      "days": 66,
+      "move": "=",
+      "days": 67,
       "peak": 46,
       "peakCount": 16,
-      "ptsPlus": -2,
-      "totalPts": 16129,
-      "tpts": 16.129,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 16290,
+      "tpts": 16.29,
+      "date": "2026-12-02"
     },
     {
       "id": "murilo huff-deixa eu - ao vivo",
@@ -3971,14 +3971,14 @@
       "track": "Deixa Eu - Ao Vivo",
       "streams": 262242997,
       "pts": 680,
-      "move": "-7",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 6,
       "peakCount": 66,
-      "ptsPlus": -14,
-      "totalPts": 1448853,
-      "tpts": 1448.853,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1449533,
+      "tpts": 1449.533,
+      "date": "2026-12-02"
     },
     {
       "id": "emmanuel cortes-amor",
@@ -3988,14 +3988,14 @@
       "track": "Amor",
       "streams": 9207271,
       "pts": 163,
-      "move": "+1",
-      "days": 119,
+      "move": "=",
+      "days": 120,
       "peak": 57,
       "peakCount": 44,
-      "ptsPlus": 3,
-      "totalPts": 25218,
-      "tpts": 25.218,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 25381,
+      "tpts": 25.381,
+      "date": "2026-12-02"
     },
     {
       "id": "lã©o foguete-ãltima noite",
@@ -4005,14 +4005,14 @@
       "track": "Ãltima Noite",
       "streams": 250714174,
       "pts": 653,
-      "move": "+2",
-      "days": 40,
+      "move": "=",
+      "days": 41,
       "peak": 130,
-      "peakCount": 19,
-      "ptsPlus": 4,
-      "totalPts": 24592,
-      "tpts": 24.592,
-      "date": "2026-12-01"
+      "peakCount": 20,
+      "ptsPlus": 0,
+      "totalPts": 25245,
+      "tpts": 25.245,
+      "date": "2026-12-02"
     },
     {
       "id": "jorge & mateus-pra sempre com vocãª - ao vivo",
@@ -4022,14 +4022,14 @@
       "track": "Pra Sempre Com VocÃª - Ao Vivo",
       "streams": 137608937,
       "pts": 420,
-      "move": "-3",
-      "days": 114,
+      "move": "=",
+      "days": 115,
       "peak": 58,
       "peakCount": 36,
-      "ptsPlus": -6,
-      "totalPts": 56003,
-      "tpts": 56.003,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 56423,
+      "tpts": 56.423,
+      "date": "2026-12-02"
     },
     {
       "id": "julliany souza-ah, jesus / coraãão igual ao teu",
@@ -4039,14 +4039,14 @@
       "track": "AH, JESUS / CORAÃÃO IGUAL AO TEU",
       "streams": 66114582,
       "pts": 273,
-      "move": "-12",
-      "days": 1542,
+      "move": "=",
+      "days": 1543,
       "peak": 12,
       "peakCount": 65,
-      "ptsPlus": -23,
-      "totalPts": 579059,
-      "tpts": 579.059,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 579332,
+      "tpts": 579.332,
+      "date": "2026-12-02"
     },
     {
       "id": "simone mendes-cãª perdeu (igual eu) - ao vivo",
@@ -4056,14 +4056,14 @@
       "track": "CÃª Perdeu (Igual Eu) - Ao Vivo",
       "streams": 8237783,
       "pts": 153,
-      "move": "-2",
-      "days": 10,
+      "move": "=",
+      "days": 11,
       "peak": 131,
       "peakCount": 9,
-      "ptsPlus": -3,
-      "totalPts": 1011,
-      "tpts": 1.011,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1164,
+      "tpts": 1.164,
+      "date": "2026-12-02"
     },
     {
       "id": "hungria-amor e fã© - acãºstico",
@@ -4073,14 +4073,14 @@
       "track": "Amor e FÃ© - AcÃºstico",
       "streams": 112493306,
       "pts": 363,
-      "move": "+8",
-      "days": 13,
+      "move": "=",
+      "days": 14,
       "peak": 134,
-      "peakCount": 13,
-      "ptsPlus": 16,
-      "totalPts": 4326,
-      "tpts": 4.326,
-      "date": "2026-12-01"
+      "peakCount": 14,
+      "ptsPlus": 0,
+      "totalPts": 4689,
+      "tpts": 4.689,
+      "date": "2026-12-02"
     },
     {
       "id": "lã©o foguete-alguns defeitos (w/ panda )",
@@ -4090,14 +4090,14 @@
       "track": "Alguns Defeitos (w/ Panda )",
       "streams": 37045955,
       "pts": 207,
-      "move": "-10",
-      "days": 924,
+      "move": "=",
+      "days": 925,
       "peak": 16,
       "peakCount": 141,
-      "ptsPlus": -20,
-      "totalPts": 289766,
-      "tpts": 289.766,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 289973,
+      "tpts": 289.973,
+      "date": "2026-12-02"
     },
     {
       "id": "delacruz-poesia acãºstica #2: sobre nã³s (w/ maria , ducon , luiz lins , diomedes chinaski , bk , kayuã¡ , pineapple stormtv )",
@@ -4107,14 +4107,14 @@
       "track": "Poesia AcÃºstica #2: Sobre NÃ³s (w/ Maria , Ducon , Luiz Lins , Diomedes Chinaski , BK , KayuÃ¡ , Pineapple StormTv )",
       "streams": 84010267,
       "pts": 301,
-      "move": "+4",
-      "days": 1178,
+      "move": "=",
+      "days": 1179,
       "peak": 46,
       "peakCount": 129,
-      "ptsPlus": 8,
-      "totalPts": 380903,
-      "tpts": 380.903,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 381204,
+      "tpts": 381.204,
+      "date": "2026-12-02"
     },
     {
       "id": "netto brito-quase foi - ao vivo (w/ kamisa 10 )",
@@ -4124,14 +4124,14 @@
       "track": "Quase Foi - Ao Vivo (w/ Kamisa 10 )",
       "streams": 417173,
       "pts": 129,
-      "move": "+14",
-      "days": 4,
+      "move": "=",
+      "days": 5,
       "peak": 137,
-      "peakCount": 4,
-      "ptsPlus": 29,
-      "totalPts": 429,
-      "tpts": 0.429,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "ptsPlus": 0,
+      "totalPts": 558,
+      "tpts": 0.558,
+      "date": "2026-12-02"
     },
     {
       "id": "marã­lia mendonã§a-o que falta em vocãª sou eu - ao vivo",
@@ -4141,14 +4141,14 @@
       "track": "O Que Falta Em VocÃª Sou Eu - Ao Vivo",
       "streams": 34212054,
       "pts": 196,
-      "move": "+8",
-      "days": 197,
+      "move": "=",
+      "days": 198,
       "peak": 90,
       "peakCount": 30,
-      "ptsPlus": 17,
-      "totalPts": 37419,
-      "tpts": 37.419,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 37615,
+      "tpts": 37.615,
+      "date": "2026-12-02"
     },
     {
       "id": "ferrugem-apaguei pra todos - ao vivo (w/ sorriso maroto )",
@@ -4158,14 +4158,14 @@
       "track": "Apaguei Pra Todos - Ao Vivo (w/ Sorriso Maroto )",
       "streams": 313116490,
       "pts": 762,
-      "move": "+4",
-      "days": 7,
+      "move": "=",
+      "days": 8,
       "peak": 139,
-      "peakCount": 7,
-      "ptsPlus": 8,
-      "totalPts": 5178,
-      "tpts": 5.178,
-      "date": "2026-12-01"
+      "peakCount": 8,
+      "ptsPlus": 0,
+      "totalPts": 5940,
+      "tpts": 5.94,
+      "date": "2026-12-02"
     },
     {
       "id": "grupo menos ã mais-lapada dela - ao vivo (w/ matheus fernandes )",
@@ -4175,14 +4175,14 @@
       "track": "Lapada Dela - Ao Vivo (w/ Matheus Fernandes )",
       "streams": 490778588,
       "pts": 1122,
-      "move": "+13",
-      "days": 7,
+      "move": "=",
+      "days": 8,
       "peak": 140,
-      "peakCount": 7,
-      "ptsPlus": 26,
-      "totalPts": 7446,
-      "tpts": 7.446,
-      "date": "2026-12-01"
+      "peakCount": 8,
+      "ptsPlus": 0,
+      "totalPts": 8568,
+      "tpts": 8.568,
+      "date": "2026-12-02"
     },
     {
       "id": "matheus & kauan-ilusã£o de ãtica - ao vivo (w/ ana castela )",
@@ -4192,14 +4192,14 @@
       "track": "IlusÃ£o De Ãtica - Ao Vivo (w/ Ana Castela )",
       "streams": 284867083,
       "pts": 700,
-      "move": "-2",
-      "days": 7,
+      "move": "=",
+      "days": 8,
       "peak": 139,
       "peakCount": 6,
-      "ptsPlus": -4,
-      "totalPts": 4672,
-      "tpts": 4.672,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 5372,
+      "tpts": 5.372,
+      "date": "2026-12-02"
     },
     {
       "id": "justice-flower in a hurricane (w/ tame impala , sza , grand theft auto vi , king gizzard & the lizard wizard )",
@@ -4209,14 +4209,14 @@
       "track": "Flower In A Hurricane (w/ Tame Impala , SZA , Grand Theft Auto VI , King Gizzard & The Lizard Wizard )",
       "streams": 3488379,
       "pts": 125,
-      "move": "-13",
-      "days": 36,
+      "move": "=",
+      "days": 37,
       "peak": 45,
       "peakCount": 11,
-      "ptsPlus": -26,
-      "totalPts": 7864,
-      "tpts": 7.864,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 7989,
+      "tpts": 7.989,
+      "date": "2026-12-02"
     },
     {
       "id": "wesley safadã£o-mentira estampada (w/ natanzinho lima )",
@@ -4226,14 +4226,14 @@
       "track": "Mentira Estampada (w/ Natanzinho Lima )",
       "streams": 187858001,
       "pts": 499,
-      "move": "+13",
-      "days": 4,
+      "move": "=",
+      "days": 5,
       "peak": 143,
-      "peakCount": 4,
-      "ptsPlus": 26,
-      "totalPts": 1918,
-      "tpts": 1.918,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "ptsPlus": 0,
+      "totalPts": 2417,
+      "tpts": 2.417,
+      "date": "2026-12-02"
     },
     {
       "id": "clayton & romã¡rio-se eu te perdoar - ao vivo (w/ zã© felipe )",
@@ -4243,14 +4243,14 @@
       "track": "Se Eu Te Perdoar - Ao Vivo (w/ ZÃ© Felipe )",
       "streams": 125353757,
       "pts": 369,
-      "move": "+4",
-      "days": 16,
+      "move": "=",
+      "days": 17,
       "peak": 144,
-      "peakCount": 7,
-      "ptsPlus": 8,
-      "totalPts": 5223,
-      "tpts": 5.223,
-      "date": "2026-12-01"
+      "peakCount": 8,
+      "ptsPlus": 0,
+      "totalPts": 5592,
+      "tpts": 5.592,
+      "date": "2026-12-02"
     },
     {
       "id": "matheus & kauan-coraã§ã£o de plantã£o - ao vivo",
@@ -4260,14 +4260,14 @@
       "track": "CoraÃ§Ã£o De PlantÃ£o - Ao Vivo",
       "streams": 1612991,
       "pts": 115,
-      "move": "-8",
-      "days": 13,
+      "move": "=",
+      "days": 14,
       "peak": 137,
       "peakCount": 12,
-      "ptsPlus": -16,
-      "totalPts": 1174,
-      "tpts": 1.174,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1289,
+      "tpts": 1.289,
+      "date": "2026-12-02"
     },
     {
       "id": "dj jz-mtg pra ficar legal (w/ mc fael halls , mc menor thalis )",
@@ -4277,14 +4277,14 @@
       "track": "MTG Pra Ficar Legal (w/ Mc Fael Halls , Mc Menor Thalis )",
       "streams": 57823867,
       "pts": 228,
-      "move": "-12",
-      "days": 1515,
+      "move": "=",
+      "days": 1516,
       "peak": 20,
       "peakCount": 188,
-      "ptsPlus": -23,
-      "totalPts": 499387,
-      "tpts": 499.387,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 499615,
+      "tpts": 499.615,
+      "date": "2026-12-02"
     },
     {
       "id": "nuzio medeiros-finja que nem me viu (w/ henry freitas , kadu martins , augeboys )",
@@ -4294,14 +4294,14 @@
       "track": "Finja Que Nem Me Viu (w/ Henry Freitas , Kadu Martins , AUGEBOYS )",
       "streams": 2960328,
       "pts": 114,
-      "move": "-6",
-      "days": 36,
+      "move": "=",
+      "days": 37,
       "peak": 123,
       "peakCount": 14,
-      "ptsPlus": -12,
-      "totalPts": 2900,
-      "tpts": 2.9,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 3014,
+      "tpts": 3.014,
+      "date": "2026-12-02"
     },
     {
       "id": "henrique & juliano-logo logo (ao vivo)",
@@ -4311,14 +4311,14 @@
       "track": "Logo Logo (Ao Vivo)",
       "streams": 37260797,
       "pts": 182,
-      "move": "-4",
-      "days": 4,
+      "move": "=",
+      "days": 5,
       "peak": 144,
       "peakCount": 3,
-      "ptsPlus": -8,
-      "totalPts": 752,
-      "tpts": 0.752,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 934,
+      "tpts": 0.934,
+      "date": "2026-12-02"
     },
     {
       "id": "zã© neto & cristiano-oi balde - ao vivo",
@@ -4328,14 +4328,14 @@
       "track": "Oi Balde - Ao Vivo",
       "streams": 288903867,
       "pts": 693,
-      "move": "-11",
-      "days": 13,
+      "move": "=",
+      "days": 14,
       "peak": 126,
       "peakCount": 9,
-      "ptsPlus": -22,
-      "totalPts": 9450,
-      "tpts": 9.45,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 10143,
+      "tpts": 10.143,
+      "date": "2026-12-02"
     },
     {
       "id": "eric land-pilantra e meio (w/ natanzinho lima )",
@@ -4345,14 +4345,14 @@
       "track": "Pilantra e Meio (w/ Natanzinho Lima )",
       "streams": 142417651,
       "pts": 392,
-      "move": "+26",
-      "days": 4,
+      "move": "=",
+      "days": 5,
       "peak": 150,
-      "peakCount": 4,
-      "ptsPlus": 52,
-      "totalPts": 1412,
-      "tpts": 1.412,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "ptsPlus": 0,
+      "totalPts": 1804,
+      "tpts": 1.804,
+      "date": "2026-12-02"
     },
     {
       "id": "zezã© di camargo & luciano-sem medo de ser feliz",
@@ -4362,14 +4362,14 @@
       "track": "Sem Medo de Ser Feliz",
       "streams": 48135920,
       "pts": 198,
-      "move": "+27",
-      "days": 4,
+      "move": "=",
+      "days": 5,
       "peak": 151,
-      "peakCount": 4,
-      "ptsPlus": 54,
-      "totalPts": 630,
-      "tpts": 0.63,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "ptsPlus": 0,
+      "totalPts": 828,
+      "tpts": 0.828,
+      "date": "2026-12-02"
     },
     {
       "id": "henrique & juliano-amigo da minha saudade (ao vivo)",
@@ -4379,14 +4379,14 @@
       "track": "Amigo Da Minha Saudade (Ao Vivo)",
       "streams": 29978948,
       "pts": 159,
-      "move": "-19",
-      "days": 13,
+      "move": "=",
+      "days": 14,
       "peak": 133,
       "peakCount": 9,
-      "ptsPlus": -38,
-      "totalPts": 1881,
-      "tpts": 1.881,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 2040,
+      "tpts": 2.04,
+      "date": "2026-12-02"
     },
     {
       "id": "grupo menos ã mais-pela ãltima vez - ao vivo (w/ nattan )",
@@ -4396,14 +4396,14 @@
       "track": "Pela Ãltima Vez - Ao Vivo (w/ NATTAN )",
       "streams": 257710320,
       "pts": 621,
-      "move": "-4",
-      "days": 7,
+      "move": "=",
+      "days": 8,
       "peak": 149,
       "peakCount": 6,
-      "ptsPlus": -8,
-      "totalPts": 4239,
-      "tpts": 4.239,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 4860,
+      "tpts": 4.86,
+      "date": "2026-12-02"
     },
     {
       "id": "dj gu-reliquia do 2t (w/ mc vine7 , mc tuto , mc joã£ozinho vt , mc dkziin , mc fr da norte )",
@@ -4413,14 +4413,14 @@
       "track": "Reliquia do 2T (w/ MC Vine7 , MC Tuto , MC JoÃ£ozinho VT , Mc Dkziin , MC Fr da Norte )",
       "streams": 193366237,
       "pts": 488,
-      "move": "-9",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 1,
       "peakCount": 105,
-      "ptsPlus": -18,
-      "totalPts": 1188846,
-      "tpts": 1188.846,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1189334,
+      "tpts": 1189.334,
+      "date": "2026-12-02"
     },
     {
       "id": "sotam-foi assim (w/ rob )",
@@ -4430,14 +4430,14 @@
       "track": "Foi assim (w/ Rob )",
       "streams": 75777902,
       "pts": 246,
-      "move": "+2",
-      "days": 18,
+      "move": "=",
+      "days": 19,
       "peak": 74,
       "peakCount": 11,
-      "ptsPlus": 4,
-      "totalPts": 6015,
-      "tpts": 6.015,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 6261,
+      "tpts": 6.261,
+      "date": "2026-12-02"
     },
     {
       "id": "rey vaqueiro-body splash",
@@ -4447,14 +4447,14 @@
       "track": "Body Splash",
       "streams": 25799714,
       "pts": 143,
-      "move": "+16",
-      "days": 4,
+      "move": "=",
+      "days": 5,
       "peak": 156,
-      "peakCount": 4,
-      "ptsPlus": 33,
-      "totalPts": 473,
-      "tpts": 0.473,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "ptsPlus": 0,
+      "totalPts": 616,
+      "tpts": 0.616,
+      "date": "2026-12-02"
     },
     {
       "id": "dj japa nk-amo minha favela (w/ mc meno k )",
@@ -4464,14 +4464,14 @@
       "track": "Amo Minha Favela (w/ MC Meno K )",
       "streams": 182580637,
       "pts": 460,
-      "move": "-7",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 12,
       "peakCount": 13,
-      "ptsPlus": -14,
-      "totalPts": 1061820,
-      "tpts": 1061.82,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1062280,
+      "tpts": 1062.28,
+      "date": "2026-12-02"
     },
     {
       "id": "gusttavo lima-assunto que dã³i",
@@ -4481,14 +4481,14 @@
       "track": "Assunto Que DÃ³i",
       "streams": 80608872,
       "pts": 250,
-      "move": "-6",
-      "days": 4,
+      "move": "=",
+      "days": 5,
       "peak": 152,
       "peakCount": 3,
-      "ptsPlus": -12,
-      "totalPts": 1036,
-      "tpts": 1.036,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1286,
+      "tpts": 1.286,
+      "date": "2026-12-02"
     },
     {
       "id": "lywie-nã£o sabe se ã© (w/ mc jhey )",
@@ -4499,13 +4499,13 @@
       "streams": 803977,
       "pts": 86,
       "move": "=",
-      "days": 10,
+      "days": 11,
       "peak": 135,
       "peakCount": 6,
-      "ptsPlus": 1,
-      "totalPts": 944,
-      "tpts": 0.944,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1030,
+      "tpts": 1.03,
+      "date": "2026-12-02"
     },
     {
       "id": "dj topo-por aã (w/ mc livinho )",
@@ -4515,14 +4515,14 @@
       "track": "POR AÃ (w/ Mc Livinho )",
       "streams": 35407978,
       "pts": 154,
-      "move": "-13",
-      "days": 16,
+      "move": "=",
+      "days": 17,
       "peak": 115,
       "peakCount": 9,
-      "ptsPlus": -26,
-      "totalPts": 3148,
-      "tpts": 3.148,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 3302,
+      "tpts": 3.302,
+      "date": "2026-12-02"
     },
     {
       "id": "vanessa rangel-palpite",
@@ -4532,14 +4532,14 @@
       "track": "Palpite",
       "streams": 10670838,
       "pts": 102,
-      "move": "-7",
-      "days": 40,
+      "move": "=",
+      "days": 41,
       "peak": 88,
       "peakCount": 13,
-      "ptsPlus": -13,
-      "totalPts": 7015,
-      "tpts": 7.015,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 7117,
+      "tpts": 7.117,
+      "date": "2026-12-02"
     },
     {
       "id": "matuãª-a morte do autotune",
@@ -4549,14 +4549,14 @@
       "track": "A Morte do Autotune",
       "streams": 214079936,
       "pts": 514,
-      "move": "-7",
-      "days": 24,
+      "move": "=",
+      "days": 25,
       "peak": 97,
       "peakCount": 11,
-      "ptsPlus": -14,
-      "totalPts": 13686,
-      "tpts": 13.686,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 14200,
+      "tpts": 14.2,
+      "date": "2026-12-02"
     },
     {
       "id": "mc cabelinho-poesia acãºstica #6 era uma vez (w/ bob do contra , azzy , filipe ret , dudu , xamã£ , orochi , maquiny , pineapple stormtv )",
@@ -4566,14 +4566,14 @@
       "track": "Poesia AcÃºstica #6 Era uma Vez (w/ Bob do Contra , Azzy , Filipe Ret , Dudu , XamÃ£ , Orochi , Maquiny , Pineapple StormTv )",
       "streams": 62200355,
       "pts": 203,
-      "move": "-1",
-      "days": 1178,
+      "move": "=",
+      "days": 1179,
       "peak": 49,
       "peakCount": 194,
-      "ptsPlus": -1,
-      "totalPts": 320499,
-      "tpts": 320.499,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 320702,
+      "tpts": 320.702,
+      "date": "2026-12-02"
     },
     {
       "id": "marã­lia mendonã§a-como faz com ela - ao vivo",
@@ -4583,14 +4583,14 @@
       "track": "Como Faz Com Ela - Ao Vivo",
       "streams": 74468149,
       "pts": 226,
-      "move": "+11",
-      "days": 102,
+      "move": "=",
+      "days": 103,
       "peak": 113,
       "peakCount": 30,
-      "ptsPlus": 23,
-      "totalPts": 26579,
-      "tpts": 26.579,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 26805,
+      "tpts": 26.805,
+      "date": "2026-12-02"
     },
     {
       "id": "pedro sampaio-sequãncia feiticeira (w/ mc gw , mc jhey , mc rodrigo do cn , mc nito )",
@@ -4600,14 +4600,14 @@
       "track": "SEQUÃNCIA FEITICEIRA (w/ Mc Gw , Mc Jhey , Mc Rodrigo do CN , MC Nito )",
       "streams": 217446293,
       "pts": 515,
-      "move": "+16",
-      "days": 7,
+      "move": "=",
+      "days": 8,
       "peak": 165,
-      "peakCount": 7,
-      "ptsPlus": 32,
-      "totalPts": 3353,
-      "tpts": 3.353,
-      "date": "2026-12-01"
+      "peakCount": 8,
+      "ptsPlus": 0,
+      "totalPts": 3868,
+      "tpts": 3.868,
+      "date": "2026-12-02"
     },
     {
       "id": "felipe e rodrigo-passo no escuro - ao vivo",
@@ -4617,14 +4617,14 @@
       "track": "Passo No Escuro - Ao Vivo",
       "streams": 730245,
       "pts": 71,
-      "move": "+14",
-      "days": 10,
+      "move": "=",
+      "days": 11,
       "peak": 166,
-      "peakCount": 10,
-      "ptsPlus": 28,
-      "totalPts": 353,
-      "tpts": 0.353,
-      "date": "2026-12-01"
+      "peakCount": 11,
+      "ptsPlus": 0,
+      "totalPts": 424,
+      "tpts": 0.424,
+      "date": "2026-12-02"
     },
     {
       "id": "arapuca hits-boa noite vida arrocha - resenha dos amigos vol 2",
@@ -4634,14 +4634,14 @@
       "track": "Boa Noite Vida Arrocha - Resenha dos Amigos Vol 2",
       "streams": 2648952,
       "pts": 73,
-      "move": "+10",
-      "days": 7,
+      "move": "=",
+      "days": 8,
       "peak": 167,
-      "peakCount": 7,
-      "ptsPlus": 20,
-      "totalPts": 295,
-      "tpts": 0.295,
-      "date": "2026-12-01"
+      "peakCount": 8,
+      "ptsPlus": 0,
+      "totalPts": 368,
+      "tpts": 0.368,
+      "date": "2026-12-02"
     },
     {
       "id": "mc lele jp-toma gostosona (w/ dj guh mix )",
@@ -4651,14 +4651,14 @@
       "track": "Toma Gostosona (w/ DJ Guh Mix )",
       "streams": 113149627,
       "pts": 297,
-      "move": "+1",
-      "days": 13,
+      "move": "=",
+      "days": 14,
       "peak": 162,
       "peakCount": 3,
-      "ptsPlus": 3,
-      "totalPts": 3927,
-      "tpts": 3.927,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 4224,
+      "tpts": 4.224,
+      "date": "2026-12-02"
     },
     {
       "id": "brandã£o85-noite perfeita",
@@ -4668,14 +4668,14 @@
       "track": "NOITE PERFEITA",
       "streams": 26706672,
       "pts": 118,
-      "move": "-5",
-      "days": 18,
+      "move": "=",
+      "days": 19,
       "peak": 96,
       "peakCount": 8,
-      "ptsPlus": -10,
-      "totalPts": 3565,
-      "tpts": 3.565,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 3683,
+      "tpts": 3.683,
+      "date": "2026-12-02"
     },
     {
       "id": "lu & rayane-se for chorar manda ãudio (w/ felipe e rodrigo )",
@@ -4685,14 +4685,14 @@
       "track": "Se For Chorar Manda Ãudio (w/ Felipe e Rodrigo )",
       "streams": 7655109,
       "pts": 78,
-      "move": "-10",
-      "days": 13,
+      "move": "=",
+      "days": 14,
       "peak": 160,
       "peakCount": 9,
-      "ptsPlus": -19,
-      "totalPts": 819,
-      "tpts": 0.819,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 897,
+      "tpts": 0.897,
+      "date": "2026-12-02"
     },
     {
       "id": "matheus & kauan-quarta cadeira - ao vivo (w/ jorge & mateus )",
@@ -4702,14 +4702,14 @@
       "track": "Quarta Cadeira - Ao Vivo (w/ Jorge & Mateus )",
       "streams": 242538877,
       "pts": 554,
-      "move": "-5",
-      "days": 82,
+      "move": "=",
+      "days": 83,
       "peak": 138,
       "peakCount": 22,
-      "ptsPlus": -10,
-      "totalPts": 46961,
-      "tpts": 46.961,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 47515,
+      "tpts": 47.515,
+      "date": "2026-12-02"
     },
     {
       "id": "veigh-talvez vocãª precise de mim (w/ supernova ent )",
@@ -4719,14 +4719,14 @@
       "track": "Talvez vocÃª precise de mim (w/ Supernova Ent )",
       "streams": 156080482,
       "pts": 376,
-      "move": "-14",
-      "days": 18,
+      "move": "=",
+      "days": 19,
       "peak": 111,
       "peakCount": 8,
-      "ptsPlus": -28,
-      "totalPts": 7881,
-      "tpts": 7.881,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 8257,
+      "tpts": 8.257,
+      "date": "2026-12-02"
     },
     {
       "id": "aaron modesto-pra nã£o esquecer de mim (w/ mc magal , mc meno k , dj glenner )",
@@ -4736,14 +4736,14 @@
       "track": "Pra NÃ£o Esquecer De Mim (w/ Mc Magal , MC Meno K , DJ Glenner )",
       "streams": 99368845,
       "pts": 258,
-      "move": "-12",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 6,
       "peakCount": 127,
-      "ptsPlus": -24,
-      "totalPts": 822425,
-      "tpts": 822.425,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 822683,
+      "tpts": 822.683,
+      "date": "2026-12-02"
     },
     {
       "id": "joã£o gustavo e murilo-olhares imprecisos",
@@ -4753,14 +4753,14 @@
       "track": "Olhares Imprecisos",
       "streams": 3246806,
       "pts": 61,
-      "move": "-1",
-      "days": 4,
+      "move": "=",
+      "days": 5,
       "peak": 173,
       "peakCount": 3,
-      "ptsPlus": -1,
-      "totalPts": 247,
-      "tpts": 0.247,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 308,
+      "tpts": 0.308,
+      "date": "2026-12-02"
     },
     {
       "id": "matheus & kauan-admita - ao vivo (w/ lauana prado )",
@@ -4770,14 +4770,14 @@
       "track": "Admita - Ao Vivo (w/ Lauana Prado )",
       "streams": 83157948,
       "pts": 221,
-      "move": "-12",
-      "days": 10,
+      "move": "=",
+      "days": 11,
       "peak": 163,
       "peakCount": 9,
-      "ptsPlus": -24,
-      "totalPts": 2303,
-      "tpts": 2.303,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 2524,
+      "tpts": 2.524,
+      "date": "2026-12-02"
     },
     {
       "id": "charlie brown jr.-sã³ os loucos sabem",
@@ -4787,14 +4787,14 @@
       "track": "SÃ³ os Loucos Sabem",
       "streams": 109521309,
       "pts": 273,
-      "move": "-11",
-      "days": 42,
+      "move": "=",
+      "days": 43,
       "peak": 137,
       "peakCount": 11,
-      "ptsPlus": -22,
-      "totalPts": 12179,
-      "tpts": 12.179,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 12452,
+      "tpts": 12.452,
+      "date": "2026-12-02"
     },
     {
       "id": "natiruts-tudo vai dar certo (w/ amani kush )",
@@ -4804,14 +4804,14 @@
       "track": "Tudo Vai Dar Certo (w/ Amani Kush )",
       "streams": 37502063,
       "pts": 124,
-      "move": "+7",
-      "days": 18,
+      "move": "=",
+      "days": 19,
       "peak": 116,
       "peakCount": 5,
-      "ptsPlus": 14,
-      "totalPts": 3031,
-      "tpts": 3.031,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 3155,
+      "tpts": 3.155,
+      "date": "2026-12-02"
     },
     {
       "id": "zã© vaqueiro-mini eu - ao vivo em belã©m",
@@ -4821,14 +4821,14 @@
       "track": "Mini Eu - Ao Vivo em BelÃ©m",
       "streams": 593744,
       "pts": 47,
-      "move": "-8",
-      "days": 7,
+      "move": "=",
+      "days": 8,
       "peak": 140,
       "peakCount": 3,
-      "ptsPlus": -16,
-      "totalPts": 602,
-      "tpts": 0.602,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 649,
+      "tpts": 0.649,
+      "date": "2026-12-02"
     },
     {
       "id": "dj japa nk-gauchinha (w/ mc meno k , mc ryan sp , mc brinquedo , mc luuky )",
@@ -4838,14 +4838,14 @@
       "track": "Gauchinha (w/ MC Meno K , MC Ryan SP , Mc Brinquedo , MC LUUKY )",
       "streams": 150370371,
       "pts": 350,
-      "move": "-8",
-      "days": 16,
+      "move": "=",
+      "days": 17,
       "peak": 150,
       "peakCount": 6,
-      "ptsPlus": -16,
-      "totalPts": 5951,
-      "tpts": 5.951,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 6301,
+      "tpts": 6.301,
+      "date": "2026-12-02"
     },
     {
       "id": "zã© vaqueiro-melatonina - ao vivo em belã©m (w/ wesley safadã£o )",
@@ -4855,14 +4855,14 @@
       "track": "Melatonina - Ao Vivo em BelÃ©m (w/ Wesley SafadÃ£o )",
       "streams": 362812,
       "pts": 43,
-      "move": "-1",
-      "days": 4,
+      "move": "=",
+      "days": 5,
       "peak": 179,
       "peakCount": 3,
-      "ptsPlus": -1,
-      "totalPts": 175,
-      "tpts": 0.175,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 218,
+      "tpts": 0.218,
+      "date": "2026-12-02"
     },
     {
       "id": "panda-oxe - ao vivo (w/ humberto & ronaldo , mj records )",
@@ -4872,14 +4872,14 @@
       "track": "Oxe - Ao Vivo (w/ Humberto & Ronaldo , MJ Records )",
       "streams": 6898710,
       "pts": 54,
-      "move": "+1",
-      "days": 4,
+      "move": "=",
+      "days": 5,
       "peak": 181,
-      "peakCount": 4,
-      "ptsPlus": 2,
-      "totalPts": 210,
-      "tpts": 0.21,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "ptsPlus": 0,
+      "totalPts": 264,
+      "tpts": 0.264,
+      "date": "2026-12-02"
     },
     {
       "id": "jotavãª-quero ã© distã¢ncia - ao vivo",
@@ -4889,14 +4889,14 @@
       "track": "Quero Ã© DistÃ¢ncia - Ao Vivo",
       "streams": 1506780,
       "pts": 41,
-      "move": "+4",
-      "days": 4,
+      "move": "=",
+      "days": 5,
       "peak": 182,
-      "peakCount": 4,
-      "ptsPlus": 8,
-      "totalPts": 140,
-      "tpts": 0.14,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "ptsPlus": 0,
+      "totalPts": 181,
+      "tpts": 0.181,
+      "date": "2026-12-02"
     },
     {
       "id": "guilherme & benuto-quarto 67 - ao vivo (w/ luan santana )",
@@ -4906,14 +4906,14 @@
       "track": "Quarto 67 - Ao Vivo (w/ Luan Santana )",
       "streams": 77794341,
       "pts": 195,
-      "move": "-15",
-      "days": 7,
+      "move": "=",
+      "days": 8,
       "peak": 168,
       "peakCount": 6,
-      "ptsPlus": -29,
-      "totalPts": 1467,
-      "tpts": 1.467,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1662,
+      "tpts": 1.662,
+      "date": "2026-12-02"
     },
     {
       "id": "luan santana-amãm - ao vivo",
@@ -4923,14 +4923,14 @@
       "track": "AMÃM - Ao Vivo",
       "streams": 1856800,
       "pts": 38,
-      "move": "+3",
-      "days": 4,
+      "move": "=",
+      "days": 5,
       "peak": 184,
-      "peakCount": 4,
-      "ptsPlus": 7,
-      "totalPts": 131,
-      "tpts": 0.131,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "ptsPlus": 0,
+      "totalPts": 169,
+      "tpts": 0.169,
+      "date": "2026-12-02"
     },
     {
       "id": "henrique & juliano-traumatizei (ao vivo em brasã­lia)",
@@ -4941,13 +4941,13 @@
       "streams": 7753118,
       "pts": 48,
       "move": "=",
-      "days": 10,
+      "days": 11,
       "peak": 152,
       "peakCount": 3,
-      "ptsPlus": 1,
-      "totalPts": 579,
-      "tpts": 0.579,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 627,
+      "tpts": 0.627,
+      "date": "2026-12-02"
     },
     {
       "id": "netto brito-a cena (w/ pablo )",
@@ -4957,14 +4957,14 @@
       "track": "A Cena (w/ Pablo )",
       "streams": 6200730,
       "pts": 43,
-      "move": "NEW",
-      "days": 1,
+      "move": "=",
+      "days": 2,
       "peak": 186,
-      "peakCount": 1,
-      "ptsPlus": "—",
-      "totalPts": 43,
-      "tpts": 0.043,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "ptsPlus": 0,
+      "totalPts": 86,
+      "tpts": 0.086,
+      "date": "2026-12-02"
     },
     {
       "id": "guns n' roses-sweet child o' mine",
@@ -4974,14 +4974,14 @@
       "track": "Sweet Child O' Mine",
       "streams": 120326398,
       "pts": 273,
-      "move": "-4",
-      "days": 119,
+      "move": "=",
+      "days": 120,
       "peak": 130,
       "peakCount": 24,
-      "ptsPlus": -8,
-      "totalPts": 40166,
-      "tpts": 40.166,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 40439,
+      "tpts": 40.439,
+      "date": "2026-12-02"
     },
     {
       "id": "mc tuto-faz parte de mim (w/ dj oreia )",
@@ -4992,13 +4992,13 @@
       "streams": 57774794,
       "pts": 144,
       "move": "=",
-      "days": 7,
+      "days": 8,
       "peak": 188,
-      "peakCount": 7,
-      "ptsPlus": 1,
-      "totalPts": 948,
-      "tpts": 0.948,
-      "date": "2026-12-01"
+      "peakCount": 8,
+      "ptsPlus": 0,
+      "totalPts": 1092,
+      "tpts": 1.092,
+      "date": "2026-12-02"
     },
     {
       "id": "natanzinho lima-sonho de amor - ao vivo",
@@ -5008,14 +5008,14 @@
       "track": "Sonho de Amor - Ao Vivo",
       "streams": 80148528,
       "pts": 187,
-      "move": "NEW",
-      "days": 1,
+      "move": "=",
+      "days": 2,
       "peak": 189,
-      "peakCount": 1,
-      "ptsPlus": "—",
-      "totalPts": 187,
-      "tpts": 0.187,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "ptsPlus": 0,
+      "totalPts": 374,
+      "tpts": 0.374,
+      "date": "2026-12-02"
     },
     {
       "id": "mc livinho-se saudade sentir (se prepara 3) (w/ mc pedrinho , perera dj , dj jb mix )",
@@ -5026,13 +5026,13 @@
       "streams": 84558615,
       "pts": 194,
       "move": "=",
-      "days": 13,
+      "days": 14,
       "peak": 184,
       "peakCount": 6,
       "ptsPlus": 0,
-      "totalPts": 2540,
-      "tpts": 2.54,
-      "date": "2026-12-01"
+      "totalPts": 2734,
+      "tpts": 2.734,
+      "date": "2026-12-02"
     },
     {
       "id": "bison e comassetto-mundã£o moderno",
@@ -5042,14 +5042,14 @@
       "track": "MundÃ£o Moderno",
       "streams": 41208520,
       "pts": 104,
-      "move": "+1",
-      "days": 4,
+      "move": "=",
+      "days": 5,
       "peak": 191,
-      "peakCount": 4,
-      "ptsPlus": 2,
-      "totalPts": 410,
-      "tpts": 0.41,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "ptsPlus": 0,
+      "totalPts": 514,
+      "tpts": 0.514,
+      "date": "2026-12-02"
     },
     {
       "id": "the police-every breath you take",
@@ -5059,14 +5059,14 @@
       "track": "Every Breath You Take",
       "streams": 155660002,
       "pts": 335,
-      "move": "+1",
-      "days": 42,
+      "move": "=",
+      "days": 43,
       "peak": 126,
       "peakCount": 12,
-      "ptsPlus": 2,
-      "totalPts": 16554,
-      "tpts": 16.554,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 16889,
+      "tpts": 16.889,
+      "date": "2026-12-02"
     },
     {
       "id": "joã£o gustavo e murilo-lenã§ol dobrado (w/ analaga )",
@@ -5076,14 +5076,14 @@
       "track": "LenÃ§ol Dobrado (w/ Analaga )",
       "streams": 219874452,
       "pts": 464,
-      "move": "-2",
-      "days": 4,
+      "move": "=",
+      "days": 5,
       "peak": 191,
       "peakCount": 3,
-      "ptsPlus": -4,
-      "totalPts": 1868,
-      "tpts": 1.868,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 2332,
+      "tpts": 2.332,
+      "date": "2026-12-02"
     },
     {
       "id": "ludmilla-bi festinha (w/ hitmaker , puterrier )",
@@ -5093,14 +5093,14 @@
       "track": "Bi Festinha (w/ HITMAKER , Puterrier )",
       "streams": 378208,
       "pts": 15,
-      "move": "NEW",
-      "days": 1,
+      "move": "=",
+      "days": 2,
       "peak": 194,
-      "peakCount": 1,
-      "ptsPlus": "—",
-      "totalPts": 15,
-      "tpts": 0.015,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "ptsPlus": 0,
+      "totalPts": 30,
+      "tpts": 0.03,
+      "date": "2026-12-02"
     },
     {
       "id": "brenno & matheus-pisquei",
@@ -5110,14 +5110,14 @@
       "track": "Pisquei",
       "streams": 162206,
       "pts": 12,
-      "move": "NEW",
-      "days": 1,
+      "move": "=",
+      "days": 2,
       "peak": 195,
-      "peakCount": 1,
-      "ptsPlus": "—",
-      "totalPts": 12,
-      "tpts": 0.012,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "ptsPlus": 0,
+      "totalPts": 24,
+      "tpts": 0.024,
+      "date": "2026-12-02"
     },
     {
       "id": "natanzinho lima-um beijo por minuto (25 milhãµes) - ao vivo",
@@ -5127,14 +5127,14 @@
       "track": "Um Beijo por Minuto (25 MilhÃµes) - Ao Vivo",
       "streams": 7802273,
       "pts": 26,
-      "move": "NEW",
-      "days": 1,
+      "move": "=",
+      "days": 2,
       "peak": 196,
-      "peakCount": 1,
-      "ptsPlus": "—",
-      "totalPts": 26,
-      "tpts": 0.026,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "ptsPlus": 0,
+      "totalPts": 52,
+      "tpts": 0.052,
+      "date": "2026-12-02"
     },
     {
       "id": "manzzy-moreninha tropical (w/ mc gp , $cam )",
@@ -5144,14 +5144,14 @@
       "track": "Moreninha Tropical (w/ MC GP , $CAM )",
       "streams": 866014,
       "pts": 10,
-      "move": "+2",
-      "days": 4,
+      "move": "=",
+      "days": 5,
       "peak": 197,
-      "peakCount": 4,
-      "ptsPlus": 5,
-      "totalPts": 25,
-      "tpts": 0.025,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "ptsPlus": 0,
+      "totalPts": 35,
+      "tpts": 0.035,
+      "date": "2026-12-02"
     },
     {
       "id": "clayton & romã¡rio-nã£o namora - ao vivo (w/ zã© neto & cristiano )",
@@ -5161,14 +5161,14 @@
       "track": "NÃ£o Namora - Ao Vivo (w/ ZÃ© Neto & Cristiano )",
       "streams": 79358658,
       "pts": 168,
-      "move": "-3",
-      "days": 4,
+      "move": "=",
+      "days": 5,
       "peak": 195,
       "peakCount": 3,
-      "ptsPlus": -5,
-      "totalPts": 687,
-      "tpts": 0.687,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 855,
+      "tpts": 0.855,
+      "date": "2026-12-02"
     },
     {
       "id": "2zdinizz-te encontrar na lapa (w/ camila zasoul , hhr )",
@@ -5178,14 +5178,14 @@
       "track": "Te Encontrar na Lapa (w/ Camila Zasoul , HHR )",
       "streams": 30367298,
       "pts": 66,
-      "move": "-1",
-      "days": 18,
+      "move": "=",
+      "days": 19,
       "peak": 109,
       "peakCount": 8,
-      "ptsPlus": -2,
-      "totalPts": 3089,
-      "tpts": 3.089,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 3155,
+      "tpts": 3.155,
+      "date": "2026-12-02"
     },
     {
       "id": "lã©o foguete-cã³pia proibida",
@@ -5195,14 +5195,14 @@
       "track": "CÃ³pia Proibida",
       "streams": 272451038,
       "pts": 557,
-      "move": "-3",
-      "days": 7,
+      "move": "=",
+      "days": 8,
       "peak": 190,
       "peakCount": 3,
-      "ptsPlus": -6,
-      "totalPts": 3977,
-      "tpts": 3.977,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 4534,
+      "tpts": 4.534,
+      "date": "2026-12-02"
     }
   ]
 }

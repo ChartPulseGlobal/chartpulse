@@ -1,1806 +1,1806 @@
 {
   "source": "spotify-global",
-  "updatedAt": "2026-12-01T06:27:12.267291",
+  "updatedAt": "2026-12-02T04:00:02.135688",
   "songs": {
     "mariah carey-all i want for christmas is you": {
       "rank": 1,
       "pts": 878,
-      "days": 94,
+      "days": 95,
       "peak": 1,
-      "peakCount": 32,
-      "totalPts": 69440,
-      "date": "2026-12-01"
+      "peakCount": 33,
+      "totalPts": 70318,
+      "date": "2026-12-02"
     },
     "wham!-last christmas": {
       "rank": 2,
       "pts": 806,
-      "days": 94,
+      "days": 95,
       "peak": 2,
-      "peakCount": 36,
-      "totalPts": 65190,
-      "date": "2026-12-01"
+      "peakCount": 37,
+      "totalPts": 65996,
+      "date": "2026-12-02"
     },
     "brenda lee-rockin' around the christmas tree": {
       "rank": 3,
       "pts": 701,
-      "days": 50,
+      "days": 51,
       "peak": 3,
-      "peakCount": 26,
-      "totalPts": 27244,
-      "date": "2026-12-01"
+      "peakCount": 27,
+      "totalPts": 27945,
+      "date": "2026-12-02"
     },
     "bobby helms-jingle bell rock": {
       "rank": 4,
       "pts": 669,
-      "days": 71,
+      "days": 72,
       "peak": 4,
-      "peakCount": 24,
-      "totalPts": 32593,
-      "date": "2026-12-01"
+      "peakCount": 25,
+      "totalPts": 33262,
+      "date": "2026-12-02"
     },
     "ashe-stop the wedding!": {
       "rank": 5,
       "pts": 447,
-      "days": 338,
+      "days": 339,
       "peak": 1,
       "peakCount": 204,
-      "totalPts": 121715,
-      "date": "2026-12-01"
+      "totalPts": 122162,
+      "date": "2026-12-02"
     },
     "sia-snowman": {
       "rank": 6,
       "pts": 582,
-      "days": 94,
+      "days": 95,
       "peak": 6,
-      "peakCount": 35,
-      "totalPts": 37332,
-      "date": "2026-12-01"
+      "peakCount": 36,
+      "totalPts": 37914,
+      "date": "2026-12-02"
     },
     "ariana grande-santa tell me": {
       "rank": 7,
       "pts": 660,
-      "days": 71,
+      "days": 72,
       "peak": 7,
-      "peakCount": 32,
-      "totalPts": 34532,
-      "date": "2026-12-01"
+      "peakCount": 33,
+      "totalPts": 35192,
+      "date": "2026-12-02"
     },
     "kelly clarkson-underneath the tree": {
       "rank": 8,
       "pts": 571,
-      "days": 58,
+      "days": 59,
       "peak": 8,
-      "peakCount": 34,
-      "totalPts": 24249,
-      "date": "2026-12-01"
+      "peakCount": 35,
+      "totalPts": 24820,
+      "date": "2026-12-02"
     },
     "justice-flower in a hurricane (w/ tame impala , sza , grand theft auto vi , king gizzard & the lizard wizard )": {
       "rank": 9,
       "pts": 402,
-      "days": 65,
+      "days": 66,
       "peak": 1,
       "peakCount": 50,
-      "totalPts": 22227,
-      "date": "2026-12-01"
+      "totalPts": 22629,
+      "date": "2026-12-02"
     },
     "michael bublã©-it's beginning to look a lot like christmas": {
       "rank": 10,
       "pts": 631,
-      "days": 45,
+      "days": 46,
       "peak": 10,
-      "peakCount": 18,
-      "totalPts": 19326,
-      "date": "2026-12-01"
+      "peakCount": 19,
+      "totalPts": 19957,
+      "date": "2026-12-02"
     },
     "karol g-bby wow (w/ judeline , rusowsky )": {
       "rank": 11,
       "pts": 492,
-      "days": 735,
+      "days": 736,
       "peak": 1,
       "peakCount": 562,
-      "totalPts": 282429,
-      "date": "2026-12-01"
+      "totalPts": 282921,
+      "date": "2026-12-02"
     },
     "dean martin-let it snow! let it snow! let it snow!": {
       "rank": 12,
       "pts": 558,
-      "days": 27,
+      "days": 28,
       "peak": 12,
-      "peakCount": 19,
-      "totalPts": 11377,
-      "date": "2026-12-01"
+      "peakCount": 20,
+      "totalPts": 11935,
+      "date": "2026-12-02"
     },
     "andy williams-it's the most wonderful time of the year": {
       "rank": 13,
       "pts": 596,
-      "days": 27,
+      "days": 28,
       "peak": 12,
       "peakCount": 15,
-      "totalPts": 12718,
-      "date": "2026-12-01"
+      "totalPts": 13314,
+      "date": "2026-12-02"
     },
     "josã© feliciano-feliz navidad": {
       "rank": 14,
       "pts": 545,
-      "days": 24,
+      "days": 25,
       "peak": 14,
-      "peakCount": 16,
-      "totalPts": 10322,
-      "date": "2026-12-01"
+      "peakCount": 17,
+      "totalPts": 10867,
+      "date": "2026-12-02"
     },
     "olivia rodrigo-the cure": {
       "rank": 15,
       "pts": 512,
-      "days": 1542,
+      "days": 1543,
       "peak": 1,
       "peakCount": 12,
-      "totalPts": 674093,
-      "date": "2026-12-01"
+      "totalPts": 674605,
+      "date": "2026-12-02"
     },
     "the ronettes-sleigh ride": {
       "rank": 16,
       "pts": 512,
-      "days": 24,
+      "days": 25,
       "peak": 16,
-      "peakCount": 16,
-      "totalPts": 8837,
-      "date": "2026-12-01"
+      "peakCount": 17,
+      "totalPts": 9349,
+      "date": "2026-12-02"
     },
     "jamie miller-babydoll": {
       "rank": 17,
       "pts": 395,
-      "days": 221,
+      "days": 222,
       "peak": 6,
       "peakCount": 128,
-      "totalPts": 67988,
-      "date": "2026-12-01"
+      "totalPts": 68383,
+      "date": "2026-12-02"
     },
     "fuerza regida-suzuki (from gtavi: the album) (w/ grand theft auto vi )": {
       "rank": 18,
       "pts": 387,
-      "days": 156,
+      "days": 157,
       "peak": 5,
       "peakCount": 89,
-      "totalPts": 52254,
-      "date": "2026-12-01"
+      "totalPts": 52641,
+      "date": "2026-12-02"
     },
     "tate mcrae-housewife": {
       "rank": 19,
       "pts": 410,
-      "days": 175,
+      "days": 176,
       "peak": 1,
       "peakCount": 90,
-      "totalPts": 72792,
-      "date": "2026-12-01"
+      "totalPts": 73202,
+      "date": "2026-12-02"
     },
     "adãla-ain't in la": {
       "rank": 20,
       "pts": 438,
-      "days": 924,
+      "days": 925,
       "peak": 2,
       "peakCount": 282,
-      "totalPts": 315817,
-      "date": "2026-12-01"
+      "totalPts": 316255,
+      "date": "2026-12-02"
     },
     "darlene love-christmas (baby please come home)": {
       "rank": 21,
       "pts": 442,
-      "days": 24,
+      "days": 25,
       "peak": 21,
-      "peakCount": 13,
-      "totalPts": 7289,
-      "date": "2026-12-01"
+      "peakCount": 14,
+      "totalPts": 7731,
+      "date": "2026-12-02"
     },
     "adãla-nicole kidman": {
       "rank": 22,
       "pts": 426,
-      "days": 397,
+      "days": 398,
       "peak": 2,
       "peakCount": 163,
-      "totalPts": 156102,
-      "date": "2026-12-01"
+      "totalPts": 156528,
+      "date": "2026-12-02"
     },
     "michael bublã©-holly jolly christmas": {
       "rank": 23,
       "pts": 514,
-      "days": 24,
+      "days": 25,
       "peak": 23,
-      "peakCount": 10,
-      "totalPts": 8571,
-      "date": "2026-12-01"
+      "peakCount": 11,
+      "totalPts": 9085,
+      "date": "2026-12-02"
     },
     "justin bieber-mistletoe": {
       "rank": 24,
       "pts": 520,
-      "days": 24,
+      "days": 25,
       "peak": 24,
-      "peakCount": 13,
-      "totalPts": 9502,
-      "date": "2026-12-01"
+      "peakCount": 14,
+      "totalPts": 10022,
+      "date": "2026-12-02"
     },
     "sombr-back to friends": {
       "rank": 25,
       "pts": 861,
-      "days": 1786,
+      "days": 1787,
       "peak": 6,
       "peakCount": 111,
-      "totalPts": 1331970,
-      "date": "2026-12-01"
+      "totalPts": 1332831,
+      "date": "2026-12-02"
     },
     "shakin' stevens-merry christmas everyone": {
       "rank": 26,
       "pts": 446,
-      "days": 10,
+      "days": 11,
       "peak": 26,
-      "peakCount": 10,
-      "totalPts": 3080,
-      "date": "2026-12-01"
+      "peakCount": 11,
+      "totalPts": 3526,
+      "date": "2026-12-02"
     },
     "john lennon-happy xmas (war is over) - remastered 2010 (w/ yoko ono )": {
       "rank": 27,
       "pts": 446,
-      "days": 10,
+      "days": 11,
       "peak": 27,
-      "peakCount": 10,
-      "totalPts": 3194,
-      "date": "2026-12-01"
+      "peakCount": 11,
+      "totalPts": 3640,
+      "date": "2026-12-02"
     },
     "anuel aa-amanece (w/ haze )": {
       "rank": 28,
       "pts": 396,
-      "days": 27,
+      "days": 28,
       "peak": 25,
       "peakCount": 12,
-      "totalPts": 5586,
-      "date": "2026-12-01"
+      "totalPts": 5982,
+      "date": "2026-12-02"
     },
     "katy perry-the one that got away": {
       "rank": 29,
       "pts": 499,
-      "days": 1786,
+      "days": 1787,
       "peak": 3,
       "peakCount": 249,
-      "totalPts": 799411,
-      "date": "2026-12-01"
+      "totalPts": 799910,
+      "date": "2026-12-02"
     },
     "nat king cole-the christmas song (merry christmas to you) - remastered 1999": {
       "rank": 30,
       "pts": 347,
-      "days": 10,
+      "days": 11,
       "peak": 30,
-      "peakCount": 10,
-      "totalPts": 2129,
-      "date": "2026-12-01"
+      "peakCount": 11,
+      "totalPts": 2476,
+      "date": "2026-12-02"
     },
     "olivia rodrigo-stupid song": {
       "rank": 31,
       "pts": 451,
-      "days": 1375,
+      "days": 1376,
       "peak": 1,
       "peakCount": 74,
-      "totalPts": 579086,
-      "date": "2026-12-01"
+      "totalPts": 579537,
+      "date": "2026-12-02"
     },
     "malcolm todd-earrings": {
       "rank": 32,
       "pts": 502,
-      "days": 1786,
+      "days": 1787,
       "peak": 1,
       "peakCount": 244,
-      "totalPts": 809341,
-      "date": "2026-12-01"
+      "totalPts": 809843,
+      "date": "2026-12-02"
     },
     "sienna spiro-great expectation": {
       "rank": 33,
       "pts": 397,
-      "days": 1159,
+      "days": 1160,
       "peak": 12,
       "peakCount": 238,
-      "totalPts": 311315,
-      "date": "2026-12-01"
+      "totalPts": 311712,
+      "date": "2026-12-02"
     },
     "ravyn lenae-love me not": {
       "rank": 34,
       "pts": 670,
-      "days": 1786,
+      "days": 1787,
       "peak": 5,
       "peakCount": 68,
-      "totalPts": 1048143,
-      "date": "2026-12-01"
+      "totalPts": 1048813,
+      "date": "2026-12-02"
     },
     "paul mccartney-wonderful christmastime - edited version / remastered 2011": {
       "rank": 35,
       "pts": 422,
-      "days": 10,
+      "days": 11,
       "peak": 35,
-      "peakCount": 10,
-      "totalPts": 2825,
-      "date": "2026-12-01"
+      "peakCount": 11,
+      "totalPts": 3247,
+      "date": "2026-12-02"
     },
     "justin bieber-beauty and a beat (w/ nicki minaj )": {
       "rank": 36,
       "pts": 551,
-      "days": 1786,
+      "days": 1787,
       "peak": 1,
       "peakCount": 184,
-      "totalPts": 907806,
-      "date": "2026-12-01"
+      "totalPts": 908357,
+      "date": "2026-12-02"
     },
     "djo-end of beginning": {
       "rank": 37,
       "pts": 977,
-      "days": 1786,
+      "days": 1787,
       "peak": 9,
       "peakCount": 110,
-      "totalPts": 1531936,
-      "date": "2026-12-01"
+      "totalPts": 1532913,
+      "date": "2026-12-02"
     },
     "the neighbourhood-sweater weather": {
       "rank": 38,
       "pts": 1286,
-      "days": 1786,
+      "days": 1787,
       "peak": 10,
       "peakCount": 189,
-      "totalPts": 1966000,
-      "date": "2026-12-01"
+      "totalPts": 1967286,
+      "date": "2026-12-02"
     },
     "mykola dmytrovych leontovych-carol of the bells (w/ john williams )": {
       "rank": 39,
       "pts": 373,
-      "days": 10,
+      "days": 11,
       "peak": 39,
-      "peakCount": 10,
-      "totalPts": 2179,
-      "date": "2026-12-01"
+      "peakCount": 11,
+      "totalPts": 2552,
+      "date": "2026-12-02"
     },
     "lady gaga-die with a smile (w/ bruno mars )": {
       "rank": 40,
       "pts": 1214,
-      "days": 1786,
+      "days": 1787,
       "peak": 8,
       "peakCount": 226,
-      "totalPts": 1889376,
-      "date": "2026-12-01"
+      "totalPts": 1890590,
+      "date": "2026-12-02"
     },
     "p!nk-just give me a reason (w/ nate ruess )": {
       "rank": 41,
       "pts": 370,
-      "days": 596,
+      "days": 597,
       "peak": 11,
       "peakCount": 269,
-      "totalPts": 169549,
-      "date": "2026-12-01"
+      "totalPts": 169919,
+      "date": "2026-12-02"
     },
     "anuel aa-vuelve": {
       "rank": 42,
       "pts": 322,
-      "days": 30,
+      "days": 31,
       "peak": 18,
       "peakCount": 15,
-      "totalPts": 5812,
-      "date": "2026-12-01"
+      "totalPts": 6134,
+      "date": "2026-12-02"
     },
     "olivia dean-man i need": {
       "rank": 43,
       "pts": 657,
-      "days": 1786,
+      "days": 1787,
       "peak": 8,
       "peakCount": 29,
-      "totalPts": 1065061,
-      "date": "2026-12-01"
+      "totalPts": 1065718,
+      "date": "2026-12-02"
     },
     "chris rea-driving home for christmas - 2019 remaster": {
       "rank": 44,
       "pts": 409,
-      "days": 7,
+      "days": 8,
       "peak": 44,
-      "peakCount": 7,
-      "totalPts": 1810,
-      "date": "2026-12-01"
+      "peakCount": 8,
+      "totalPts": 2219,
+      "date": "2026-12-02"
     },
     "ella langley-choosin' texas": {
       "rank": 45,
       "pts": 484,
-      "days": 1786,
+      "days": 1787,
       "peak": 8,
       "peakCount": 206,
-      "totalPts": 813551,
-      "date": "2026-12-01"
+      "totalPts": 814035,
+      "date": "2026-12-02"
     },
     "the goo goo dolls-iris": {
       "rank": 46,
       "pts": 857,
-      "days": 1786,
+      "days": 1787,
       "peak": 6,
       "peakCount": 172,
-      "totalPts": 1379307,
-      "date": "2026-12-01"
+      "totalPts": 1380164,
+      "date": "2026-12-02"
     },
     "harry styles-coming up roses": {
       "rank": 47,
       "pts": 335,
-      "days": 163,
+      "days": 164,
       "peak": 19,
       "peakCount": 71,
-      "totalPts": 47920,
-      "date": "2026-12-01"
+      "totalPts": 48255,
+      "date": "2026-12-02"
     },
     "gigi perez-sailor song": {
       "rank": 48,
       "pts": 797,
-      "days": 1786,
+      "days": 1787,
       "peak": 20,
       "peakCount": 94,
-      "totalPts": 1245216,
-      "date": "2026-12-01"
+      "totalPts": 1246013,
+      "date": "2026-12-02"
     },
     "shawn mendes-treat you better": {
       "rank": 49,
       "pts": 560,
-      "days": 1786,
+      "days": 1787,
       "peak": 17,
       "peakCount": 432,
-      "totalPts": 824268,
-      "date": "2026-12-01"
+      "totalPts": 824828,
+      "date": "2026-12-02"
     },
     "travis scott-burn this shit down (from gtavi: the album) (w/ grand theft auto vi )": {
       "rank": 50,
       "pts": 305,
-      "days": 16,
+      "days": 17,
       "peak": 20,
       "peakCount": 9,
-      "totalPts": 5543,
-      "date": "2026-12-01"
+      "totalPts": 5848,
+      "date": "2026-12-02"
     },
     "bts-swim": {
       "rank": 51,
       "pts": 525,
-      "days": 1786,
+      "days": 1787,
       "peak": 2,
       "peakCount": 105,
-      "totalPts": 913247,
-      "date": "2026-12-01"
+      "totalPts": 913772,
+      "date": "2026-12-02"
     },
     "perry como-it's beginning to look a lot like christmas (w/ the fontane sisters , mitchell ayres & his orchestra )": {
       "rank": 52,
       "pts": 388,
-      "days": 7,
+      "days": 8,
       "peak": 52,
-      "peakCount": 7,
-      "totalPts": 1930,
-      "date": "2026-12-01"
+      "peakCount": 8,
+      "totalPts": 2318,
+      "date": "2026-12-02"
     },
     "felipe e rodrigo-pã³s - ao vivo": {
       "rank": 53,
       "pts": 320,
-      "days": 209,
+      "days": 210,
       "peak": 7,
       "peakCount": 56,
-      "totalPts": 73806,
-      "date": "2026-12-01"
+      "totalPts": 74126,
+      "date": "2026-12-02"
     },
     "hamza malik-alfaaz (w/ zain zohaib )": {
       "rank": 54,
       "pts": 314,
-      "days": 229,
+      "days": 230,
       "peak": 26,
       "peakCount": 65,
-      "totalPts": 53010,
-      "date": "2026-12-01"
+      "totalPts": 53324,
+      "date": "2026-12-02"
     },
     "neton vega-olimpo (w/ fuerza regida )": {
       "rank": 55,
       "pts": 303,
-      "days": 107,
+      "days": 108,
       "peak": 40,
       "peakCount": 72,
-      "totalPts": 24843,
-      "date": "2026-12-01"
+      "totalPts": 25146,
+      "date": "2026-12-02"
     },
     "temper city-self aware": {
       "rank": 56,
       "pts": 426,
-      "days": 1786,
+      "days": 1787,
       "peak": 5,
       "peakCount": 451,
-      "totalPts": 758810,
-      "date": "2026-12-01"
+      "totalPts": 759236,
+      "date": "2026-12-02"
     },
     "dominic fike-babydoll": {
       "rank": 57,
       "pts": 542,
-      "days": 1786,
+      "days": 1787,
       "peak": 3,
       "peakCount": 45,
-      "totalPts": 957126,
-      "date": "2026-12-01"
+      "totalPts": 957668,
+      "date": "2026-12-02"
     },
     "the killers-mr. brightside": {
       "rank": 58,
       "pts": 753,
-      "days": 1786,
+      "days": 1787,
       "peak": 22,
       "peakCount": 197,
-      "totalPts": 1211264,
-      "date": "2026-12-01"
+      "totalPts": 1212017,
+      "date": "2026-12-02"
     },
     "arctic monkeys-i wanna be yours": {
       "rank": 59,
       "pts": 1063,
-      "days": 1786,
+      "days": 1787,
       "peak": 27,
       "peakCount": 106,
-      "totalPts": 1595666,
-      "date": "2026-12-01"
+      "totalPts": 1596729,
+      "date": "2026-12-02"
     },
     "ariana grande-hate that i made you love me": {
       "rank": 60,
       "pts": 414,
-      "days": 1484,
+      "days": 1485,
       "peak": 1,
       "peakCount": 214,
-      "totalPts": 655531,
-      "date": "2026-12-01"
+      "totalPts": 655945,
+      "date": "2026-12-02"
     },
     "billie eilish-birds of a feather": {
       "rank": 61,
       "pts": 1164,
-      "days": 1786,
+      "days": 1787,
       "peak": 25,
       "peakCount": 125,
-      "totalPts": 1841684,
-      "date": "2026-12-01"
+      "totalPts": 1842848,
+      "date": "2026-12-02"
     },
     "radiohead-creep": {
       "rank": 62,
       "pts": 676,
-      "days": 1786,
+      "days": 1787,
       "peak": 28,
       "peakCount": 220,
-      "totalPts": 1065313,
-      "date": "2026-12-01"
+      "totalPts": 1065989,
+      "date": "2026-12-02"
     },
     "band aid-do they know it's christmas? - 1984 version": {
       "rank": 63,
       "pts": 398,
-      "days": 7,
+      "days": 8,
       "peak": 63,
-      "peakCount": 7,
-      "totalPts": 1718,
-      "date": "2026-12-01"
+      "peakCount": 8,
+      "totalPts": 2116,
+      "date": "2026-12-02"
     },
     "the weeknd-one of the girls (w/ jennie , lily-rose depp )": {
       "rank": 64,
       "pts": 895,
-      "days": 1786,
+      "days": 1787,
       "peak": 28,
       "peakCount": 218,
-      "totalPts": 1337129,
-      "date": "2026-12-01"
+      "totalPts": 1338024,
+      "date": "2026-12-02"
     },
     "tame impala-loser": {
       "rank": 65,
       "pts": 341,
-      "days": 881,
+      "days": 882,
       "peak": 1,
       "peakCount": 272,
-      "totalPts": 352246,
-      "date": "2026-12-01"
+      "totalPts": 352587,
+      "date": "2026-12-02"
     },
     "harry styles-sign of the times": {
       "rank": 66,
       "pts": 452,
-      "days": 1786,
+      "days": 1787,
       "peak": 28,
       "peakCount": 172,
-      "totalPts": 729744,
-      "date": "2026-12-01"
+      "totalPts": 730196,
+      "date": "2026-12-02"
     },
     "nat king cole-deck the hall - remastered 1999": {
       "rank": 67,
       "pts": 269,
-      "days": 7,
+      "days": 8,
       "peak": 67,
-      "peakCount": 7,
-      "totalPts": 1064,
-      "date": "2026-12-01"
+      "peakCount": 8,
+      "totalPts": 1333,
+      "date": "2026-12-02"
     },
     "ed sheeran-merry christmas (w/ elton john )": {
       "rank": 68,
       "pts": 329,
-      "days": 4,
+      "days": 5,
       "peak": 68,
-      "peakCount": 4,
-      "totalPts": 1007,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "totalPts": 1336,
+      "date": "2026-12-02"
     },
     "the police-every breath you take": {
       "rank": 69,
       "pts": 881,
-      "days": 1786,
+      "days": 1787,
       "peak": 23,
       "peakCount": 112,
-      "totalPts": 1420240,
-      "date": "2026-12-01"
+      "totalPts": 1421121,
+      "date": "2026-12-02"
     },
     "anuel aa-las mas bonitas son p#tas": {
       "rank": 70,
       "pts": 272,
-      "days": 10,
+      "days": 11,
       "peak": 53,
       "peakCount": 6,
-      "totalPts": 2042,
-      "date": "2026-12-01"
+      "totalPts": 2314,
+      "date": "2026-12-02"
     },
     "mac miller-cinderella (w/ ty dolla $ign )": {
       "rank": 71,
       "pts": 344,
-      "days": 1522,
+      "days": 1523,
       "peak": 18,
       "peakCount": 213,
-      "totalPts": 523812,
-      "date": "2026-12-01"
+      "totalPts": 524156,
+      "date": "2026-12-02"
     },
     "michael jackson-billie jean": {
       "rank": 72,
       "pts": 540,
-      "days": 1786,
+      "days": 1787,
       "peak": 1,
       "peakCount": 323,
-      "totalPts": 998521,
-      "date": "2026-12-01"
+      "totalPts": 999061,
+      "date": "2026-12-02"
     },
     "joã£o gustavo e murilo-postinho de gasolina (w/ grelo )": {
       "rank": 73,
       "pts": 278,
-      "days": 245,
+      "days": 246,
       "peak": 25,
       "peakCount": 34,
-      "totalPts": 66463,
-      "date": "2026-12-01"
+      "totalPts": 66741,
+      "date": "2026-12-02"
     },
     "anuel aa-se toco el t#tito con mi gl*ck": {
       "rank": 74,
       "pts": 256,
-      "days": 10,
+      "days": 11,
       "peak": 29,
       "peakCount": 6,
-      "totalPts": 2368,
-      "date": "2026-12-01"
+      "totalPts": 2624,
+      "date": "2026-12-02"
     },
     "miguel-sure thing": {
       "rank": 75,
       "pts": 488,
-      "days": 579,
+      "days": 580,
       "peak": 35,
       "peakCount": 151,
-      "totalPts": 234193,
-      "date": "2026-12-01"
+      "totalPts": 234681,
+      "date": "2026-12-02"
     },
     "alex warren-ordinary": {
       "rank": 76,
       "pts": 745,
-      "days": 1786,
+      "days": 1787,
       "peak": 18,
       "peakCount": 16,
-      "totalPts": 1269393,
-      "date": "2026-12-01"
+      "totalPts": 1270138,
+      "date": "2026-12-02"
     },
     "bleachers-merry christmas, please don't call": {
       "rank": 77,
       "pts": 254,
-      "days": 24,
+      "days": 25,
       "peak": 77,
-      "peakCount": 10,
-      "totalPts": 3359,
-      "date": "2026-12-01"
+      "peakCount": 11,
+      "totalPts": 3613,
+      "date": "2026-12-02"
     },
     "pentatonix-hallelujah": {
       "rank": 78,
       "pts": 286,
-      "days": 4,
+      "days": 5,
       "peak": 78,
-      "peakCount": 4,
-      "totalPts": 925,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "totalPts": 1211,
+      "date": "2026-12-02"
     },
     "kelly clarkson-santa, canât you hear me (w/ ariana grande )": {
       "rank": 79,
       "pts": 283,
-      "days": 4,
+      "days": 5,
       "peak": 79,
-      "peakCount": 4,
-      "totalPts": 943,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "totalPts": 1226,
+      "date": "2026-12-02"
     },
     "olivia rodrigo-deja vu": {
       "rank": 80,
       "pts": 493,
-      "days": 217,
+      "days": 218,
       "peak": 44,
       "peakCount": 49,
-      "totalPts": 87002,
-      "date": "2026-12-01"
+      "totalPts": 87495,
+      "date": "2026-12-02"
     },
     "billie eilish-wildflower": {
       "rank": 81,
       "pts": 743,
-      "days": 1786,
+      "days": 1787,
       "peak": 43,
       "peakCount": 90,
-      "totalPts": 1112042,
-      "date": "2026-12-01"
+      "totalPts": 1112785,
+      "date": "2026-12-02"
     },
     "rito riba-dilruba dilnasheen (w/ siddhant kaushal )": {
       "rank": 82,
       "pts": 242,
-      "days": 42,
+      "days": 43,
       "peak": 56,
       "peakCount": 18,
-      "totalPts": 6882,
-      "date": "2026-12-01"
+      "totalPts": 7124,
+      "date": "2026-12-02"
     },
     "frank sinatra-let it snow! let it snow! let it snow! (w/ b. swanson quartet )": {
       "rank": 83,
       "pts": 354,
-      "days": 4,
+      "days": 5,
       "peak": 83,
-      "peakCount": 4,
-      "totalPts": 1149,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "totalPts": 1503,
+      "date": "2026-12-02"
     },
     "arctic monkeys-505": {
       "rank": 84,
       "pts": 810,
-      "days": 1786,
+      "days": 1787,
       "peak": 48,
       "peakCount": 200,
-      "totalPts": 1250568,
-      "date": "2026-12-01"
+      "totalPts": 1251378,
+      "date": "2026-12-02"
     },
     "el bogueto-cuando no era cantante rmx - remix (w/ anuel aa , fuerza regida , yung beef )": {
       "rank": 85,
       "pts": 279,
-      "days": 288,
+      "days": 289,
       "peak": 39,
       "peakCount": 75,
-      "totalPts": 76863,
-      "date": "2026-12-01"
+      "totalPts": 77142,
+      "date": "2026-12-02"
     },
     "bruno mars-risk it all": {
       "rank": 86,
       "pts": 390,
-      "days": 1786,
+      "days": 1787,
       "peak": 7,
       "peakCount": 2,
-      "totalPts": 758202,
-      "date": "2026-12-01"
+      "totalPts": 758592,
+      "date": "2026-12-02"
     },
     "bad bunny-dtmf": {
       "rank": 87,
       "pts": 718,
-      "days": 1786,
+      "days": 1787,
       "peak": 11,
       "peakCount": 84,
-      "totalPts": 1264320,
-      "date": "2026-12-01"
+      "totalPts": 1265038,
+      "date": "2026-12-02"
     },
     "eagles-please come home for christmas - eagles 2013 remaster": {
       "rank": 88,
       "pts": 264,
-      "days": 4,
+      "days": 5,
       "peak": 88,
-      "peakCount": 4,
-      "totalPts": 843,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "totalPts": 1107,
+      "date": "2026-12-02"
     },
     "the weeknd-starboy (w/ daft punk )": {
       "rank": 89,
       "pts": 1108,
-      "days": 1786,
+      "days": 1787,
       "peak": 37,
       "peakCount": 248,
-      "totalPts": 1769521,
-      "date": "2026-12-01"
+      "totalPts": 1770629,
+      "date": "2026-12-02"
     },
     "chuck berry-run rudolph run - single version": {
       "rank": 90,
       "pts": 286,
-      "days": 4,
+      "days": 5,
       "peak": 90,
-      "peakCount": 4,
-      "totalPts": 904,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "totalPts": 1190,
+      "date": "2026-12-02"
     },
     "oasis-wonderwall - remastered": {
       "rank": 91,
       "pts": 472,
-      "days": 1786,
+      "days": 1787,
       "peak": 1,
       "peakCount": 255,
-      "totalPts": 799210,
-      "date": "2026-12-01"
+      "totalPts": 799682,
+      "date": "2026-12-02"
     },
     "shakira-dai dai (w/ burna boy )": {
       "rank": 92,
       "pts": 344,
-      "days": 1542,
+      "days": 1543,
       "peak": 1,
       "peakCount": 660,
-      "totalPts": 641359,
-      "date": "2026-12-01"
+      "totalPts": 641703,
+      "date": "2026-12-02"
     },
     "frank sinatra-jingle bells - remastered 1999": {
       "rank": 93,
       "pts": 266,
-      "days": 4,
+      "days": 5,
       "peak": 93,
-      "peakCount": 4,
-      "totalPts": 791,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "totalPts": 1057,
+      "date": "2026-12-02"
     },
     "raim laode-iqro'": {
       "rank": 94,
       "pts": 252,
-      "days": 37,
+      "days": 38,
       "peak": 94,
-      "peakCount": 14,
-      "totalPts": 4815,
-      "date": "2026-12-01"
+      "peakCount": 15,
+      "totalPts": 5067,
+      "date": "2026-12-02"
     },
     "arctic monkeys-do i wanna know?": {
       "rank": 95,
       "pts": 499,
-      "days": 644,
+      "days": 645,
       "peak": 55,
       "peakCount": 210,
-      "totalPts": 258366,
-      "date": "2026-12-01"
+      "totalPts": 258865,
+      "date": "2026-12-02"
     },
     "faouzia-unethical": {
       "rank": 96,
       "pts": 228,
-      "days": 229,
+      "days": 230,
       "peak": 65,
       "peakCount": 35,
-      "totalPts": 43156,
-      "date": "2026-12-01"
+      "totalPts": 43384,
+      "date": "2026-12-02"
     },
     "lord huron-the night we met": {
       "rank": 97,
       "pts": 828,
-      "days": 1786,
+      "days": 1787,
       "peak": 44,
       "peakCount": 221,
-      "totalPts": 1242672,
-      "date": "2026-12-01"
+      "totalPts": 1243500,
+      "date": "2026-12-02"
     },
     "olivia rodrigo-honeybee": {
       "rank": 98,
       "pts": 273,
-      "days": 299,
+      "days": 300,
       "peak": 63,
       "peakCount": 57,
-      "totalPts": 76643,
-      "date": "2026-12-01"
+      "totalPts": 76916,
+      "date": "2026-12-02"
     },
     "elvis presley-blue christmas": {
       "rank": 99,
       "pts": 280,
-      "days": 4,
+      "days": 5,
       "peak": 99,
-      "peakCount": 4,
-      "totalPts": 850,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "totalPts": 1130,
+      "date": "2026-12-02"
     },
     "olivia rodrigo-drop dead": {
       "rank": 100,
       "pts": 338,
-      "days": 1786,
+      "days": 1787,
       "peak": 3,
       "peakCount": 25,
-      "totalPts": 751605,
-      "date": "2026-12-01"
+      "totalPts": 751943,
+      "date": "2026-12-02"
     },
     "bruno mars-locked out of heaven": {
       "rank": 101,
       "pts": 744,
-      "days": 1786,
+      "days": 1787,
       "peak": 25,
       "peakCount": 134,
-      "totalPts": 1306984,
-      "date": "2026-12-01"
+      "totalPts": 1307728,
+      "date": "2026-12-02"
     },
     "sienna spiro-die on this hill": {
       "rank": 102,
       "pts": 345,
-      "days": 881,
+      "days": 882,
       "peak": 46,
       "peakCount": 164,
-      "totalPts": 244947,
-      "date": "2026-12-01"
+      "totalPts": 245292,
+      "date": "2026-12-02"
     },
     "anuel aa-sexo nama (w/ de la rose )": {
       "rank": 103,
       "pts": 197,
-      "days": 7,
+      "days": 8,
       "peak": 12,
       "peakCount": 3,
-      "totalPts": 2201,
-      "date": "2026-12-01"
+      "totalPts": 2398,
+      "date": "2026-12-02"
     },
     "noah kahan-orbiter": {
       "rank": 104,
       "pts": 230,
-      "days": 94,
+      "days": 95,
       "peak": 60,
       "peakCount": 28,
-      "totalPts": 20618,
-      "date": "2026-12-01"
+      "totalPts": 20848,
+      "date": "2026-12-02"
     },
     "tlc-no scrubs": {
       "rank": 105,
       "pts": 221,
-      "days": 409,
+      "days": 410,
       "peak": 47,
       "peakCount": 51,
-      "totalPts": 97342,
-      "date": "2026-12-01"
+      "totalPts": 97563,
+      "date": "2026-12-02"
     },
     "raim laode-dunia yang nanti": {
       "rank": 106,
       "pts": 223,
-      "days": 13,
+      "days": 14,
       "peak": 106,
-      "peakCount": 10,
-      "totalPts": 1540,
-      "date": "2026-12-01"
+      "peakCount": 11,
+      "totalPts": 1763,
+      "date": "2026-12-02"
     },
     "coldplay-yellow": {
       "rank": 107,
       "pts": 917,
-      "days": 1786,
+      "days": 1787,
       "peak": 19,
       "peakCount": 141,
-      "totalPts": 1536135,
-      "date": "2026-12-01"
+      "totalPts": 1537052,
+      "date": "2026-12-02"
     },
     "bing crosby-white christmas - 1947 version (w/ ken darby singers , john scott trotter & his orchestra )": {
       "rank": 108,
       "pts": 213,
-      "days": 4,
+      "days": 5,
       "peak": 108,
-      "peakCount": 4,
-      "totalPts": 567,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "totalPts": 780,
+      "date": "2026-12-02"
     },
     "evanescence-bring me to life": {
       "rank": 109,
       "pts": 368,
-      "days": 1786,
+      "days": 1787,
       "peak": 41,
       "peakCount": 168,
-      "totalPts": 584187,
-      "date": "2026-12-01"
+      "totalPts": 584555,
+      "date": "2026-12-02"
     },
     "shean-ako ang bagyo": {
       "rank": 110,
       "pts": 192,
-      "days": 97,
+      "days": 98,
       "peak": 57,
       "peakCount": 19,
-      "totalPts": 19447,
-      "date": "2026-12-01"
+      "totalPts": 19639,
+      "date": "2026-12-02"
     },
     "steve lacy-nothing": {
       "rank": 111,
       "pts": 187,
-      "days": 82,
+      "days": 83,
       "peak": 86,
       "peakCount": 21,
-      "totalPts": 11613,
-      "date": "2026-12-01"
+      "totalPts": 11800,
+      "date": "2026-12-02"
     },
     "bruno mars-that's what i like": {
       "rank": 112,
       "pts": 653,
-      "days": 1786,
+      "days": 1787,
       "peak": 66,
       "peakCount": 42,
-      "totalPts": 1003320,
-      "date": "2026-12-01"
+      "totalPts": 1003973,
+      "date": "2026-12-02"
     },
     "the pogues-fairytale of new york (w/ kirsty maccoll )": {
       "rank": 113,
       "pts": 247,
-      "days": 4,
+      "days": 5,
       "peak": 113,
-      "peakCount": 4,
-      "totalPts": 619,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "totalPts": 866,
+      "date": "2026-12-02"
     },
     "fuerza regida-coqueta (w/ grupo frontera )": {
       "rank": 114,
       "pts": 339,
-      "days": 1020,
+      "days": 1021,
       "peak": 92,
       "peakCount": 145,
-      "totalPts": 215414,
-      "date": "2026-12-01"
+      "totalPts": 215753,
+      "date": "2026-12-02"
     },
     "sai abhyankkar-veezha veera (from \"o.m: operation mole\") (w/ tippu , arun srinivasan )": {
       "rank": 115,
       "pts": 174,
-      "days": 16,
+      "days": 17,
       "peak": 115,
-      "peakCount": 7,
-      "totalPts": 1653,
-      "date": "2026-12-01"
+      "peakCount": 8,
+      "totalPts": 1827,
+      "date": "2026-12-02"
     },
     "illit-ì²´í¬íê² ì´": {
       "rank": 116,
       "pts": 175,
-      "days": 54,
+      "days": 55,
       "peak": 69,
       "peakCount": 7,
-      "totalPts": 10442,
-      "date": "2026-12-01"
+      "totalPts": 10617,
+      "date": "2026-12-02"
     },
     "dave-raindance (w/ tems )": {
       "rank": 117,
       "pts": 362,
-      "days": 1786,
+      "days": 1787,
       "peak": 13,
       "peakCount": 29,
-      "totalPts": 789438,
-      "date": "2026-12-01"
+      "totalPts": 789800,
+      "date": "2026-12-02"
     },
     "drake-one dance (w/ wizkid , kyla )": {
       "rank": 118,
       "pts": 947,
-      "days": 1786,
+      "days": 1787,
       "peak": 37,
       "peakCount": 112,
-      "totalPts": 1633812,
-      "date": "2026-12-01"
+      "totalPts": 1634759,
+      "date": "2026-12-02"
     },
     "elton john-step into christmas": {
       "rank": 119,
       "pts": 224,
-      "days": 4,
+      "days": 5,
       "peak": 119,
-      "peakCount": 4,
-      "totalPts": 467,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "totalPts": 691,
+      "date": "2026-12-02"
     },
     "sombr-my body isn't ready": {
       "rank": 120,
       "pts": 186,
-      "days": 18,
+      "days": 19,
       "peak": 112,
       "peakCount": 11,
-      "totalPts": 2743,
-      "date": "2026-12-01"
+      "totalPts": 2929,
+      "date": "2026-12-02"
     },
     "ed sheeran-shape of you": {
       "rank": 121,
       "pts": 1158,
-      "days": 1786,
+      "days": 1787,
       "peak": 46,
       "peakCount": 112,
-      "totalPts": 1790945,
-      "date": "2026-12-01"
+      "totalPts": 1792103,
+      "date": "2026-12-02"
     },
     "eåau-sesi potret (w/ ari lesmana )": {
       "rank": 122,
       "pts": 232,
-      "days": 24,
+      "days": 25,
       "peak": 111,
       "peakCount": 6,
-      "totalPts": 3181,
-      "date": "2026-12-01"
+      "totalPts": 3413,
+      "date": "2026-12-02"
     },
     "bad bunny-baile inolvidable": {
       "rank": 123,
       "pts": 558,
-      "days": 1786,
+      "days": 1787,
       "peak": 27,
       "peakCount": 64,
-      "totalPts": 1065936,
-      "date": "2026-12-01"
+      "totalPts": 1066494,
+      "date": "2026-12-02"
     },
     "finneas-my moon my man": {
       "rank": 124,
       "pts": 155,
-      "days": 10,
+      "days": 11,
       "peak": 124,
-      "peakCount": 7,
-      "totalPts": 1250,
-      "date": "2026-12-01"
+      "peakCount": 8,
+      "totalPts": 1405,
+      "date": "2026-12-02"
     },
     "emmanuel cortes-amor": {
       "rank": 125,
       "pts": 200,
-      "days": 890,
+      "days": 891,
       "peak": 75,
       "peakCount": 103,
-      "totalPts": 148809,
-      "date": "2026-12-01"
+      "totalPts": 149009,
+      "date": "2026-12-02"
     },
     "the neighbourhood-reflections": {
       "rank": 126,
       "pts": 186,
-      "days": 428,
+      "days": 429,
       "peak": 54,
       "peakCount": 96,
-      "totalPts": 95016,
-      "date": "2026-12-01"
+      "totalPts": 95202,
+      "date": "2026-12-02"
     },
     "cigarettes after sex-apocalypse": {
       "rank": 127,
       "pts": 622,
-      "days": 1251,
+      "days": 1252,
       "peak": 56,
       "peakCount": 134,
-      "totalPts": 651880,
-      "date": "2026-12-01"
+      "totalPts": 652502,
+      "date": "2026-12-02"
     },
     "eartha kitt-santa baby (w/ henri renã© and his orchestra )": {
       "rank": 128,
       "pts": 147,
-      "days": 4,
+      "days": 5,
       "peak": 128,
-      "peakCount": 4,
-      "totalPts": 159,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "totalPts": 306,
+      "date": "2026-12-02"
     },
     "season 25-shotta's.": {
       "rank": 129,
       "pts": 151,
-      "days": 66,
+      "days": 67,
       "peak": 52,
       "peakCount": 22,
-      "totalPts": 15828,
-      "date": "2026-12-01"
+      "totalPts": 15979,
+      "date": "2026-12-02"
     },
     "dua lipa-go easy (from gtavi: the album) (w/ grand theft auto vi )": {
       "rank": 130,
       "pts": 145,
-      "days": 27,
+      "days": 28,
       "peak": 20,
       "peakCount": 3,
-      "totalPts": 6082,
-      "date": "2026-12-01"
+      "totalPts": 6227,
+      "date": "2026-12-02"
     },
     "bad bunny-eoo": {
       "rank": 131,
       "pts": 444,
-      "days": 147,
+      "days": 148,
       "peak": 69,
       "peakCount": 34,
-      "totalPts": 61699,
-      "date": "2026-12-01"
+      "totalPts": 62143,
+      "date": "2026-12-02"
     },
     "post malone-sunflower - spider-man: into the spider-verse (w/ swae lee )": {
       "rank": 132,
       "pts": 1002,
-      "days": 1560,
+      "days": 1561,
       "peak": 13,
       "peakCount": 466,
-      "totalPts": 1439463,
-      "date": "2026-12-01"
+      "totalPts": 1440465,
+      "date": "2026-12-02"
     },
     "brenda lee-rockin' around the christmas tree - rerecorded version": {
       "rank": 133,
       "pts": 143,
-      "days": 1,
+      "days": 2,
       "peak": 133,
-      "peakCount": 1,
-      "totalPts": 143,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "totalPts": 286,
+      "date": "2026-12-02"
     },
     "bing crosby-mele kalikimaka (merry christmas) (w/ the andrews sisters )": {
       "rank": 134,
       "pts": 152,
-      "days": 1,
+      "days": 2,
       "peak": 134,
-      "peakCount": 1,
-      "totalPts": 152,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "totalPts": 304,
+      "date": "2026-12-02"
     },
     "taylor swift-the fate of ophelia": {
       "rank": 135,
       "pts": 517,
-      "days": 1786,
+      "days": 1787,
       "peak": 7,
       "peakCount": 61,
-      "totalPts": 1109416,
-      "date": "2026-12-01"
+      "totalPts": 1109933,
+      "date": "2026-12-02"
     },
     "sam fender-rein me in (w/ olivia dean )": {
       "rank": 136,
       "pts": 228,
-      "days": 1786,
+      "days": 1787,
       "peak": 45,
       "peakCount": 11,
-      "totalPts": 514051,
-      "date": "2026-12-01"
+      "totalPts": 514279,
+      "date": "2026-12-02"
     },
     "benson boone-beautiful things": {
       "rank": 137,
       "pts": 830,
-      "days": 1786,
+      "days": 1787,
       "peak": 47,
       "peakCount": 30,
-      "totalPts": 1450798,
-      "date": "2026-12-01"
+      "totalPts": 1451628,
+      "date": "2026-12-02"
     },
     "noah kahan-draw you out (w/ the hunger games )": {
       "rank": 138,
       "pts": 131,
-      "days": 21,
+      "days": 22,
       "peak": 90,
       "peakCount": 8,
-      "totalPts": 2872,
-      "date": "2026-12-01"
+      "totalPts": 3003,
+      "date": "2026-12-02"
     },
     "the weeknd-die for you": {
       "rank": 139,
       "pts": 733,
-      "days": 798,
+      "days": 799,
       "peak": 74,
       "peakCount": 89,
-      "totalPts": 498190,
-      "date": "2026-12-01"
+      "totalPts": 498923,
+      "date": "2026-12-02"
     },
     "britney spears-my only wish (this year)": {
       "rank": 140,
       "pts": 180,
-      "days": 1,
+      "days": 2,
       "peak": 140,
-      "peakCount": 1,
-      "totalPts": 180,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "totalPts": 360,
+      "date": "2026-12-02"
     },
     "laufey-winter wonderland": {
       "rank": 141,
       "pts": 132,
-      "days": 1,
+      "days": 2,
       "peak": 141,
-      "peakCount": 1,
-      "totalPts": 132,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "totalPts": 264,
+      "date": "2026-12-02"
     },
     "olivia dean-so easy (to fall in love)": {
       "rank": 142,
       "pts": 372,
-      "days": 1786,
+      "days": 1787,
       "peak": 14,
       "peakCount": 41,
-      "totalPts": 879595,
-      "date": "2026-12-01"
+      "totalPts": 879967,
+      "date": "2026-12-02"
     },
     "fleetwood mac-dreams - 2001 remaster": {
       "rank": 143,
       "pts": 199,
-      "days": 1786,
+      "days": 1787,
       "peak": 49,
       "peakCount": 123,
-      "totalPts": 517026,
-      "date": "2026-12-01"
+      "totalPts": 517225,
+      "date": "2026-12-02"
     },
     "shawn mendes-there's nothing holdin' me back": {
       "rank": 144,
       "pts": 340,
-      "days": 1515,
+      "days": 1516,
       "peak": 62,
       "peakCount": 136,
-      "totalPts": 501001,
-      "date": "2026-12-01"
+      "totalPts": 501341,
+      "date": "2026-12-02"
     },
     "linkin park-in the end": {
       "rank": 145,
       "pts": 512,
-      "days": 1786,
+      "days": 1787,
       "peak": 42,
       "peakCount": 298,
-      "totalPts": 980655,
-      "date": "2026-12-01"
+      "totalPts": 981167,
+      "date": "2026-12-02"
     },
     "anuel aa-neblina (w/ ovy on the drums )": {
       "rank": 146,
       "pts": 111,
-      "days": 7,
+      "days": 8,
       "peak": 22,
       "peakCount": 3,
-      "totalPts": 1878,
-      "date": "2026-12-01"
+      "totalPts": 1989,
+      "date": "2026-12-02"
     },
     "don omar-danza kuduro (w/ lucenzo )": {
       "rank": 147,
       "pts": 431,
-      "days": 1786,
+      "days": 1787,
       "peak": 45,
       "peakCount": 108,
-      "totalPts": 825999,
-      "date": "2026-12-01"
+      "totalPts": 826430,
+      "date": "2026-12-02"
     },
     "burl ives-a holly jolly christmas - single version": {
       "rank": 148,
       "pts": 193,
-      "days": 1,
+      "days": 2,
       "peak": 148,
-      "peakCount": 1,
-      "totalPts": 193,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "totalPts": 386,
+      "date": "2026-12-02"
     },
     "noah kahan-willing and able": {
       "rank": 149,
       "pts": 116,
-      "days": 21,
+      "days": 22,
       "peak": 95,
       "peakCount": 8,
-      "totalPts": 2773,
-      "date": "2026-12-01"
+      "totalPts": 2889,
+      "date": "2026-12-02"
     },
     "vance joy-riptide": {
       "rank": 150,
       "pts": 779,
-      "days": 1786,
+      "days": 1787,
       "peak": 33,
       "peakCount": 92,
-      "totalPts": 1487891,
-      "date": "2026-12-01"
+      "totalPts": 1488670,
+      "date": "2026-12-02"
     },
     "bruno mars-just the way you are": {
       "rank": 151,
       "pts": 551,
-      "days": 1786,
+      "days": 1787,
       "peak": 54,
       "peakCount": 149,
-      "totalPts": 1042771,
-      "date": "2026-12-01"
+      "totalPts": 1043322,
+      "date": "2026-12-02"
     },
     "al-ghazali-amnesia": {
       "rank": 152,
       "pts": 100,
-      "days": 1,
+      "days": 2,
       "peak": 152,
-      "peakCount": 1,
-      "totalPts": 100,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "totalPts": 200,
+      "date": "2026-12-02"
     },
     "hoobastank-the reason": {
       "rank": 153,
       "pts": 109,
-      "days": 40,
+      "days": 41,
       "peak": 105,
       "peakCount": 21,
-      "totalPts": 5250,
-      "date": "2026-12-01"
+      "totalPts": 5359,
+      "date": "2026-12-02"
     },
     "the 1975-about you": {
       "rank": 154,
       "pts": 122,
-      "days": 1,
+      "days": 2,
       "peak": 154,
-      "peakCount": 1,
-      "totalPts": 122,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "totalPts": 244,
+      "date": "2026-12-02"
     },
     "tyler, the creator-see you again (w/ kali uchis )": {
       "rank": 155,
       "pts": 607,
-      "days": 1786,
+      "days": 1787,
       "peak": 78,
       "peakCount": 62,
-      "totalPts": 1046965,
-      "date": "2026-12-01"
+      "totalPts": 1047572,
+      "date": "2026-12-02"
     },
     "maroon 5-payphone (w/ wiz khalifa )": {
       "rank": 156,
       "pts": 332,
-      "days": 1360,
+      "days": 1361,
       "peak": 57,
       "peakCount": 177,
-      "totalPts": 505264,
-      "date": "2026-12-01"
+      "totalPts": 505596,
+      "date": "2026-12-02"
     },
     "zara larsson-lush life": {
       "rank": 157,
       "pts": 397,
-      "days": 34,
+      "days": 35,
       "peak": 113,
       "peakCount": 13,
-      "totalPts": 12971,
-      "date": "2026-12-01"
+      "totalPts": 13368,
+      "date": "2026-12-02"
     },
     "kendrick lamar-all the stars (w/ sza )": {
       "rank": 158,
       "pts": 563,
-      "days": 94,
+      "days": 95,
       "peak": 79,
       "peakCount": 23,
-      "totalPts": 48928,
-      "date": "2026-12-01"
+      "totalPts": 49491,
+      "date": "2026-12-02"
     },
     "anuv jain-arz kiya hai | coke studio bharat": {
       "rank": 159,
       "pts": 111,
-      "days": 4,
+      "days": 5,
       "peak": 159,
-      "peakCount": 4,
-      "totalPts": 219,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "totalPts": 330,
+      "date": "2026-12-02"
     },
     "rihanna-umbrella (w/ jaå¸-z )": {
       "rank": 160,
       "pts": 148,
-      "days": 1178,
+      "days": 1179,
       "peak": 63,
       "peakCount": 165,
-      "totalPts": 232343,
-      "date": "2026-12-01"
+      "totalPts": 232491,
+      "date": "2026-12-02"
     },
     "gracie abrams-thatâs so true": {
       "rank": 161,
       "pts": 484,
-      "days": 249,
+      "days": 250,
       "peak": 65,
       "peakCount": 29,
-      "totalPts": 129217,
-      "date": "2026-12-01"
+      "totalPts": 129701,
+      "date": "2026-12-02"
     },
     "feist-my moon my man": {
       "rank": 162,
       "pts": 83,
-      "days": 54,
+      "days": 55,
       "peak": 47,
       "peakCount": 18,
-      "totalPts": 10787,
-      "date": "2026-12-01"
+      "totalPts": 10870,
+      "date": "2026-12-02"
     },
     "huntr/x-golden (w/ ejae , audrey nuna , rei ami , kpop demon hunters cast )": {
       "rank": 163,
       "pts": 510,
-      "days": 1786,
+      "days": 1787,
       "peak": 26,
       "peakCount": 56,
-      "totalPts": 1073248,
-      "date": "2026-12-01"
+      "totalPts": 1073758,
+      "date": "2026-12-02"
     },
     "harry styles-as it was": {
       "rank": 164,
       "pts": 1074,
-      "days": 1786,
+      "days": 1787,
       "peak": 50,
       "peakCount": 153,
-      "totalPts": 1899266,
-      "date": "2026-12-01"
+      "totalPts": 1900340,
+      "date": "2026-12-02"
     },
     "karol g-si antes te hubiera conocido": {
       "rank": 165,
       "pts": 492,
-      "days": 245,
+      "days": 246,
       "peak": 83,
       "peakCount": 40,
-      "totalPts": 122749,
-      "date": "2026-12-01"
+      "totalPts": 123241,
+      "date": "2026-12-02"
     },
     "raye-where is my husband!": {
       "rank": 166,
       "pts": 316,
-      "days": 1786,
+      "days": 1787,
       "peak": 24,
       "peakCount": 2,
-      "totalPts": 828702,
-      "date": "2026-12-01"
+      "totalPts": 829018,
+      "date": "2026-12-02"
     },
     "gwen stefani-you make it feel like christmas (w/ blake shelton )": {
       "rank": 167,
       "pts": 105,
-      "days": 1,
+      "days": 2,
       "peak": 167,
-      "peakCount": 1,
-      "totalPts": 105,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "totalPts": 210,
+      "date": "2026-12-02"
     },
     "michael jackson-beat it": {
       "rank": 168,
       "pts": 194,
-      "days": 1786,
+      "days": 1787,
       "peak": 5,
       "peakCount": 191,
-      "totalPts": 725433,
-      "date": "2026-12-01"
+      "totalPts": 725627,
+      "date": "2026-12-02"
     },
     "lana del rey-young and beautiful": {
       "rank": 169,
       "pts": 218,
-      "days": 384,
+      "days": 385,
       "peak": 74,
       "peakCount": 71,
-      "totalPts": 101685,
-      "date": "2026-12-01"
+      "totalPts": 101903,
+      "date": "2026-12-02"
     },
     "justin bieber-confident - single version (w/ chance the rapper )": {
       "rank": 170,
       "pts": 181,
-      "days": 42,
+      "days": 43,
       "peak": 118,
       "peakCount": 12,
-      "totalPts": 8365,
-      "date": "2026-12-01"
+      "totalPts": 8546,
+      "date": "2026-12-02"
     },
     "dua lipa-training season": {
       "rank": 171,
       "pts": 175,
-      "days": 628,
+      "days": 629,
       "peak": 14,
       "peakCount": 163,
-      "totalPts": 218255,
-      "date": "2026-12-01"
+      "totalPts": 218430,
+      "date": "2026-12-02"
     },
     "gene autry-here comes santa claus (right down santa claus lane)": {
       "rank": 172,
       "pts": 79,
-      "days": 1,
+      "days": 2,
       "peak": 172,
-      "peakCount": 1,
-      "totalPts": 79,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "totalPts": 158,
+      "date": "2026-12-02"
     },
     "steve lacy-oh yeah?": {
       "rank": 173,
       "pts": 99,
-      "days": 1,
+      "days": 2,
       "peak": 173,
-      "peakCount": 1,
-      "totalPts": 99,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "totalPts": 198,
+      "date": "2026-12-02"
     },
     "tom odell-another love": {
       "rank": 174,
       "pts": 751,
-      "days": 13,
+      "days": 14,
       "peak": 138,
       "peakCount": 6,
-      "totalPts": 8701,
-      "date": "2026-12-01"
+      "totalPts": 9452,
+      "date": "2026-12-02"
     },
     "sabrina carpenter-a nonsense christmas": {
       "rank": 175,
       "pts": 74,
-      "days": 1,
+      "days": 2,
       "peak": 175,
-      "peakCount": 1,
-      "totalPts": 74,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "totalPts": 148,
+      "date": "2026-12-02"
     },
     "hugel-jamaican (bam bam) (w/ solto (fr) )": {
       "rank": 176,
       "pts": 139,
-      "days": 1786,
+      "days": 1787,
       "peak": 21,
       "peakCount": 178,
-      "totalPts": 537343,
-      "date": "2026-12-01"
+      "totalPts": 537482,
+      "date": "2026-12-02"
     },
     "the script-the man who can't be moved": {
       "rank": 177,
       "pts": 162,
-      "days": 1,
+      "days": 2,
       "peak": 177,
-      "peakCount": 1,
-      "totalPts": 162,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "totalPts": 324,
+      "date": "2026-12-02"
     },
     "bruce springsteen-santa claus is comin' to town - live at c.w. post college, greenvale, ny - december 1975": {
       "rank": 178,
       "pts": 82,
-      "days": 1,
+      "days": 2,
       "peak": 178,
-      "peakCount": 1,
-      "totalPts": 82,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "totalPts": 164,
+      "date": "2026-12-02"
     },
     "gorillaz-feel good inc": {
       "rank": 179,
       "pts": 269,
-      "days": 119,
+      "days": 120,
       "peak": 80,
       "peakCount": 36,
-      "totalPts": 39062,
-      "date": "2026-12-01"
+      "totalPts": 39331,
+      "date": "2026-12-02"
     },
     "french montana-unforgettable (w/ swae lee )": {
       "rank": 180,
       "pts": 406,
-      "days": 66,
+      "days": 67,
       "peak": 102,
       "peakCount": 31,
-      "totalPts": 26250,
-      "date": "2026-12-01"
+      "totalPts": 26656,
+      "date": "2026-12-02"
     },
     "tame impala-dracula - jennie remix (w/ jennie )": {
       "rank": 181,
       "pts": 170,
-      "days": 1786,
+      "days": 1787,
       "peak": 7,
       "peakCount": 29,
-      "totalPts": 624451,
-      "date": "2026-12-01"
+      "totalPts": 624621,
+      "date": "2026-12-02"
     },
     "mariah carey-christmas (baby please come home)": {
       "rank": 182,
       "pts": 84,
-      "days": 1,
+      "days": 2,
       "peak": 182,
-      "peakCount": 1,
-      "totalPts": 84,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "totalPts": 168,
+      "date": "2026-12-02"
     },
     "banjaare-barsaat (w/ roni )": {
       "rank": 183,
       "pts": 57,
-      "days": 1,
+      "days": 2,
       "peak": 183,
-      "peakCount": 1,
-      "totalPts": 57,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "totalPts": 114,
+      "date": "2026-12-02"
     },
     "ed sheeran-perfect": {
       "rank": 184,
       "pts": 867,
-      "days": 94,
+      "days": 95,
       "peak": 118,
       "peakCount": 14,
-      "totalPts": 72906,
-      "date": "2026-12-01"
+      "totalPts": 73773,
+      "date": "2026-12-02"
     },
     "anuel aa-los diablos (w/ cosculluela , chris jedi )": {
       "rank": 185,
       "pts": 33,
-      "days": 7,
+      "days": 8,
       "peak": 19,
       "peakCount": 3,
-      "totalPts": 1776,
-      "date": "2026-12-01"
+      "totalPts": 1809,
+      "date": "2026-12-02"
     },
     "mazzy star-fade into you": {
       "rank": 186,
       "pts": 60,
-      "days": 1,
+      "days": 2,
       "peak": 186,
-      "peakCount": 1,
-      "totalPts": 60,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "totalPts": 120,
+      "date": "2026-12-02"
     },
     "jonas brothers-like it's christmas": {
       "rank": 187,
       "pts": 54,
-      "days": 1,
+      "days": 2,
       "peak": 187,
-      "peakCount": 1,
-      "totalPts": 54,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "totalPts": 108,
+      "date": "2026-12-02"
     },
     "the cranberries-zombie - 2025 remastered": {
       "rank": 188,
       "pts": 50,
-      "days": 156,
+      "days": 157,
       "peak": 49,
       "peakCount": 17,
-      "totalPts": 24269,
-      "date": "2026-12-01"
+      "totalPts": 24319,
+      "date": "2026-12-02"
     },
     "stella lefty-boston": {
       "rank": 189,
       "pts": 71,
-      "days": 1223,
+      "days": 1224,
       "peak": 64,
       "peakCount": 201,
-      "totalPts": 231409,
-      "date": "2026-12-01"
+      "totalPts": 231480,
+      "date": "2026-12-02"
     },
     "nirvana-smells like teen spirit - remastered": {
       "rank": 190,
       "pts": 279,
-      "days": 1786,
+      "days": 1787,
       "peak": 67,
       "peakCount": 172,
-      "totalPts": 698578,
-      "date": "2026-12-01"
+      "totalPts": 698857,
+      "date": "2026-12-02"
     },
     "daniel caesar-who knows": {
       "rank": 191,
       "pts": 97,
-      "days": 1,
+      "days": 2,
       "peak": 191,
-      "peakCount": 1,
-      "totalPts": 97,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "totalPts": 194,
+      "date": "2026-12-02"
     },
     "keane-somewhere only we know": {
       "rank": 192,
       "pts": 436,
-      "days": 16,
+      "days": 17,
       "peak": 138,
       "peakCount": 6,
-      "totalPts": 6460,
-      "date": "2026-12-01"
+      "totalPts": 6896,
+      "date": "2026-12-02"
     },
     "dj snake-let me love you (w/ justin bieber )": {
       "rank": 193,
       "pts": 382,
-      "days": 111,
+      "days": 112,
       "peak": 103,
       "peakCount": 23,
-      "totalPts": 47201,
-      "date": "2026-12-01"
+      "totalPts": 47583,
+      "date": "2026-12-02"
     },
     "the chainsmokers-closer (w/ halsey )": {
       "rank": 194,
       "pts": 564,
-      "days": 946,
+      "days": 947,
       "peak": 77,
       "peakCount": 118,
-      "totalPts": 553154,
-      "date": "2026-12-01"
+      "totalPts": 553718,
+      "date": "2026-12-02"
     },
     "coldplay-viva la vida": {
       "rank": 195,
       "pts": 547,
-      "days": 1786,
+      "days": 1787,
       "peak": 55,
       "peakCount": 64,
-      "totalPts": 1131168,
-      "date": "2026-12-01"
+      "totalPts": 1131715,
+      "date": "2026-12-02"
     },
     "guns n' roses-sweet child o' mine": {
       "rank": 196,
       "pts": 194,
-      "days": 1786,
+      "days": 1787,
       "peak": 78,
       "peakCount": 150,
-      "totalPts": 488378,
-      "date": "2026-12-01"
+      "totalPts": 488572,
+      "date": "2026-12-02"
     },
     "alyssa grace-bloodstream": {
       "rank": 197,
       "pts": 46,
-      "days": 1,
+      "days": 2,
       "peak": 197,
-      "peakCount": 1,
-      "totalPts": 46,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "totalPts": 92,
+      "date": "2026-12-02"
     },
     "katseye-animal": {
       "rank": 198,
       "pts": 62,
-      "days": 4,
+      "days": 5,
       "peak": 187,
       "peakCount": 3,
-      "totalPts": 284,
-      "date": "2026-12-01"
+      "totalPts": 346,
+      "date": "2026-12-02"
     },
     "tove lo-blood in your eyes (from gtavi: the album) (w/ grand theft auto vi )": {
       "rank": 199,
       "pts": 7,
-      "days": 34,
+      "days": 35,
       "peak": 89,
       "peakCount": 15,
-      "totalPts": 4731,
-      "date": "2026-12-01"
+      "totalPts": 4738,
+      "date": "2026-12-02"
     },
     "mc jvila-geme baixo (w/ menor mc , honaiser , dj dael , dj joão pereira , g.a , galdino )": {
       "rank": 200,
       "pts": 3,
-      "days": 10,
+      "days": 11,
       "peak": 165,
       "peakCount": 9,
-      "totalPts": 447,
-      "date": "2026-12-01"
+      "totalPts": 450,
+      "date": "2026-12-02"
     }
   },
   "rows": [
@@ -1813,13 +1813,13 @@
       "streams": 2203052789,
       "pts": 878,
       "move": "=",
-      "days": 94,
+      "days": 95,
       "peak": 1,
-      "peakCount": 32,
-      "ptsPlus": 86,
-      "totalPts": 69440,
-      "tpts": 69.44,
-      "date": "2026-12-01"
+      "peakCount": 33,
+      "ptsPlus": 0,
+      "totalPts": 70318,
+      "tpts": 70.318,
+      "date": "2026-12-02"
     },
     {
       "id": "wham!-last christmas",
@@ -1830,13 +1830,13 @@
       "streams": 1884198196,
       "pts": 806,
       "move": "=",
-      "days": 94,
+      "days": 95,
       "peak": 2,
-      "peakCount": 36,
-      "ptsPlus": 73,
-      "totalPts": 65190,
-      "tpts": 65.19,
-      "date": "2026-12-01"
+      "peakCount": 37,
+      "ptsPlus": 0,
+      "totalPts": 65996,
+      "tpts": 65.996,
+      "date": "2026-12-02"
     },
     {
       "id": "brenda lee-rockin' around the christmas tree",
@@ -1846,14 +1846,14 @@
       "track": "Rockin' Around The Christmas Tree",
       "streams": 1409066698,
       "pts": 701,
-      "move": "+2",
-      "days": 50,
+      "move": "=",
+      "days": 51,
       "peak": 3,
-      "peakCount": 26,
-      "ptsPlus": 58,
-      "totalPts": 27244,
-      "tpts": 27.244,
-      "date": "2026-12-01"
+      "peakCount": 27,
+      "ptsPlus": 0,
+      "totalPts": 27945,
+      "tpts": 27.945,
+      "date": "2026-12-02"
     },
     {
       "id": "bobby helms-jingle bell rock",
@@ -1863,14 +1863,14 @@
       "track": "Jingle Bell Rock",
       "streams": 1266440805,
       "pts": 669,
-      "move": "+2",
-      "days": 71,
+      "move": "=",
+      "days": 72,
       "peak": 4,
-      "peakCount": 24,
-      "ptsPlus": 54,
-      "totalPts": 32593,
-      "tpts": 32.593,
-      "date": "2026-12-01"
+      "peakCount": 25,
+      "ptsPlus": 0,
+      "totalPts": 33262,
+      "tpts": 33.262,
+      "date": "2026-12-02"
     },
     {
       "id": "ashe-stop the wedding!",
@@ -1880,14 +1880,14 @@
       "track": "Stop The Wedding!",
       "streams": 252737497,
       "pts": 447,
-      "move": "-1",
-      "days": 338,
+      "move": "=",
+      "days": 339,
       "peak": 1,
       "peakCount": 204,
-      "ptsPlus": 9,
-      "totalPts": 121715,
-      "tpts": 121.715,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 122162,
+      "tpts": 122.162,
+      "date": "2026-12-02"
     },
     {
       "id": "sia-snowman",
@@ -1897,14 +1897,14 @@
       "track": "Snowman",
       "streams": 884973210,
       "pts": 582,
-      "move": "+2",
-      "days": 94,
+      "move": "=",
+      "days": 95,
       "peak": 6,
-      "peakCount": 35,
-      "ptsPlus": 39,
-      "totalPts": 37332,
-      "tpts": 37.332,
-      "date": "2026-12-01"
+      "peakCount": 36,
+      "ptsPlus": 0,
+      "totalPts": 37914,
+      "tpts": 37.914,
+      "date": "2026-12-02"
     },
     {
       "id": "ariana grande-santa tell me",
@@ -1914,14 +1914,14 @@
       "track": "Santa Tell Me",
       "streams": 1254430593,
       "pts": 660,
-      "move": "+2",
-      "days": 71,
+      "move": "=",
+      "days": 72,
       "peak": 7,
-      "peakCount": 32,
-      "ptsPlus": 53,
-      "totalPts": 34532,
-      "tpts": 34.532,
-      "date": "2026-12-01"
+      "peakCount": 33,
+      "ptsPlus": 0,
+      "totalPts": 35192,
+      "tpts": 35.192,
+      "date": "2026-12-02"
     },
     {
       "id": "kelly clarkson-underneath the tree",
@@ -1931,14 +1931,14 @@
       "track": "Underneath the Tree",
       "streams": 855541464,
       "pts": 571,
-      "move": "+2",
-      "days": 58,
+      "move": "=",
+      "days": 59,
       "peak": 8,
-      "peakCount": 34,
-      "ptsPlus": 37,
-      "totalPts": 24249,
-      "tpts": 24.249,
-      "date": "2026-12-01"
+      "peakCount": 35,
+      "ptsPlus": 0,
+      "totalPts": 24820,
+      "tpts": 24.82,
+      "date": "2026-12-02"
     },
     {
       "id": "justice-flower in a hurricane (w/ tame impala , sza , grand theft auto vi , king gizzard & the lizard wizard )",
@@ -1948,14 +1948,14 @@
       "track": "Flower In A Hurricane (w/ Tame Impala , SZA , Grand Theft Auto VI , King Gizzard & The Lizard Wizard )",
       "streams": 82864274,
       "pts": 402,
-      "move": "-6",
-      "days": 65,
+      "move": "=",
+      "days": 66,
       "peak": 1,
       "peakCount": 50,
-      "ptsPlus": -8,
-      "totalPts": 22227,
-      "tpts": 22.227,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 22629,
+      "tpts": 22.629,
+      "date": "2026-12-02"
     },
     {
       "id": "michael bublã©-it's beginning to look a lot like christmas",
@@ -1965,14 +1965,14 @@
       "track": "It's Beginning to Look a Lot like Christmas",
       "streams": 1149046141,
       "pts": 631,
-      "move": "+4",
-      "days": 45,
+      "move": "=",
+      "days": 46,
       "peak": 10,
-      "peakCount": 18,
-      "ptsPlus": 53,
-      "totalPts": 19326,
-      "tpts": 19.326,
-      "date": "2026-12-01"
+      "peakCount": 19,
+      "ptsPlus": 0,
+      "totalPts": 19957,
+      "tpts": 19.957,
+      "date": "2026-12-02"
     },
     {
       "id": "karol g-bby wow (w/ judeline , rusowsky )",
@@ -1982,14 +1982,14 @@
       "track": "BbY WOW (w/ Judeline , rusowsky )",
       "streams": 518427404,
       "pts": 492,
-      "move": "-4",
-      "days": 735,
+      "move": "=",
+      "days": 736,
       "peak": 1,
       "peakCount": 562,
-      "ptsPlus": 12,
-      "totalPts": 282429,
-      "tpts": 282.429,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 282921,
+      "tpts": 282.921,
+      "date": "2026-12-02"
     },
     {
       "id": "dean martin-let it snow! let it snow! let it snow!",
@@ -1999,14 +1999,14 @@
       "track": "Let It Snow! Let It Snow! Let It Snow!",
       "streams": 828117695,
       "pts": 558,
-      "move": "+1",
-      "days": 27,
+      "move": "=",
+      "days": 28,
       "peak": 12,
-      "peakCount": 19,
-      "ptsPlus": 35,
-      "totalPts": 11377,
-      "tpts": 11.377,
-      "date": "2026-12-01"
+      "peakCount": 20,
+      "ptsPlus": 0,
+      "totalPts": 11935,
+      "tpts": 11.935,
+      "date": "2026-12-02"
     },
     {
       "id": "andy williams-it's the most wonderful time of the year",
@@ -2016,14 +2016,14 @@
       "track": "It's the Most Wonderful Time of the Year",
       "streams": 1016848750,
       "pts": 596,
-      "move": "-1",
-      "days": 27,
+      "move": "=",
+      "days": 28,
       "peak": 12,
       "peakCount": 15,
-      "ptsPlus": 37,
-      "totalPts": 12718,
-      "tpts": 12.718,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 13314,
+      "tpts": 13.314,
+      "date": "2026-12-02"
     },
     {
       "id": "josã© feliciano-feliz navidad",
@@ -2033,14 +2033,14 @@
       "track": "Feliz Navidad",
       "streams": 788035013,
       "pts": 545,
-      "move": "+4",
-      "days": 24,
+      "move": "=",
+      "days": 25,
       "peak": 14,
-      "peakCount": 16,
-      "ptsPlus": 39,
-      "totalPts": 10322,
-      "tpts": 10.322,
-      "date": "2026-12-01"
+      "peakCount": 17,
+      "ptsPlus": 0,
+      "totalPts": 10867,
+      "tpts": 10.867,
+      "date": "2026-12-02"
     },
     {
       "id": "olivia rodrigo-the cure",
@@ -2050,14 +2050,14 @@
       "track": "the cure",
       "streams": 646281609,
       "pts": 512,
-      "move": "+2",
-      "days": 1542,
+      "move": "=",
+      "days": 1543,
       "peak": 1,
       "peakCount": 12,
-      "ptsPlus": 29,
-      "totalPts": 674093,
-      "tpts": 674.093,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 674605,
+      "tpts": 674.605,
+      "date": "2026-12-02"
     },
     {
       "id": "the ronettes-sleigh ride",
@@ -2067,14 +2067,14 @@
       "track": "Sleigh Ride",
       "streams": 653948310,
       "pts": 512,
-      "move": "+5",
-      "days": 24,
+      "move": "=",
+      "days": 25,
       "peak": 16,
-      "peakCount": 16,
-      "ptsPlus": 36,
-      "totalPts": 8837,
-      "tpts": 8.837,
-      "date": "2026-12-01"
+      "peakCount": 17,
+      "ptsPlus": 0,
+      "totalPts": 9349,
+      "tpts": 9.349,
+      "date": "2026-12-02"
     },
     {
       "id": "jamie miller-babydoll",
@@ -2084,14 +2084,14 @@
       "track": "Babydoll",
       "streams": 126653339,
       "pts": 395,
-      "move": "-6",
-      "days": 221,
+      "move": "=",
+      "days": 222,
       "peak": 6,
       "peakCount": 128,
-      "ptsPlus": -7,
-      "totalPts": 67988,
-      "tpts": 67.988,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 68383,
+      "tpts": 68.383,
+      "date": "2026-12-02"
     },
     {
       "id": "fuerza regida-suzuki (from gtavi: the album) (w/ grand theft auto vi )",
@@ -2101,14 +2101,14 @@
       "track": "Suzuki (from GTAVI: The Album) (w/ Grand Theft Auto VI )",
       "streams": 98504357,
       "pts": 387,
-      "move": "-2",
-      "days": 156,
+      "move": "=",
+      "days": 157,
       "peak": 5,
       "peakCount": 89,
       "ptsPlus": 0,
-      "totalPts": 52254,
-      "tpts": 52.254,
-      "date": "2026-12-01"
+      "totalPts": 52641,
+      "tpts": 52.641,
+      "date": "2026-12-02"
     },
     {
       "id": "tate mcrae-housewife",
@@ -2118,14 +2118,14 @@
       "track": "Housewife",
       "streams": 213308677,
       "pts": 410,
-      "move": "-4",
-      "days": 175,
+      "move": "=",
+      "days": 176,
       "peak": 1,
       "peakCount": 90,
       "ptsPlus": 0,
-      "totalPts": 72792,
-      "tpts": 72.792,
-      "date": "2026-12-01"
+      "totalPts": 73202,
+      "tpts": 73.202,
+      "date": "2026-12-02"
     },
     {
       "id": "adãla-ain't in la",
@@ -2136,13 +2136,13 @@
       "streams": 350600407,
       "pts": 438,
       "move": "=",
-      "days": 924,
+      "days": 925,
       "peak": 2,
       "peakCount": 282,
-      "ptsPlus": 14,
-      "totalPts": 315817,
-      "tpts": 315.817,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 316255,
+      "tpts": 316.255,
+      "date": "2026-12-02"
     },
     {
       "id": "darlene love-christmas (baby please come home)",
@@ -2152,14 +2152,14 @@
       "track": "Christmas (Baby Please Come Home)",
       "streams": 380522378,
       "pts": 442,
-      "move": "+2",
-      "days": 24,
+      "move": "=",
+      "days": 25,
       "peak": 21,
-      "peakCount": 13,
-      "ptsPlus": 19,
-      "totalPts": 7289,
-      "tpts": 7.289,
-      "date": "2026-12-01"
+      "peakCount": 14,
+      "ptsPlus": 0,
+      "totalPts": 7731,
+      "tpts": 7.731,
+      "date": "2026-12-02"
     },
     {
       "id": "adãla-nicole kidman",
@@ -2169,14 +2169,14 @@
       "track": "Nicole Kidman",
       "streams": 312565283,
       "pts": 426,
-      "move": "-3",
-      "days": 397,
+      "move": "=",
+      "days": 398,
       "peak": 2,
       "peakCount": 163,
-      "ptsPlus": 7,
-      "totalPts": 156102,
-      "tpts": 156.102,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 156528,
+      "tpts": 156.528,
+      "date": "2026-12-02"
     },
     {
       "id": "michael bublã©-holly jolly christmas",
@@ -2186,14 +2186,14 @@
       "track": "Holly Jolly Christmas",
       "streams": 730994261,
       "pts": 514,
-      "move": "+2",
-      "days": 24,
+      "move": "=",
+      "days": 25,
       "peak": 23,
-      "peakCount": 10,
-      "ptsPlus": 32,
-      "totalPts": 8571,
-      "tpts": 8.571,
-      "date": "2026-12-01"
+      "peakCount": 11,
+      "ptsPlus": 0,
+      "totalPts": 9085,
+      "tpts": 9.085,
+      "date": "2026-12-02"
     },
     {
       "id": "justin bieber-mistletoe",
@@ -2203,14 +2203,14 @@
       "track": "Mistletoe",
       "streams": 767944200,
       "pts": 520,
-      "move": "+3",
-      "days": 24,
+      "move": "=",
+      "days": 25,
       "peak": 24,
-      "peakCount": 13,
-      "ptsPlus": 35,
-      "totalPts": 9502,
-      "tpts": 9.502,
-      "date": "2026-12-01"
+      "peakCount": 14,
+      "ptsPlus": 0,
+      "totalPts": 10022,
+      "tpts": 10.022,
+      "date": "2026-12-02"
     },
     {
       "id": "sombr-back to friends",
@@ -2220,14 +2220,14 @@
       "track": "back to friends",
       "streams": 2348640000,
       "pts": 861,
-      "move": "-3",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 6,
       "peakCount": 111,
-      "ptsPlus": 84,
-      "totalPts": 1331970,
-      "tpts": 1331.97,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1332831,
+      "tpts": 1332.831,
+      "date": "2026-12-02"
     },
     {
       "id": "shakin' stevens-merry christmas everyone",
@@ -2237,14 +2237,14 @@
       "track": "Merry Christmas Everyone",
       "streams": 441968201,
       "pts": 446,
-      "move": "+16",
-      "days": 10,
+      "move": "=",
+      "days": 11,
       "peak": 26,
-      "peakCount": 10,
-      "ptsPlus": 50,
-      "totalPts": 3080,
-      "tpts": 3.08,
-      "date": "2026-12-01"
+      "peakCount": 11,
+      "ptsPlus": 0,
+      "totalPts": 3526,
+      "tpts": 3.526,
+      "date": "2026-12-02"
     },
     {
       "id": "john lennon-happy xmas (war is over) - remastered 2010 (w/ yoko ono )",
@@ -2254,14 +2254,14 @@
       "track": "Happy Xmas (War Is Over) - Remastered 2010 (w/ Yoko Ono )",
       "streams": 452641953,
       "pts": 446,
-      "move": "+18",
-      "days": 10,
+      "move": "=",
+      "days": 11,
       "peak": 27,
-      "peakCount": 10,
-      "ptsPlus": 54,
-      "totalPts": 3194,
-      "tpts": 3.194,
-      "date": "2026-12-01"
+      "peakCount": 11,
+      "ptsPlus": 0,
+      "totalPts": 3640,
+      "tpts": 3.64,
+      "date": "2026-12-02"
     },
     {
       "id": "anuel aa-amanece (w/ haze )",
@@ -2271,14 +2271,14 @@
       "track": "Amanece (w/ Haze )",
       "streams": 231123807,
       "pts": 396,
-      "move": "+3",
-      "days": 27,
+      "move": "=",
+      "days": 28,
       "peak": 25,
       "peakCount": 12,
-      "ptsPlus": 15,
-      "totalPts": 5586,
-      "tpts": 5.586,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 5982,
+      "tpts": 5.982,
+      "date": "2026-12-02"
     },
     {
       "id": "katy perry-the one that got away",
@@ -2288,14 +2288,14 @@
       "track": "The One That Got Away",
       "streams": 715207037,
       "pts": 499,
-      "move": "-5",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 3,
       "peakCount": 249,
-      "ptsPlus": 18,
-      "totalPts": 799411,
-      "tpts": 799.411,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 799910,
+      "tpts": 799.91,
+      "date": "2026-12-02"
     },
     {
       "id": "nat king cole-the christmas song (merry christmas to you) - remastered 1999",
@@ -2305,14 +2305,14 @@
       "track": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
       "streams": 23316899,
       "pts": 347,
-      "move": "+13",
-      "days": 10,
+      "move": "=",
+      "days": 11,
       "peak": 30,
-      "peakCount": 10,
-      "ptsPlus": 27,
-      "totalPts": 2129,
-      "tpts": 2.129,
-      "date": "2026-12-01"
+      "peakCount": 11,
+      "ptsPlus": 0,
+      "totalPts": 2476,
+      "tpts": 2.476,
+      "date": "2026-12-02"
     },
     {
       "id": "olivia rodrigo-stupid song",
@@ -2322,14 +2322,14 @@
       "track": "stupid song",
       "streams": 511036963,
       "pts": 451,
-      "move": "-3",
-      "days": 1375,
+      "move": "=",
+      "days": 1376,
       "peak": 1,
       "peakCount": 74,
-      "ptsPlus": 14,
-      "totalPts": 579086,
-      "tpts": 579.086,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 579537,
+      "tpts": 579.537,
+      "date": "2026-12-02"
     },
     {
       "id": "malcolm todd-earrings",
@@ -2339,14 +2339,14 @@
       "track": "Earrings",
       "streams": 757640499,
       "pts": 502,
-      "move": "-3",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 1,
       "peakCount": 244,
-      "ptsPlus": 23,
-      "totalPts": 809341,
-      "tpts": 809.341,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 809843,
+      "tpts": 809.843,
+      "date": "2026-12-02"
     },
     {
       "id": "sienna spiro-great expectation",
@@ -2356,14 +2356,14 @@
       "track": "Great Expectation",
       "streams": 280559171,
       "pts": 397,
-      "move": "-1",
-      "days": 1159,
+      "move": "=",
+      "days": 1160,
       "peak": 12,
       "peakCount": 238,
-      "ptsPlus": 9,
-      "totalPts": 311315,
-      "tpts": 311.315,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 311712,
+      "tpts": 311.712,
+      "date": "2026-12-02"
     },
     {
       "id": "ravyn lenae-love me not",
@@ -2373,14 +2373,14 @@
       "track": "Love Me Not",
       "streams": 1551101646,
       "pts": 670,
-      "move": "-4",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 5,
       "peakCount": 68,
-      "ptsPlus": 52,
-      "totalPts": 1048143,
-      "tpts": 1048.143,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1048813,
+      "tpts": 1048.813,
+      "date": "2026-12-02"
     },
     {
       "id": "paul mccartney-wonderful christmastime - edited version / remastered 2011",
@@ -2390,14 +2390,14 @@
       "track": "Wonderful Christmastime - Edited Version / Remastered 2011",
       "streams": 416370114,
       "pts": 422,
-      "move": "+15",
-      "days": 10,
+      "move": "=",
+      "days": 11,
       "peak": 35,
-      "peakCount": 10,
-      "ptsPlus": 46,
-      "totalPts": 2825,
-      "tpts": 2.825,
-      "date": "2026-12-01"
+      "peakCount": 11,
+      "ptsPlus": 0,
+      "totalPts": 3247,
+      "tpts": 3.247,
+      "date": "2026-12-02"
     },
     {
       "id": "justin bieber-beauty and a beat (w/ nicki minaj )",
@@ -2407,14 +2407,14 @@
       "track": "Beauty And A Beat (w/ Nicki Minaj )",
       "streams": 1018928828,
       "pts": 551,
-      "move": "-10",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 1,
       "peakCount": 184,
-      "ptsPlus": 20,
-      "totalPts": 907806,
-      "tpts": 907.806,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 908357,
+      "tpts": 908.357,
+      "date": "2026-12-02"
     },
     {
       "id": "djo-end of beginning",
@@ -2424,14 +2424,14 @@
       "track": "End of Beginning",
       "streams": 2995194531,
       "pts": 977,
-      "move": "-2",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 9,
       "peakCount": 110,
-      "ptsPlus": 111,
-      "totalPts": 1531936,
-      "tpts": 1531.936,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1532913,
+      "tpts": 1532.913,
+      "date": "2026-12-02"
     },
     {
       "id": "the neighbourhood-sweater weather",
@@ -2441,14 +2441,14 @@
       "track": "Sweater Weather",
       "streams": 4428115007,
       "pts": 1286,
-      "move": "+3",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 10,
       "peakCount": 189,
-      "ptsPlus": 176,
-      "totalPts": 1966000,
-      "tpts": 1966.0,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1967286,
+      "tpts": 1967.286,
+      "date": "2026-12-02"
     },
     {
       "id": "mykola dmytrovych leontovych-carol of the bells (w/ john williams )",
@@ -2458,14 +2458,14 @@
       "track": "Carol of the Bells (w/ John Williams )",
       "streams": 227678973,
       "pts": 373,
-      "move": "+22",
-      "days": 10,
+      "move": "=",
+      "days": 11,
       "peak": 39,
-      "peakCount": 10,
-      "ptsPlus": 53,
-      "totalPts": 2179,
-      "tpts": 2.179,
-      "date": "2026-12-01"
+      "peakCount": 11,
+      "ptsPlus": 0,
+      "totalPts": 2552,
+      "tpts": 2.552,
+      "date": "2026-12-02"
     },
     {
       "id": "lady gaga-die with a smile (w/ bruno mars )",
@@ -2475,14 +2475,14 @@
       "track": "Die With A Smile (w/ Bruno Mars )",
       "streams": 4117171469,
       "pts": 1214,
-      "move": "-1",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 8,
       "peakCount": 226,
-      "ptsPlus": 156,
-      "totalPts": 1889376,
-      "tpts": 1889.376,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1890590,
+      "tpts": 1890.59,
+      "date": "2026-12-02"
     },
     {
       "id": "p!nk-just give me a reason (w/ nate ruess )",
@@ -2492,14 +2492,14 @@
       "track": "Just Give Me a Reason (w/ Nate Ruess )",
       "streams": 231370039,
       "pts": 370,
-      "move": "-1",
-      "days": 596,
+      "move": "=",
+      "days": 597,
       "peak": 11,
       "peakCount": 269,
-      "ptsPlus": 7,
-      "totalPts": 169549,
-      "tpts": 169.549,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 169919,
+      "tpts": 169.919,
+      "date": "2026-12-02"
     },
     {
       "id": "anuel aa-vuelve",
@@ -2509,14 +2509,14 @@
       "track": "Vuelve",
       "streams": 17024348,
       "pts": 322,
-      "move": "-9",
-      "days": 30,
+      "move": "=",
+      "days": 31,
       "peak": 18,
       "peakCount": 15,
-      "ptsPlus": -17,
-      "totalPts": 5812,
-      "tpts": 5.812,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 6134,
+      "tpts": 6.134,
+      "date": "2026-12-02"
     },
     {
       "id": "olivia dean-man i need",
@@ -2526,14 +2526,14 @@
       "track": "Man I Need",
       "streams": 1573022534,
       "pts": 657,
-      "move": "-7",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 8,
       "peakCount": 29,
-      "ptsPlus": 47,
-      "totalPts": 1065061,
-      "tpts": 1065.061,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1065718,
+      "tpts": 1065.718,
+      "date": "2026-12-02"
     },
     {
       "id": "chris rea-driving home for christmas - 2019 remaster",
@@ -2543,14 +2543,14 @@
       "track": "Driving Home for Christmas - 2019 Remaster",
       "streams": 437276549,
       "pts": 409,
-      "move": "+31",
-      "days": 7,
+      "move": "=",
+      "days": 8,
       "peak": 44,
-      "peakCount": 7,
-      "ptsPlus": 79,
-      "totalPts": 1810,
-      "tpts": 1.81,
-      "date": "2026-12-01"
+      "peakCount": 8,
+      "ptsPlus": 0,
+      "totalPts": 2219,
+      "tpts": 2.219,
+      "date": "2026-12-02"
     },
     {
       "id": "ella langley-choosin' texas",
@@ -2560,14 +2560,14 @@
       "track": "Choosin' Texas",
       "streams": 795099137,
       "pts": 484,
-      "move": "-8",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 8,
       "peakCount": 206,
-      "ptsPlus": 14,
-      "totalPts": 813551,
-      "tpts": 813.551,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 814035,
+      "tpts": 814.035,
+      "date": "2026-12-02"
     },
     {
       "id": "the goo goo dolls-iris",
@@ -2577,14 +2577,14 @@
       "track": "Iris",
       "streams": 2523337538,
       "pts": 857,
-      "move": "-2",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 6,
       "peakCount": 172,
-      "ptsPlus": 93,
-      "totalPts": 1379307,
-      "tpts": 1379.307,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1380164,
+      "tpts": 1380.164,
+      "date": "2026-12-02"
     },
     {
       "id": "harry styles-coming up roses",
@@ -2594,14 +2594,14 @@
       "track": "Coming Up Roses",
       "streams": 125972303,
       "pts": 335,
-      "move": "+7",
-      "days": 163,
+      "move": "=",
+      "days": 164,
       "peak": 19,
       "peakCount": 71,
-      "ptsPlus": 19,
-      "totalPts": 47920,
-      "tpts": 47.92,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 48255,
+      "tpts": 48.255,
+      "date": "2026-12-02"
     },
     {
       "id": "gigi perez-sailor song",
@@ -2611,14 +2611,14 @@
       "track": "Sailor Song",
       "streams": 2266238137,
       "pts": 797,
-      "move": "+5",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 20,
       "peakCount": 94,
-      "ptsPlus": 97,
-      "totalPts": 1245216,
-      "tpts": 1245.216,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1246013,
+      "tpts": 1246.013,
+      "date": "2026-12-02"
     },
     {
       "id": "shawn mendes-treat you better",
@@ -2629,13 +2629,13 @@
       "streams": 1178842658,
       "pts": 560,
       "move": "=",
-      "days": 1786,
+      "days": 1787,
       "peak": 17,
       "peakCount": 432,
-      "ptsPlus": 46,
-      "totalPts": 824268,
-      "tpts": 824.268,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 824828,
+      "tpts": 824.828,
+      "date": "2026-12-02"
     },
     {
       "id": "travis scott-burn this shit down (from gtavi: the album) (w/ grand theft auto vi )",
@@ -2645,14 +2645,14 @@
       "track": "Burn This Shit Down (from GTAVI: The Album) (w/ Grand Theft Auto VI )",
       "streams": 13131146,
       "pts": 305,
-      "move": "-12",
-      "days": 16,
+      "move": "=",
+      "days": 17,
       "peak": 20,
       "peakCount": 9,
-      "ptsPlus": -23,
-      "totalPts": 5543,
-      "tpts": 5.543,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 5848,
+      "tpts": 5.848,
+      "date": "2026-12-02"
     },
     {
       "id": "bts-swim",
@@ -2662,14 +2662,14 @@
       "track": "SWIM",
       "streams": 1039087092,
       "pts": 525,
-      "move": "-3",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 2,
       "peakCount": 105,
-      "ptsPlus": 34,
-      "totalPts": 913247,
-      "tpts": 913.247,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 913772,
+      "tpts": 913.772,
+      "date": "2026-12-02"
     },
     {
       "id": "perry como-it's beginning to look a lot like christmas (w/ the fontane sisters , mitchell ayres & his orchestra )",
@@ -2679,14 +2679,14 @@
       "track": "It's Beginning to Look a Lot Like Christmas (w/ The Fontane Sisters , Mitchell Ayres & His Orchestra )",
       "streams": 416348290,
       "pts": 388,
-      "move": "+19",
-      "days": 7,
+      "move": "=",
+      "days": 8,
       "peak": 52,
-      "peakCount": 7,
-      "ptsPlus": 54,
-      "totalPts": 1930,
-      "tpts": 1.93,
-      "date": "2026-12-01"
+      "peakCount": 8,
+      "ptsPlus": 0,
+      "totalPts": 2318,
+      "tpts": 2.318,
+      "date": "2026-12-02"
     },
     {
       "id": "felipe e rodrigo-pã³s - ao vivo",
@@ -2696,14 +2696,14 @@
       "track": "PÃ³s - Ao Vivo",
       "streams": 112992409,
       "pts": 320,
-      "move": "-19",
-      "days": 209,
+      "move": "=",
+      "days": 210,
       "peak": 7,
       "peakCount": 56,
-      "ptsPlus": -34,
-      "totalPts": 73806,
-      "tpts": 73.806,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 74126,
+      "tpts": 74.126,
+      "date": "2026-12-02"
     },
     {
       "id": "hamza malik-alfaaz (w/ zain zohaib )",
@@ -2713,14 +2713,14 @@
       "track": "Alfaaz (w/ Zain Zohaib )",
       "streams": 93132134,
       "pts": 314,
-      "move": "+6",
-      "days": 229,
+      "move": "=",
+      "days": 230,
       "peak": 26,
       "peakCount": 65,
-      "ptsPlus": 16,
-      "totalPts": 53010,
-      "tpts": 53.01,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 53324,
+      "tpts": 53.324,
+      "date": "2026-12-02"
     },
     {
       "id": "neton vega-olimpo (w/ fuerza regida )",
@@ -2730,14 +2730,14 @@
       "track": "Olimpo (w/ Fuerza Regida )",
       "streams": 50355562,
       "pts": 303,
-      "move": "-4",
-      "days": 107,
+      "move": "=",
+      "days": 108,
       "peak": 40,
       "peakCount": 72,
-      "ptsPlus": -6,
-      "totalPts": 24843,
-      "tpts": 24.843,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 25146,
+      "tpts": 25.146,
+      "date": "2026-12-02"
     },
     {
       "id": "temper city-self aware",
@@ -2747,14 +2747,14 @@
       "track": "Self Aware",
       "streams": 628248286,
       "pts": 426,
-      "move": "-9",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 5,
       "peakCount": 451,
-      "ptsPlus": 6,
-      "totalPts": 758810,
-      "tpts": 758.81,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 759236,
+      "tpts": 759.236,
+      "date": "2026-12-02"
     },
     {
       "id": "dominic fike-babydoll",
@@ -2764,14 +2764,14 @@
       "track": "Babydoll",
       "streams": 1173654421,
       "pts": 542,
-      "move": "-5",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 3,
       "peakCount": 45,
-      "ptsPlus": 35,
-      "totalPts": 957126,
-      "tpts": 957.126,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 957668,
+      "tpts": 957.668,
+      "date": "2026-12-02"
     },
     {
       "id": "the killers-mr. brightside",
@@ -2781,14 +2781,14 @@
       "track": "Mr. Brightside",
       "streams": 2154829096,
       "pts": 753,
-      "move": "-12",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 22,
       "peakCount": 197,
-      "ptsPlus": 59,
-      "totalPts": 1211264,
-      "tpts": 1211.264,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1212017,
+      "tpts": 1212.017,
+      "date": "2026-12-02"
     },
     {
       "id": "arctic monkeys-i wanna be yours",
@@ -2798,14 +2798,14 @@
       "track": "I Wanna Be Yours",
       "streams": 3592552154,
       "pts": 1063,
-      "move": "-4",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 27,
       "peakCount": 106,
-      "ptsPlus": 130,
-      "totalPts": 1595666,
-      "tpts": 1595.666,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1596729,
+      "tpts": 1596.729,
+      "date": "2026-12-02"
     },
     {
       "id": "ariana grande-hate that i made you love me",
@@ -2815,14 +2815,14 @@
       "track": "hate that i made you love me",
       "streams": 607340226,
       "pts": 414,
-      "move": "-1",
-      "days": 1484,
+      "move": "=",
+      "days": 1485,
       "peak": 1,
       "peakCount": 214,
-      "ptsPlus": 22,
-      "totalPts": 655531,
-      "tpts": 655.531,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 655945,
+      "tpts": 655.945,
+      "date": "2026-12-02"
     },
     {
       "id": "billie eilish-birds of a feather",
@@ -2832,14 +2832,14 @@
       "track": "BIRDS OF A FEATHER",
       "streams": 4076771799,
       "pts": 1164,
-      "move": "-3",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 25,
       "peakCount": 125,
-      "ptsPlus": 151,
-      "totalPts": 1841684,
-      "tpts": 1841.684,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1842848,
+      "tpts": 1842.848,
+      "date": "2026-12-02"
     },
     {
       "id": "radiohead-creep",
@@ -2849,14 +2849,14 @@
       "track": "Creep",
       "streams": 1837999784,
       "pts": 676,
-      "move": "+2",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 28,
       "peakCount": 220,
-      "ptsPlus": 74,
-      "totalPts": 1065313,
-      "tpts": 1065.313,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1065989,
+      "tpts": 1065.989,
+      "date": "2026-12-02"
     },
     {
       "id": "band aid-do they know it's christmas? - 1984 version",
@@ -2866,14 +2866,14 @@
       "track": "Do They Know It's Christmas? - 1984 Version",
       "streams": 562344823,
       "pts": 398,
-      "move": "+29",
-      "days": 7,
+      "move": "=",
+      "days": 8,
       "peak": 63,
-      "peakCount": 7,
-      "ptsPlus": 80,
-      "totalPts": 1718,
-      "tpts": 1.718,
-      "date": "2026-12-01"
+      "peakCount": 8,
+      "ptsPlus": 0,
+      "totalPts": 2116,
+      "tpts": 2.116,
+      "date": "2026-12-02"
     },
     {
       "id": "the weeknd-one of the girls (w/ jennie , lily-rose depp )",
@@ -2883,14 +2883,14 @@
       "track": "One Of The Girls (w/ JENNIE , Lily-Rose Depp )",
       "streams": 2866171320,
       "pts": 895,
-      "move": "+4",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 28,
       "peakCount": 218,
-      "ptsPlus": 118,
-      "totalPts": 1337129,
-      "tpts": 1337.129,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1338024,
+      "tpts": 1338.024,
+      "date": "2026-12-02"
     },
     {
       "id": "tame impala-loser",
@@ -2900,14 +2900,14 @@
       "track": "Loser",
       "streams": 317455959,
       "pts": 341,
-      "move": "-2",
-      "days": 881,
+      "move": "=",
+      "days": 882,
       "peak": 1,
       "peakCount": 272,
-      "ptsPlus": 9,
-      "totalPts": 352246,
-      "tpts": 352.246,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 352587,
+      "tpts": 352.587,
+      "date": "2026-12-02"
     },
     {
       "id": "harry styles-sign of the times",
@@ -2917,14 +2917,14 @@
       "track": "Sign of the Times",
       "streams": 838936058,
       "pts": 452,
-      "move": "+1",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 28,
       "peakCount": 172,
-      "ptsPlus": 35,
-      "totalPts": 729744,
-      "tpts": 729.744,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 730196,
+      "tpts": 730.196,
+      "date": "2026-12-02"
     },
     {
       "id": "nat king cole-deck the hall - remastered 1999",
@@ -2934,14 +2934,14 @@
       "track": "Deck The Hall - Remastered 1999",
       "streams": 4801264,
       "pts": 269,
-      "move": "+23",
-      "days": 7,
+      "move": "=",
+      "days": 8,
       "peak": 67,
-      "peakCount": 7,
-      "ptsPlus": 46,
-      "totalPts": 1064,
-      "tpts": 1.064,
-      "date": "2026-12-01"
+      "peakCount": 8,
+      "ptsPlus": 0,
+      "totalPts": 1333,
+      "tpts": 1.333,
+      "date": "2026-12-02"
     },
     {
       "id": "ed sheeran-merry christmas (w/ elton john )",
@@ -2951,14 +2951,14 @@
       "track": "Merry Christmas (w/ Elton John )",
       "streams": 291360742,
       "pts": 329,
-      "move": "+46",
-      "days": 4,
+      "move": "=",
+      "days": 5,
       "peak": 68,
-      "peakCount": 4,
-      "ptsPlus": 103,
-      "totalPts": 1007,
-      "tpts": 1.007,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "ptsPlus": 0,
+      "totalPts": 1336,
+      "tpts": 1.336,
+      "date": "2026-12-02"
     },
     {
       "id": "the police-every breath you take",
@@ -2968,14 +2968,14 @@
       "track": "Every Breath You Take",
       "streams": 2847172507,
       "pts": 881,
-      "move": "-4",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 23,
       "peakCount": 112,
-      "ptsPlus": 101,
-      "totalPts": 1420240,
-      "tpts": 1420.24,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1421121,
+      "tpts": 1421.121,
+      "date": "2026-12-02"
     },
     {
       "id": "anuel aa-las mas bonitas son p#tas",
@@ -2985,14 +2985,14 @@
       "track": "Las mas bonitas son p#tas",
       "streams": 48244544,
       "pts": 272,
-      "move": "+4",
-      "days": 10,
+      "move": "=",
+      "days": 11,
       "peak": 53,
       "peakCount": 6,
-      "ptsPlus": 10,
-      "totalPts": 2042,
-      "tpts": 2.042,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 2314,
+      "tpts": 2.314,
+      "date": "2026-12-02"
     },
     {
       "id": "mac miller-cinderella (w/ ty dolla $ign )",
@@ -3002,14 +3002,14 @@
       "track": "Cinderella (w/ Ty Dolla $ign )",
       "streams": 388349719,
       "pts": 344,
-      "move": "+5",
-      "days": 1522,
+      "move": "=",
+      "days": 1523,
       "peak": 18,
       "peakCount": 213,
-      "ptsPlus": 25,
-      "totalPts": 523812,
-      "tpts": 523.812,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 524156,
+      "tpts": 524.156,
+      "date": "2026-12-02"
     },
     {
       "id": "michael jackson-billie jean",
@@ -3019,14 +3019,14 @@
       "track": "Billie Jean",
       "streams": 1303193555,
       "pts": 540,
-      "move": "-16",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 1,
       "peakCount": 323,
-      "ptsPlus": 18,
-      "totalPts": 998521,
-      "tpts": 998.521,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 999061,
+      "tpts": 999.061,
+      "date": "2026-12-02"
     },
     {
       "id": "joã£o gustavo e murilo-postinho de gasolina (w/ grelo )",
@@ -3036,14 +3036,14 @@
       "track": "Postinho de Gasolina (w/ Grelo )",
       "streams": 103744338,
       "pts": 278,
-      "move": "-7",
-      "days": 245,
+      "move": "=",
+      "days": 246,
       "peak": 25,
       "peakCount": 34,
-      "ptsPlus": -10,
-      "totalPts": 66463,
-      "tpts": 66.463,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 66741,
+      "tpts": 66.741,
+      "date": "2026-12-02"
     },
     {
       "id": "anuel aa-se toco el t#tito con mi gl*ck",
@@ -3053,14 +3053,14 @@
       "track": "Se Toco El T#tito Con Mi Gl*ck",
       "streams": 10322224,
       "pts": 256,
-      "move": "-12",
-      "days": 10,
+      "move": "=",
+      "days": 11,
       "peak": 29,
       "peakCount": 6,
-      "ptsPlus": -24,
-      "totalPts": 2368,
-      "tpts": 2.368,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 2624,
+      "tpts": 2.624,
+      "date": "2026-12-02"
     },
     {
       "id": "miguel-sure thing",
@@ -3070,14 +3070,14 @@
       "track": "Sure Thing",
       "streams": 1090899446,
       "pts": 488,
-      "move": "+2",
-      "days": 579,
+      "move": "=",
+      "days": 580,
       "peak": 35,
       "peakCount": 151,
-      "ptsPlus": 46,
-      "totalPts": 234193,
-      "tpts": 234.193,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 234681,
+      "tpts": 234.681,
+      "date": "2026-12-02"
     },
     {
       "id": "alex warren-ordinary",
@@ -3087,14 +3087,14 @@
       "track": "Ordinary",
       "streams": 2285059876,
       "pts": 745,
-      "move": "-7",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 18,
       "peakCount": 16,
-      "ptsPlus": 74,
-      "totalPts": 1269393,
-      "tpts": 1269.393,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1270138,
+      "tpts": 1270.138,
+      "date": "2026-12-02"
     },
     {
       "id": "bleachers-merry christmas, please don't call",
@@ -3104,14 +3104,14 @@
       "track": "Merry Christmas, Please Don't Call",
       "streams": 25853907,
       "pts": 254,
-      "move": "+18",
-      "days": 24,
+      "move": "=",
+      "days": 25,
       "peak": 77,
-      "peakCount": 10,
-      "ptsPlus": 38,
-      "totalPts": 3359,
-      "tpts": 3.359,
-      "date": "2026-12-01"
+      "peakCount": 11,
+      "ptsPlus": 0,
+      "totalPts": 3613,
+      "tpts": 3.613,
+      "date": "2026-12-02"
     },
     {
       "id": "pentatonix-hallelujah",
@@ -3121,14 +3121,14 @@
       "track": "Hallelujah",
       "streams": 185579638,
       "pts": 286,
-      "move": "+33",
-      "days": 4,
+      "move": "=",
+      "days": 5,
       "peak": 78,
-      "peakCount": 4,
-      "ptsPlus": 73,
-      "totalPts": 925,
-      "tpts": 0.925,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "ptsPlus": 0,
+      "totalPts": 1211,
+      "tpts": 1.211,
+      "date": "2026-12-02"
     },
     {
       "id": "kelly clarkson-santa, canât you hear me (w/ ariana grande )",
@@ -3138,14 +3138,14 @@
       "track": "Santa, Canât You Hear Me (w/ Ariana Grande )",
       "streams": 178878776,
       "pts": 283,
-      "move": "+28",
-      "days": 4,
+      "move": "=",
+      "days": 5,
       "peak": 79,
-      "peakCount": 4,
-      "ptsPlus": 63,
-      "totalPts": 943,
-      "tpts": 0.943,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "ptsPlus": 0,
+      "totalPts": 1226,
+      "tpts": 1.226,
+      "date": "2026-12-02"
     },
     {
       "id": "olivia rodrigo-deja vu",
@@ -3155,14 +3155,14 @@
       "track": "deja vu",
       "streams": 1155614228,
       "pts": 493,
-      "move": "+2",
-      "days": 217,
+      "move": "=",
+      "days": 218,
       "peak": 44,
       "peakCount": 49,
-      "ptsPlus": 49,
-      "totalPts": 87002,
-      "tpts": 87.002,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 87495,
+      "tpts": 87.495,
+      "date": "2026-12-02"
     },
     {
       "id": "billie eilish-wildflower",
@@ -3173,13 +3173,13 @@
       "streams": 2320236653,
       "pts": 743,
       "move": "=",
-      "days": 1786,
+      "days": 1787,
       "peak": 43,
       "peakCount": 90,
-      "ptsPlus": 89,
-      "totalPts": 1112042,
-      "tpts": 1112.042,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1112785,
+      "tpts": 1112.785,
+      "date": "2026-12-02"
     },
     {
       "id": "rito riba-dilruba dilnasheen (w/ siddhant kaushal )",
@@ -3189,14 +3189,14 @@
       "track": "Dilruba Dilnasheen (w/ Siddhant Kaushal )",
       "streams": 20283785,
       "pts": 242,
-      "move": "+7",
-      "days": 42,
+      "move": "=",
+      "days": 43,
       "peak": 56,
       "peakCount": 18,
-      "ptsPlus": 15,
-      "totalPts": 6882,
-      "tpts": 6.882,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 7124,
+      "tpts": 7.124,
+      "date": "2026-12-02"
     },
     {
       "id": "frank sinatra-let it snow! let it snow! let it snow! (w/ b. swanson quartet )",
@@ -3206,14 +3206,14 @@
       "track": "Let It Snow! Let It Snow! Let It Snow! (w/ B. Swanson Quartet )",
       "streams": 546243389,
       "pts": 354,
-      "move": "+34",
-      "days": 4,
+      "move": "=",
+      "days": 5,
       "peak": 83,
-      "peakCount": 4,
-      "ptsPlus": 89,
-      "totalPts": 1149,
-      "tpts": 1.149,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "ptsPlus": 0,
+      "totalPts": 1503,
+      "tpts": 1.503,
+      "date": "2026-12-02"
     },
     {
       "id": "arctic monkeys-505",
@@ -3223,14 +3223,14 @@
       "track": "505",
       "streams": 2657019766,
       "pts": 810,
-      "move": "+1",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 48,
       "peakCount": 200,
-      "ptsPlus": 104,
-      "totalPts": 1250568,
-      "tpts": 1250.568,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1251378,
+      "tpts": 1251.378,
+      "date": "2026-12-02"
     },
     {
       "id": "el bogueto-cuando no era cantante rmx - remix (w/ anuel aa , fuerza regida , yung beef )",
@@ -3240,14 +3240,14 @@
       "track": "Cuando No Era Cantante RMX - Remix (w/ Anuel AA , Fuerza Regida , Yung Beef )",
       "streams": 218539517,
       "pts": 279,
-      "move": "-12",
-      "days": 288,
+      "move": "=",
+      "days": 289,
       "peak": 39,
       "peakCount": 75,
-      "ptsPlus": -16,
-      "totalPts": 76863,
-      "tpts": 76.863,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 77142,
+      "tpts": 77.142,
+      "date": "2026-12-02"
     },
     {
       "id": "bruno mars-risk it all",
@@ -3257,14 +3257,14 @@
       "track": "Risk It All",
       "streams": 736373220,
       "pts": 390,
-      "move": "-6",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 7,
       "peakCount": 2,
-      "ptsPlus": 17,
-      "totalPts": 758202,
-      "tpts": 758.202,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 758592,
+      "tpts": 758.592,
+      "date": "2026-12-02"
     },
     {
       "id": "bad bunny-dtmf",
@@ -3274,14 +3274,14 @@
       "track": "DtMF",
       "streams": 2259094696,
       "pts": 718,
-      "move": "-15",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 11,
       "peakCount": 84,
-      "ptsPlus": 57,
-      "totalPts": 1264320,
-      "tpts": 1264.32,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1265038,
+      "tpts": 1265.038,
+      "date": "2026-12-02"
     },
     {
       "id": "eagles-please come home for christmas - eagles 2013 remaster",
@@ -3291,14 +3291,14 @@
       "track": "Please Come Home for Christmas - Eagles 2013 Remaster",
       "streams": 174100718,
       "pts": 264,
-      "move": "+32",
-      "days": 4,
+      "move": "=",
+      "days": 5,
       "peak": 88,
-      "peakCount": 4,
-      "ptsPlus": 71,
-      "totalPts": 843,
-      "tpts": 0.843,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "ptsPlus": 0,
+      "totalPts": 1107,
+      "tpts": 1.107,
+      "date": "2026-12-02"
     },
     {
       "id": "the weeknd-starboy (w/ daft punk )",
@@ -3308,14 +3308,14 @@
       "track": "Starboy (w/ Daft Punk )",
       "streams": 4077318997,
       "pts": 1108,
-      "move": "-10",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 37,
       "peakCount": 248,
-      "ptsPlus": 137,
-      "totalPts": 1769521,
-      "tpts": 1769.521,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1770629,
+      "tpts": 1770.629,
+      "date": "2026-12-02"
     },
     {
       "id": "chuck berry-run rudolph run - single version",
@@ -3325,14 +3325,14 @@
       "track": "Run Rudolph Run - Single Version",
       "streams": 294670367,
       "pts": 286,
-      "move": "+34",
-      "days": 4,
+      "move": "=",
+      "days": 5,
       "peak": 90,
-      "peakCount": 4,
-      "ptsPlus": 80,
-      "totalPts": 904,
-      "tpts": 0.904,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "ptsPlus": 0,
+      "totalPts": 1190,
+      "tpts": 1.19,
+      "date": "2026-12-02"
     },
     {
       "id": "oasis-wonderwall - remastered",
@@ -3342,14 +3342,14 @@
       "track": "Wonderwall - Remastered",
       "streams": 1163076623,
       "pts": 472,
-      "move": "-13",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 1,
       "peakCount": 255,
-      "ptsPlus": 19,
-      "totalPts": 799210,
-      "tpts": 799.21,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 799682,
+      "tpts": 799.682,
+      "date": "2026-12-02"
     },
     {
       "id": "shakira-dai dai (w/ burna boy )",
@@ -3359,14 +3359,14 @@
       "track": "Dai Dai (w/ Burna Boy )",
       "streams": 578968584,
       "pts": 344,
-      "move": "-22",
-      "days": 1542,
+      "move": "=",
+      "days": 1543,
       "peak": 1,
       "peakCount": 660,
-      "ptsPlus": -21,
-      "totalPts": 641359,
-      "tpts": 641.359,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 641703,
+      "tpts": 641.703,
+      "date": "2026-12-02"
     },
     {
       "id": "frank sinatra-jingle bells - remastered 1999",
@@ -3376,14 +3376,14 @@
       "track": "Jingle Bells - Remastered 1999",
       "streams": 230398284,
       "pts": 266,
-      "move": "+41",
-      "days": 4,
+      "move": "=",
+      "days": 5,
       "peak": 93,
-      "peakCount": 4,
-      "ptsPlus": 91,
-      "totalPts": 791,
-      "tpts": 0.791,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "ptsPlus": 0,
+      "totalPts": 1057,
+      "tpts": 1.057,
+      "date": "2026-12-02"
     },
     {
       "id": "raim laode-iqro'",
@@ -3393,14 +3393,14 @@
       "track": "Iqro'",
       "streams": 176356433,
       "pts": 252,
-      "move": "+27",
-      "days": 37,
+      "move": "=",
+      "days": 38,
       "peak": 94,
-      "peakCount": 14,
-      "ptsPlus": 61,
-      "totalPts": 4815,
-      "tpts": 4.815,
-      "date": "2026-12-01"
+      "peakCount": 15,
+      "ptsPlus": 0,
+      "totalPts": 5067,
+      "tpts": 5.067,
+      "date": "2026-12-02"
     },
     {
       "id": "arctic monkeys-do i wanna know?",
@@ -3410,14 +3410,14 @@
       "track": "Do I Wanna Know?",
       "streams": 1322863093,
       "pts": 499,
-      "move": "-8",
-      "days": 644,
+      "move": "=",
+      "days": 645,
       "peak": 55,
       "peakCount": 210,
-      "ptsPlus": 35,
-      "totalPts": 258366,
-      "tpts": 258.366,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 258865,
+      "tpts": 258.865,
+      "date": "2026-12-02"
     },
     {
       "id": "faouzia-unethical",
@@ -3427,14 +3427,14 @@
       "track": "UNETHICAL",
       "streams": 81501918,
       "pts": 228,
-      "move": "-5",
-      "days": 229,
+      "move": "=",
+      "days": 230,
       "peak": 65,
       "peakCount": 35,
-      "ptsPlus": -6,
-      "totalPts": 43156,
-      "tpts": 43.156,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 43384,
+      "tpts": 43.384,
+      "date": "2026-12-02"
     },
     {
       "id": "lord huron-the night we met",
@@ -3444,14 +3444,14 @@
       "track": "The Night We Met",
       "streams": 2861694714,
       "pts": 828,
-      "move": "-3",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 44,
       "peakCount": 221,
-      "ptsPlus": 104,
-      "totalPts": 1242672,
-      "tpts": 1242.672,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1243500,
+      "tpts": 1243.5,
+      "date": "2026-12-02"
     },
     {
       "id": "olivia rodrigo-honeybee",
@@ -3461,14 +3461,14 @@
       "track": "honeybee",
       "streams": 310174816,
       "pts": 273,
-      "move": "+17",
-      "days": 299,
+      "move": "=",
+      "days": 300,
       "peak": 63,
       "peakCount": 57,
-      "ptsPlus": 46,
-      "totalPts": 76643,
-      "tpts": 76.643,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 76916,
+      "tpts": 76.916,
+      "date": "2026-12-02"
     },
     {
       "id": "elvis presley-blue christmas",
@@ -3478,14 +3478,14 @@
       "track": "Blue Christmas",
       "streams": 350685201,
       "pts": 280,
-      "move": "+38",
-      "days": 4,
+      "move": "=",
+      "days": 5,
       "peak": 99,
-      "peakCount": 4,
-      "ptsPlus": 90,
-      "totalPts": 850,
-      "tpts": 0.85,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "ptsPlus": 0,
+      "totalPts": 1130,
+      "tpts": 1.13,
+      "date": "2026-12-02"
     },
     {
       "id": "olivia rodrigo-drop dead",
@@ -3495,14 +3495,14 @@
       "track": "drop dead",
       "streams": 626266392,
       "pts": 338,
-      "move": "+2",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 3,
       "peakCount": 25,
-      "ptsPlus": 28,
-      "totalPts": 751605,
-      "tpts": 751.605,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 751943,
+      "tpts": 751.943,
+      "date": "2026-12-02"
     },
     {
       "id": "bruno mars-locked out of heaven",
@@ -3512,14 +3512,14 @@
       "track": "Locked out of Heaven",
       "streams": 2510407486,
       "pts": 744,
-      "move": "-18",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 25,
       "peakCount": 134,
-      "ptsPlus": 60,
-      "totalPts": 1306984,
-      "tpts": 1306.984,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1307728,
+      "tpts": 1307.728,
+      "date": "2026-12-02"
     },
     {
       "id": "sienna spiro-die on this hill",
@@ -3529,14 +3529,14 @@
       "track": "Die On This Hill",
       "streams": 677793547,
       "pts": 345,
-      "move": "-4",
-      "days": 881,
+      "move": "=",
+      "days": 882,
       "peak": 46,
       "peakCount": 164,
-      "ptsPlus": 18,
-      "totalPts": 244947,
-      "tpts": 244.947,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 245292,
+      "tpts": 245.292,
+      "date": "2026-12-02"
     },
     {
       "id": "anuel aa-sexo nama (w/ de la rose )",
@@ -3546,14 +3546,14 @@
       "track": "Sexo Nama (w/ De La Rose )",
       "streams": 6271152,
       "pts": 197,
-      "move": "-46",
-      "days": 7,
+      "move": "=",
+      "days": 8,
       "peak": 12,
       "peakCount": 3,
-      "ptsPlus": -92,
-      "totalPts": 2201,
-      "tpts": 2.201,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 2398,
+      "tpts": 2.398,
+      "date": "2026-12-02"
     },
     {
       "id": "noah kahan-orbiter",
@@ -3563,14 +3563,14 @@
       "track": "Orbiter",
       "streams": 167835344,
       "pts": 230,
-      "move": "+12",
-      "days": 94,
+      "move": "=",
+      "days": 95,
       "peak": 60,
       "peakCount": 28,
-      "ptsPlus": 30,
-      "totalPts": 20618,
-      "tpts": 20.618,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 20848,
+      "tpts": 20.848,
+      "date": "2026-12-02"
     },
     {
       "id": "tlc-no scrubs",
@@ -3580,14 +3580,14 @@
       "track": "No Scrubs",
       "streams": 131713198,
       "pts": 221,
-      "move": "-21",
-      "days": 409,
+      "move": "=",
+      "days": 410,
       "peak": 47,
       "peakCount": 51,
-      "ptsPlus": -36,
-      "totalPts": 97342,
-      "tpts": 97.342,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 97563,
+      "tpts": 97.563,
+      "date": "2026-12-02"
     },
     {
       "id": "raim laode-dunia yang nanti",
@@ -3597,14 +3597,14 @@
       "track": "Dunia Yang Nanti",
       "streams": 152935695,
       "pts": 223,
-      "move": "+44",
-      "days": 13,
+      "move": "=",
+      "days": 14,
       "peak": 106,
-      "peakCount": 10,
-      "ptsPlus": 94,
-      "totalPts": 1540,
-      "tpts": 1.54,
-      "date": "2026-12-01"
+      "peakCount": 11,
+      "ptsPlus": 0,
+      "totalPts": 1763,
+      "tpts": 1.763,
+      "date": "2026-12-02"
     },
     {
       "id": "coldplay-yellow",
@@ -3614,14 +3614,14 @@
       "track": "Yellow",
       "streams": 3364355741,
       "pts": 917,
-      "move": "-11",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 19,
       "peakCount": 141,
-      "ptsPlus": 107,
-      "totalPts": 1536135,
-      "tpts": 1536.135,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1537052,
+      "tpts": 1537.052,
+      "date": "2026-12-02"
     },
     {
       "id": "bing crosby-white christmas - 1947 version (w/ ken darby singers , john scott trotter & his orchestra )",
@@ -3631,14 +3631,14 @@
       "track": "White Christmas - 1947 Version (w/ Ken Darby Singers , John Scott Trotter & His Orchestra )",
       "streams": 126001888,
       "pts": 213,
-      "move": "+45",
-      "days": 4,
+      "move": "=",
+      "days": 5,
       "peak": 108,
-      "peakCount": 4,
-      "ptsPlus": 95,
-      "totalPts": 567,
-      "tpts": 0.567,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "ptsPlus": 0,
+      "totalPts": 780,
+      "tpts": 0.78,
+      "date": "2026-12-02"
     },
     {
       "id": "evanescence-bring me to life",
@@ -3648,14 +3648,14 @@
       "track": "Bring Me To Life",
       "streams": 847246864,
       "pts": 368,
-      "move": "-21",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 41,
       "peakCount": 168,
-      "ptsPlus": -9,
-      "totalPts": 584187,
-      "tpts": 584.187,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 584555,
+      "tpts": 584.555,
+      "date": "2026-12-02"
     },
     {
       "id": "shean-ako ang bagyo",
@@ -3665,14 +3665,14 @@
       "track": "ako ang bagyo",
       "streams": 47548962,
       "pts": 192,
-      "move": "+2",
-      "days": 97,
+      "move": "=",
+      "days": 98,
       "peak": 57,
       "peakCount": 19,
-      "ptsPlus": 6,
-      "totalPts": 19447,
-      "tpts": 19.447,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 19639,
+      "tpts": 19.639,
+      "date": "2026-12-02"
     },
     {
       "id": "steve lacy-nothing",
@@ -3682,14 +3682,14 @@
       "track": "nothing",
       "streams": 33407764,
       "pts": 187,
-      "move": "+25",
-      "days": 82,
+      "move": "=",
+      "days": 83,
       "peak": 86,
       "peakCount": 21,
-      "ptsPlus": 51,
-      "totalPts": 11613,
-      "tpts": 11.613,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 11800,
+      "tpts": 11.8,
+      "date": "2026-12-02"
     },
     {
       "id": "bruno mars-that's what i like",
@@ -3699,14 +3699,14 @@
       "track": "That's What I Like",
       "streams": 2190059441,
       "pts": 653,
-      "move": "-13",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 66,
       "peakCount": 42,
-      "ptsPlus": 58,
-      "totalPts": 1003320,
-      "tpts": 1003.32,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1003973,
+      "tpts": 1003.973,
+      "date": "2026-12-02"
     },
     {
       "id": "the pogues-fairytale of new york (w/ kirsty maccoll )",
@@ -3716,14 +3716,14 @@
       "track": "Fairytale of New York (w/ Kirsty MacColl )",
       "streams": 326431688,
       "pts": 247,
-      "move": "+55",
-      "days": 4,
+      "move": "=",
+      "days": 5,
       "peak": 113,
-      "peakCount": 4,
-      "ptsPlus": 123,
-      "totalPts": 619,
-      "tpts": 0.619,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "ptsPlus": 0,
+      "totalPts": 866,
+      "tpts": 0.866,
+      "date": "2026-12-02"
     },
     {
       "id": "fuerza regida-coqueta (w/ grupo frontera )",
@@ -3733,14 +3733,14 @@
       "track": "COQUETA (w/ Grupo Frontera )",
       "streams": 762254322,
       "pts": 339,
-      "move": "-9",
-      "days": 1020,
+      "move": "=",
+      "days": 1021,
       "peak": 92,
       "peakCount": 145,
-      "ptsPlus": 11,
-      "totalPts": 215414,
-      "tpts": 215.414,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 215753,
+      "tpts": 215.753,
+      "date": "2026-12-02"
     },
     {
       "id": "sai abhyankkar-veezha veera (from \"o.m: operation mole\") (w/ tippu , arun srinivasan )",
@@ -3750,14 +3750,14 @@
       "track": "Veezha Veera (From \"O.M: Operation Mole\") (w/ Tippu , Arun Srinivasan )",
       "streams": 7428731,
       "pts": 174,
-      "move": "+7",
-      "days": 16,
+      "move": "=",
+      "days": 17,
       "peak": 115,
-      "peakCount": 7,
-      "ptsPlus": 15,
-      "totalPts": 1653,
-      "tpts": 1.653,
-      "date": "2026-12-01"
+      "peakCount": 8,
+      "ptsPlus": 0,
+      "totalPts": 1827,
+      "tpts": 1.827,
+      "date": "2026-12-02"
     },
     {
       "id": "illit-ì²´í¬íê² ì´",
@@ -3767,14 +3767,14 @@
       "track": "ì²´í¬íê² ì´",
       "streams": 24372695,
       "pts": 175,
-      "move": "+15",
-      "days": 54,
+      "move": "=",
+      "days": 55,
       "peak": 69,
       "peakCount": 7,
-      "ptsPlus": 31,
-      "totalPts": 10442,
-      "tpts": 10.442,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 10617,
+      "tpts": 10.617,
+      "date": "2026-12-02"
     },
     {
       "id": "dave-raindance (w/ tems )",
@@ -3784,14 +3784,14 @@
       "track": "Raindance (w/ Tems )",
       "streams": 893042321,
       "pts": 362,
-      "move": "-4",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 13,
       "peakCount": 29,
-      "ptsPlus": 27,
-      "totalPts": 789438,
-      "tpts": 789.438,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 789800,
+      "tpts": 789.8,
+      "date": "2026-12-02"
     },
     {
       "id": "drake-one dance (w/ wizkid , kyla )",
@@ -3801,14 +3801,14 @@
       "track": "One Dance (w/ Wizkid , Kyla )",
       "streams": 3601642500,
       "pts": 947,
-      "move": "-18",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 37,
       "peakCount": 112,
-      "ptsPlus": 103,
-      "totalPts": 1633812,
-      "tpts": 1633.812,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1634759,
+      "tpts": 1634.759,
+      "date": "2026-12-02"
     },
     {
       "id": "elton john-step into christmas",
@@ -3818,14 +3818,14 @@
       "track": "Step Into Christmas",
       "streams": 276605207,
       "pts": 224,
-      "move": "+66",
-      "days": 4,
+      "move": "=",
+      "days": 5,
       "peak": 119,
-      "peakCount": 4,
-      "ptsPlus": 143,
-      "totalPts": 467,
-      "tpts": 0.467,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "ptsPlus": 0,
+      "totalPts": 691,
+      "tpts": 0.691,
+      "date": "2026-12-02"
     },
     {
       "id": "sombr-my body isn't ready",
@@ -3835,14 +3835,14 @@
       "track": "My Body Isn't Ready",
       "streams": 112907803,
       "pts": 186,
-      "move": "+19",
-      "days": 18,
+      "move": "=",
+      "days": 19,
       "peak": 112,
       "peakCount": 11,
-      "ptsPlus": 42,
-      "totalPts": 2743,
-      "tpts": 2.743,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 2929,
+      "tpts": 2.929,
+      "date": "2026-12-02"
     },
     {
       "id": "ed sheeran-shape of you",
@@ -3852,14 +3852,14 @@
       "track": "Shape of You",
       "streams": 4602405877,
       "pts": 1158,
-      "move": "-12",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 46,
       "peakCount": 112,
-      "ptsPlus": 153,
-      "totalPts": 1790945,
-      "tpts": 1790.945,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1792103,
+      "tpts": 1792.103,
+      "date": "2026-12-02"
     },
     {
       "id": "eåau-sesi potret (w/ ari lesmana )",
@@ -3869,14 +3869,14 @@
       "track": "Sesi Potret (w/ Ari Lesmana )",
       "streams": 340965548,
       "pts": 232,
-      "move": "+40",
-      "days": 24,
+      "move": "=",
+      "days": 25,
       "peak": 111,
       "peakCount": 6,
-      "ptsPlus": 93,
-      "totalPts": 3181,
-      "tpts": 3.181,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 3413,
+      "tpts": 3.413,
+      "date": "2026-12-02"
     },
     {
       "id": "bad bunny-baile inolvidable",
@@ -3886,14 +3886,14 @@
       "track": "BAILE INoLVIDABLE",
       "streams": 1854690856,
       "pts": 558,
-      "move": "-26",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 27,
       "peakCount": 64,
-      "ptsPlus": 19,
-      "totalPts": 1065936,
-      "tpts": 1065.936,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1066494,
+      "tpts": 1066.494,
+      "date": "2026-12-02"
     },
     {
       "id": "finneas-my moon my man",
@@ -3903,14 +3903,14 @@
       "track": "My Moon My Man",
       "streams": 5068289,
       "pts": 155,
-      "move": "+18",
-      "days": 10,
+      "move": "=",
+      "days": 11,
       "peak": 124,
-      "peakCount": 7,
-      "ptsPlus": 36,
-      "totalPts": 1250,
-      "tpts": 1.25,
-      "date": "2026-12-01"
+      "peakCount": 8,
+      "ptsPlus": 0,
+      "totalPts": 1405,
+      "tpts": 1.405,
+      "date": "2026-12-02"
     },
     {
       "id": "emmanuel cortes-amor",
@@ -3920,14 +3920,14 @@
       "track": "Amor",
       "streams": 220455747,
       "pts": 200,
-      "move": "+4",
-      "days": 890,
+      "move": "=",
+      "days": 891,
       "peak": 75,
       "peakCount": 103,
-      "ptsPlus": 17,
-      "totalPts": 148809,
-      "tpts": 148.809,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 149009,
+      "tpts": 149.009,
+      "date": "2026-12-02"
     },
     {
       "id": "the neighbourhood-reflections",
@@ -3937,14 +3937,14 @@
       "track": "Reflections",
       "streams": 166437281,
       "pts": 186,
-      "move": "+17",
-      "days": 428,
+      "move": "=",
+      "days": 429,
       "peak": 54,
       "peakCount": 96,
-      "ptsPlus": 41,
-      "totalPts": 95016,
-      "tpts": 95.016,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 95202,
+      "tpts": 95.202,
+      "date": "2026-12-02"
     },
     {
       "id": "cigarettes after sex-apocalypse",
@@ -3954,14 +3954,14 @@
       "track": "Apocalypse",
       "streams": 2184656423,
       "pts": 622,
-      "move": "+24",
-      "days": 1251,
+      "move": "=",
+      "days": 1252,
       "peak": 56,
       "peakCount": 134,
-      "ptsPlus": 132,
-      "totalPts": 651880,
-      "tpts": 651.88,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 652502,
+      "tpts": 652.502,
+      "date": "2026-12-02"
     },
     {
       "id": "eartha kitt-santa baby (w/ henri renã© and his orchestra )",
@@ -3971,14 +3971,14 @@
       "track": "Santa Baby (w/ Henri RenÃ© and His Orchestra )",
       "streams": 2386535,
       "pts": 147,
-      "move": "+71",
-      "days": 4,
+      "move": "=",
+      "days": 5,
       "peak": 128,
-      "peakCount": 4,
-      "ptsPlus": 143,
-      "totalPts": 159,
-      "tpts": 0.159,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "ptsPlus": 0,
+      "totalPts": 306,
+      "tpts": 0.306,
+      "date": "2026-12-02"
     },
     {
       "id": "season 25-shotta's.",
@@ -3988,14 +3988,14 @@
       "track": "Shotta's.",
       "streams": 32235732,
       "pts": 151,
-      "move": "-28",
-      "days": 66,
+      "move": "=",
+      "days": 67,
       "peak": 52,
       "peakCount": 22,
-      "ptsPlus": -55,
-      "totalPts": 15828,
-      "tpts": 15.828,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 15979,
+      "tpts": 15.979,
+      "date": "2026-12-02"
     },
     {
       "id": "dua lipa-go easy (from gtavi: the album) (w/ grand theft auto vi )",
@@ -4005,14 +4005,14 @@
       "track": "Go Easy (from GTAVI: The Album) (w/ Grand Theft Auto VI )",
       "streams": 15123469,
       "pts": 145,
-      "move": "-27",
-      "days": 27,
+      "move": "=",
+      "days": 28,
       "peak": 20,
       "peakCount": 3,
-      "ptsPlus": -53,
-      "totalPts": 6082,
-      "tpts": 6.082,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 6227,
+      "tpts": 6.227,
+      "date": "2026-12-02"
     },
     {
       "id": "bad bunny-eoo",
@@ -4022,14 +4022,14 @@
       "track": "EoO",
       "streams": 1400825545,
       "pts": 444,
-      "move": "-27",
-      "days": 147,
+      "move": "=",
+      "days": 148,
       "peak": 69,
       "peakCount": 34,
       "ptsPlus": 0,
-      "totalPts": 61699,
-      "tpts": 61.699,
-      "date": "2026-12-01"
+      "totalPts": 62143,
+      "tpts": 62.143,
+      "date": "2026-12-02"
     },
     {
       "id": "post malone-sunflower - spider-man: into the spider-verse (w/ swae lee )",
@@ -4039,14 +4039,14 @@
       "track": "Sunflower - Spider-Man: Into the Spider-Verse (w/ Swae Lee )",
       "streams": 3983846642,
       "pts": 1002,
-      "move": "-7",
-      "days": 1560,
+      "move": "=",
+      "days": 1561,
       "peak": 13,
       "peakCount": 466,
-      "ptsPlus": 139,
-      "totalPts": 1439463,
-      "tpts": 1439.463,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1440465,
+      "tpts": 1440.465,
+      "date": "2026-12-02"
     },
     {
       "id": "brenda lee-rockin' around the christmas tree - rerecorded version",
@@ -4056,14 +4056,14 @@
       "track": "Rockin' Around the Christmas Tree - Rerecorded Version",
       "streams": 32463254,
       "pts": 143,
-      "move": "NEW",
-      "days": 1,
+      "move": "=",
+      "days": 2,
       "peak": 133,
-      "peakCount": 1,
-      "ptsPlus": "—",
-      "totalPts": 143,
-      "tpts": 0.143,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "ptsPlus": 0,
+      "totalPts": 286,
+      "tpts": 0.286,
+      "date": "2026-12-02"
     },
     {
       "id": "bing crosby-mele kalikimaka (merry christmas) (w/ the andrews sisters )",
@@ -4073,14 +4073,14 @@
       "track": "Mele Kalikimaka (Merry Christmas) (w/ The Andrews Sisters )",
       "streams": 81423742,
       "pts": 152,
-      "move": "NEW",
-      "days": 1,
+      "move": "=",
+      "days": 2,
       "peak": 134,
-      "peakCount": 1,
-      "ptsPlus": "—",
-      "totalPts": 152,
-      "tpts": 0.152,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "ptsPlus": 0,
+      "totalPts": 304,
+      "tpts": 0.304,
+      "date": "2026-12-02"
     },
     {
       "id": "taylor swift-the fate of ophelia",
@@ -4090,14 +4090,14 @@
       "track": "The Fate of Ophelia",
       "streams": 1774065431,
       "pts": 517,
-      "move": "-29",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 7,
       "peakCount": 61,
-      "ptsPlus": 11,
-      "totalPts": 1109416,
-      "tpts": 1109.416,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1109933,
+      "tpts": 1109.933,
+      "date": "2026-12-02"
     },
     {
       "id": "sam fender-rein me in (w/ olivia dean )",
@@ -4107,14 +4107,14 @@
       "track": "Rein Me In (w/ Olivia Dean )",
       "streams": 450182489,
       "pts": 228,
-      "move": "+13",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 45,
       "peakCount": 11,
-      "ptsPlus": 44,
-      "totalPts": 514051,
-      "tpts": 514.051,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 514279,
+      "tpts": 514.279,
+      "date": "2026-12-02"
     },
     {
       "id": "benson boone-beautiful things",
@@ -4124,14 +4124,14 @@
       "track": "Beautiful Things",
       "streams": 3239479575,
       "pts": 830,
-      "move": "-19",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 47,
       "peakCount": 30,
-      "ptsPlus": 86,
-      "totalPts": 1450798,
-      "tpts": 1450.798,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1451628,
+      "tpts": 1451.628,
+      "date": "2026-12-02"
     },
     {
       "id": "noah kahan-draw you out (w/ the hunger games )",
@@ -4141,14 +4141,14 @@
       "track": "Draw You Out (w/ The Hunger Games )",
       "streams": 22133604,
       "pts": 131,
-      "move": "+35",
-      "days": 21,
+      "move": "=",
+      "days": 22,
       "peak": 90,
       "peakCount": 8,
-      "ptsPlus": 71,
-      "totalPts": 2872,
-      "tpts": 2.872,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 3003,
+      "tpts": 3.003,
+      "date": "2026-12-02"
     },
     {
       "id": "the weeknd-die for you",
@@ -4158,14 +4158,14 @@
       "track": "Die For You",
       "streams": 2809227966,
       "pts": 733,
-      "move": "+8",
-      "days": 798,
+      "move": "=",
+      "days": 799,
       "peak": 74,
       "peakCount": 89,
-      "ptsPlus": 124,
-      "totalPts": 498190,
-      "tpts": 498.19,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 498923,
+      "tpts": 498.923,
+      "date": "2026-12-02"
     },
     {
       "id": "britney spears-my only wish (this year)",
@@ -4175,14 +4175,14 @@
       "track": "My Only Wish (This Year)",
       "streams": 265859200,
       "pts": 180,
-      "move": "NEW",
-      "days": 1,
+      "move": "=",
+      "days": 2,
       "peak": 140,
-      "peakCount": 1,
-      "ptsPlus": "—",
-      "totalPts": 180,
-      "tpts": 0.18,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "ptsPlus": 0,
+      "totalPts": 360,
+      "tpts": 0.36,
+      "date": "2026-12-02"
     },
     {
       "id": "laufey-winter wonderland",
@@ -4192,14 +4192,14 @@
       "track": "Winter Wonderland",
       "streams": 53501287,
       "pts": 132,
-      "move": "NEW",
-      "days": 1,
+      "move": "=",
+      "days": 2,
       "peak": 141,
-      "peakCount": 1,
-      "ptsPlus": "—",
-      "totalPts": 132,
-      "tpts": 0.132,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "ptsPlus": 0,
+      "totalPts": 264,
+      "tpts": 0.264,
+      "date": "2026-12-02"
     },
     {
       "id": "olivia dean-so easy (to fall in love)",
@@ -4209,14 +4209,14 @@
       "track": "So Easy (To Fall In Love)",
       "streams": 1173220798,
       "pts": 372,
-      "move": "-12",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 14,
       "peakCount": 41,
-      "ptsPlus": 21,
-      "totalPts": 879595,
-      "tpts": 879.595,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 879967,
+      "tpts": 879.967,
+      "date": "2026-12-02"
     },
     {
       "id": "fleetwood mac-dreams - 2001 remaster",
@@ -4226,14 +4226,14 @@
       "track": "Dreams - 2001 Remaster",
       "streams": 382687327,
       "pts": 199,
-      "move": "-16",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 49,
       "peakCount": 123,
-      "ptsPlus": -17,
-      "totalPts": 517026,
-      "tpts": 517.026,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 517225,
+      "tpts": 517.225,
+      "date": "2026-12-02"
     },
     {
       "id": "shawn mendes-there's nothing holdin' me back",
@@ -4243,14 +4243,14 @@
       "track": "There's Nothing Holdin' Me Back",
       "streams": 1044316284,
       "pts": 340,
-      "move": "-9",
-      "days": 1515,
+      "move": "=",
+      "days": 1516,
       "peak": 62,
       "peakCount": 136,
-      "ptsPlus": 22,
-      "totalPts": 501001,
-      "tpts": 501.001,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 501341,
+      "tpts": 501.341,
+      "date": "2026-12-02"
     },
     {
       "id": "linkin park-in the end",
@@ -4260,14 +4260,14 @@
       "track": "In the End",
       "streams": 1844425389,
       "pts": 512,
-      "move": "-35",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 42,
       "peakCount": 298,
-      "ptsPlus": 1,
-      "totalPts": 980655,
-      "tpts": 980.655,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 981167,
+      "tpts": 981.167,
+      "date": "2026-12-02"
     },
     {
       "id": "anuel aa-neblina (w/ ovy on the drums )",
@@ -4277,14 +4277,14 @@
       "track": "Neblina (w/ Ovy On The Drums )",
       "streams": 5236020,
       "pts": 111,
-      "move": "-60",
-      "days": 7,
+      "move": "=",
+      "days": 8,
       "peak": 22,
       "peakCount": 3,
-      "ptsPlus": -120,
-      "totalPts": 1878,
-      "tpts": 1.878,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1989,
+      "tpts": 1.989,
+      "date": "2026-12-02"
     },
     {
       "id": "don omar-danza kuduro (w/ lucenzo )",
@@ -4294,14 +4294,14 @@
       "track": "Danza Kuduro (w/ Lucenzo )",
       "streams": 1488581923,
       "pts": 431,
-      "move": "-39",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 45,
       "peakCount": 108,
-      "ptsPlus": -20,
-      "totalPts": 825999,
-      "tpts": 825.999,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 826430,
+      "tpts": 826.43,
+      "date": "2026-12-02"
     },
     {
       "id": "burl ives-a holly jolly christmas - single version",
@@ -4311,14 +4311,14 @@
       "track": "A Holly Jolly Christmas - Single Version",
       "streams": 403283281,
       "pts": 193,
-      "move": "NEW",
-      "days": 1,
+      "move": "=",
+      "days": 2,
       "peak": 148,
-      "peakCount": 1,
-      "ptsPlus": "—",
-      "totalPts": 193,
-      "tpts": 0.193,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "ptsPlus": 0,
+      "totalPts": 386,
+      "tpts": 0.386,
+      "date": "2026-12-02"
     },
     {
       "id": "noah kahan-willing and able",
@@ -4328,14 +4328,14 @@
       "track": "Willing and Able",
       "streams": 57075180,
       "pts": 116,
-      "move": "+33",
-      "days": 21,
+      "move": "=",
+      "days": 22,
       "peak": 95,
       "peakCount": 8,
-      "ptsPlus": 68,
-      "totalPts": 2773,
-      "tpts": 2.773,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 2889,
+      "tpts": 2.889,
+      "date": "2026-12-02"
     },
     {
       "id": "vance joy-riptide",
@@ -4345,14 +4345,14 @@
       "track": "Riptide",
       "streams": 3124482821,
       "pts": 779,
-      "move": "-12",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 33,
       "peakCount": 92,
-      "ptsPlus": 96,
-      "totalPts": 1487891,
-      "tpts": 1487.891,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1488670,
+      "tpts": 1488.67,
+      "date": "2026-12-02"
     },
     {
       "id": "bruno mars-just the way you are",
@@ -4362,14 +4362,14 @@
       "track": "Just the Way You Are",
       "streams": 2079872624,
       "pts": 551,
-      "move": "-7",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 54,
       "peakCount": 149,
-      "ptsPlus": 66,
-      "totalPts": 1042771,
-      "tpts": 1042.771,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1043322,
+      "tpts": 1043.322,
+      "date": "2026-12-02"
     },
     {
       "id": "al-ghazali-amnesia",
@@ -4379,14 +4379,14 @@
       "track": "Amnesia",
       "streams": 9428066,
       "pts": 100,
-      "move": "NEW",
-      "days": 1,
+      "move": "=",
+      "days": 2,
       "peak": 152,
-      "peakCount": 1,
-      "ptsPlus": "—",
-      "totalPts": 100,
-      "tpts": 0.1,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "ptsPlus": 0,
+      "totalPts": 200,
+      "tpts": 0.2,
+      "date": "2026-12-02"
     },
     {
       "id": "hoobastank-the reason",
@@ -4396,14 +4396,14 @@
       "track": "The Reason",
       "streams": 57708135,
       "pts": 109,
-      "move": "-7",
-      "days": 40,
+      "move": "=",
+      "days": 41,
       "peak": 105,
       "peakCount": 21,
-      "ptsPlus": -11,
-      "totalPts": 5250,
-      "tpts": 5.25,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 5359,
+      "tpts": 5.359,
+      "date": "2026-12-02"
     },
     {
       "id": "the 1975-about you",
@@ -4413,14 +4413,14 @@
       "track": "About You",
       "streams": 129661675,
       "pts": 122,
-      "move": "NEW",
-      "days": 1,
+      "move": "=",
+      "days": 2,
       "peak": 154,
-      "peakCount": 1,
-      "ptsPlus": "—",
-      "totalPts": 122,
-      "tpts": 0.122,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "ptsPlus": 0,
+      "totalPts": 244,
+      "tpts": 0.244,
+      "date": "2026-12-02"
     },
     {
       "id": "tyler, the creator-see you again (w/ kali uchis )",
@@ -4430,14 +4430,14 @@
       "track": "See You Again (w/ Kali Uchis )",
       "streams": 2373766119,
       "pts": 607,
-      "move": "+12",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 78,
       "peakCount": 62,
-      "ptsPlus": 116,
-      "totalPts": 1046965,
-      "tpts": 1046.965,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1047572,
+      "tpts": 1047.572,
+      "date": "2026-12-02"
     },
     {
       "id": "maroon 5-payphone (w/ wiz khalifa )",
@@ -4447,14 +4447,14 @@
       "track": "Payphone (w/ Wiz Khalifa )",
       "streams": 1117847906,
       "pts": 332,
-      "move": "-4",
-      "days": 1360,
+      "move": "=",
+      "days": 1361,
       "peak": 57,
       "peakCount": 177,
-      "ptsPlus": 35,
-      "totalPts": 505264,
-      "tpts": 505.264,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 505596,
+      "tpts": 505.596,
+      "date": "2026-12-02"
     },
     {
       "id": "zara larsson-lush life",
@@ -4464,14 +4464,14 @@
       "track": "Lush Life",
       "streams": 1425930781,
       "pts": 397,
-      "move": "-29",
-      "days": 34,
+      "move": "=",
+      "days": 35,
       "peak": 113,
       "peakCount": 13,
-      "ptsPlus": -3,
-      "totalPts": 12971,
-      "tpts": 12.971,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 13368,
+      "tpts": 13.368,
+      "date": "2026-12-02"
     },
     {
       "id": "kendrick lamar-all the stars (w/ sza )",
@@ -4481,14 +4481,14 @@
       "track": "All The Stars (w/ SZA )",
       "streams": 2199815796,
       "pts": 563,
-      "move": "-4",
-      "days": 94,
+      "move": "=",
+      "days": 95,
       "peak": 79,
       "peakCount": 23,
-      "ptsPlus": 77,
-      "totalPts": 48928,
-      "tpts": 48.928,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 49491,
+      "tpts": 49.491,
+      "date": "2026-12-02"
     },
     {
       "id": "anuv jain-arz kiya hai | coke studio bharat",
@@ -4498,14 +4498,14 @@
       "track": "Arz Kiya Hai | Coke Studio Bharat",
       "streams": 123943384,
       "pts": 111,
-      "move": "+35",
-      "days": 4,
+      "move": "=",
+      "days": 5,
       "peak": 159,
-      "peakCount": 4,
-      "ptsPlus": 75,
-      "totalPts": 219,
-      "tpts": 0.219,
-      "date": "2026-12-01"
+      "peakCount": 5,
+      "ptsPlus": 0,
+      "totalPts": 330,
+      "tpts": 0.33,
+      "date": "2026-12-02"
     },
     {
       "id": "rihanna-umbrella (w/ jaå¸-z )",
@@ -4515,14 +4515,14 @@
       "track": "Umbrella (w/ JAÅ¸-Z )",
       "streams": 303100406,
       "pts": 148,
-      "move": "-37",
-      "days": 1178,
+      "move": "=",
+      "days": 1179,
       "peak": 63,
       "peakCount": 165,
-      "ptsPlus": -62,
-      "totalPts": 232343,
-      "tpts": 232.343,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 232491,
+      "tpts": 232.491,
+      "date": "2026-12-02"
     },
     {
       "id": "gracie abrams-thatâs so true",
@@ -4532,14 +4532,14 @@
       "track": "Thatâs So True",
       "streams": 1864229427,
       "pts": 484,
-      "move": "+11",
-      "days": 249,
+      "move": "=",
+      "days": 250,
       "peak": 65,
       "peakCount": 29,
-      "ptsPlus": 94,
-      "totalPts": 129217,
-      "tpts": 129.217,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 129701,
+      "tpts": 129.701,
+      "date": "2026-12-02"
     },
     {
       "id": "feist-my moon my man",
@@ -4549,14 +4549,14 @@
       "track": "My Moon My Man",
       "streams": 25055783,
       "pts": 83,
-      "move": "+22",
-      "days": 54,
+      "move": "=",
+      "days": 55,
       "peak": 47,
       "peakCount": 18,
-      "ptsPlus": 45,
-      "totalPts": 10787,
-      "tpts": 10.787,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 10870,
+      "tpts": 10.87,
+      "date": "2026-12-02"
     },
     {
       "id": "huntr/x-golden (w/ ejae , audrey nuna , rei ami , kpop demon hunters cast )",
@@ -4566,14 +4566,14 @@
       "track": "Golden (w/ EJae , AUDREY NUNA , REI AMI , KPop Demon Hunters Cast )",
       "streams": 2003796542,
       "pts": 510,
-      "move": "-18",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 26,
       "peakCount": 56,
-      "ptsPlus": 41,
-      "totalPts": 1073248,
-      "tpts": 1073.248,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1073758,
+      "tpts": 1073.758,
+      "date": "2026-12-02"
     },
     {
       "id": "harry styles-as it was",
@@ -4583,14 +4583,14 @@
       "track": "As It Was",
       "streams": 4613094832,
       "pts": 1074,
-      "move": "-16",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 50,
       "peakCount": 153,
-      "ptsPlus": 145,
-      "totalPts": 1899266,
-      "tpts": 1899.266,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1900340,
+      "tpts": 1900.34,
+      "date": "2026-12-02"
     },
     {
       "id": "karol g-si antes te hubiera conocido",
@@ -4600,14 +4600,14 @@
       "track": "Si Antes Te Hubiera Conocido",
       "streams": 1937264724,
       "pts": 492,
-      "move": "-39",
-      "days": 245,
+      "move": "=",
+      "days": 246,
       "peak": 83,
       "peakCount": 40,
-      "ptsPlus": -4,
-      "totalPts": 122749,
-      "tpts": 122.749,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 123241,
+      "tpts": 123.241,
+      "date": "2026-12-02"
     },
     {
       "id": "raye-where is my husband!",
@@ -4617,14 +4617,14 @@
       "track": "WHERE IS MY HUSBAND!",
       "streams": 1134350394,
       "pts": 316,
-      "move": "-33",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 24,
       "peakCount": 2,
-      "ptsPlus": -22,
-      "totalPts": 828702,
-      "tpts": 828.702,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 829018,
+      "tpts": 829.018,
+      "date": "2026-12-02"
     },
     {
       "id": "gwen stefani-you make it feel like christmas (w/ blake shelton )",
@@ -4634,14 +4634,14 @@
       "track": "You Make It Feel Like Christmas (w/ Blake Shelton )",
       "streams": 172460175,
       "pts": 105,
-      "move": "NEW",
-      "days": 1,
+      "move": "=",
+      "days": 2,
       "peak": 167,
-      "peakCount": 1,
-      "ptsPlus": "—",
-      "totalPts": 105,
-      "tpts": 0.105,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "ptsPlus": 0,
+      "totalPts": 210,
+      "tpts": 0.21,
+      "date": "2026-12-02"
     },
     {
       "id": "michael jackson-beat it",
@@ -4651,14 +4651,14 @@
       "track": "Beat It",
       "streams": 588575478,
       "pts": 194,
-      "move": "-36",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 5,
       "peakCount": 191,
-      "ptsPlus": -49,
-      "totalPts": 725433,
-      "tpts": 725.433,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 725627,
+      "tpts": 725.627,
+      "date": "2026-12-02"
     },
     {
       "id": "lana del rey-young and beautiful",
@@ -4668,14 +4668,14 @@
       "track": "Young And Beautiful",
       "streams": 711366254,
       "pts": 218,
-      "move": "+9",
-      "days": 384,
+      "move": "=",
+      "days": 385,
       "peak": 74,
       "peakCount": 71,
-      "ptsPlus": 45,
-      "totalPts": 101685,
-      "tpts": 101.685,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 101903,
+      "tpts": 101.903,
+      "date": "2026-12-02"
     },
     {
       "id": "justin bieber-confident - single version (w/ chance the rapper )",
@@ -4685,14 +4685,14 @@
       "track": "Confident - Single Version (w/ Chance the Rapper )",
       "streams": 550091442,
       "pts": 181,
-      "move": "+4",
-      "days": 42,
+      "move": "=",
+      "days": 43,
       "peak": 118,
       "peakCount": 12,
-      "ptsPlus": 29,
-      "totalPts": 8365,
-      "tpts": 8.365,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 8546,
+      "tpts": 8.546,
+      "date": "2026-12-02"
     },
     {
       "id": "dua lipa-training season",
@@ -4702,14 +4702,14 @@
       "track": "Training Season",
       "streams": 529375892,
       "pts": 175,
-      "move": "-31",
-      "days": 628,
+      "move": "=",
+      "days": 629,
       "peak": 14,
       "peakCount": 163,
-      "ptsPlus": -41,
-      "totalPts": 218255,
-      "tpts": 218.255,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 218430,
+      "tpts": 218.43,
+      "date": "2026-12-02"
     },
     {
       "id": "gene autry-here comes santa claus (right down santa claus lane)",
@@ -4719,14 +4719,14 @@
       "track": "Here Comes Santa Claus (Right Down Santa Claus Lane)",
       "streams": 99004284,
       "pts": 79,
-      "move": "NEW",
-      "days": 1,
+      "move": "=",
+      "days": 2,
       "peak": 172,
-      "peakCount": 1,
-      "ptsPlus": "—",
-      "totalPts": 79,
-      "tpts": 0.079,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "ptsPlus": 0,
+      "totalPts": 158,
+      "tpts": 0.158,
+      "date": "2026-12-02"
     },
     {
       "id": "steve lacy-oh yeah?",
@@ -4736,14 +4736,14 @@
       "track": "oh yeah?",
       "streams": 197651074,
       "pts": 99,
-      "move": "NEW",
-      "days": 1,
+      "move": "=",
+      "days": 2,
       "peak": 173,
-      "peakCount": 1,
-      "ptsPlus": "—",
-      "totalPts": 99,
-      "tpts": 0.099,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "ptsPlus": 0,
+      "totalPts": 198,
+      "tpts": 0.198,
+      "date": "2026-12-02"
     },
     {
       "id": "tom odell-another love",
@@ -4753,14 +4753,14 @@
       "track": "Another Love",
       "streams": 3214575828,
       "pts": 751,
-      "move": "+1",
-      "days": 13,
+      "move": "=",
+      "days": 14,
       "peak": 138,
       "peakCount": 6,
-      "ptsPlus": 126,
-      "totalPts": 8701,
-      "tpts": 8.701,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 9452,
+      "tpts": 9.452,
+      "date": "2026-12-02"
     },
     {
       "id": "sabrina carpenter-a nonsense christmas",
@@ -4770,14 +4770,14 @@
       "track": "A Nonsense Christmas",
       "streams": 102829614,
       "pts": 74,
-      "move": "NEW",
-      "days": 1,
+      "move": "=",
+      "days": 2,
       "peak": 175,
-      "peakCount": 1,
-      "ptsPlus": "—",
-      "totalPts": 74,
-      "tpts": 0.074,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "ptsPlus": 0,
+      "totalPts": 148,
+      "tpts": 0.148,
+      "date": "2026-12-02"
     },
     {
       "id": "hugel-jamaican (bam bam) (w/ solto (fr) )",
@@ -4787,14 +4787,14 @@
       "track": "Jamaican (Bam Bam) (w/ SOLTO (FR) )",
       "streams": 409979821,
       "pts": 139,
-      "move": "-57",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 21,
       "peakCount": 178,
-      "ptsPlus": -98,
-      "totalPts": 537343,
-      "tpts": 537.343,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 537482,
+      "tpts": 537.482,
+      "date": "2026-12-02"
     },
     {
       "id": "the script-the man who can't be moved",
@@ -4804,14 +4804,14 @@
       "track": "The Man Who Can't Be Moved",
       "streams": 524663181,
       "pts": 162,
-      "move": "NEW",
-      "days": 1,
+      "move": "=",
+      "days": 2,
       "peak": 177,
-      "peakCount": 1,
-      "ptsPlus": "—",
-      "totalPts": 162,
-      "tpts": 0.162,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "ptsPlus": 0,
+      "totalPts": 324,
+      "tpts": 0.324,
+      "date": "2026-12-02"
     },
     {
       "id": "bruce springsteen-santa claus is comin' to town - live at c.w. post college, greenvale, ny - december 1975",
@@ -4821,14 +4821,14 @@
       "track": "Santa Claus Is Comin' to Town - Live at C.W. Post College, Greenvale, NY - December 1975",
       "streams": 164823932,
       "pts": 82,
-      "move": "NEW",
-      "days": 1,
+      "move": "=",
+      "days": 2,
       "peak": 178,
-      "peakCount": 1,
-      "ptsPlus": "—",
-      "totalPts": 82,
-      "tpts": 0.082,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "ptsPlus": 0,
+      "totalPts": 164,
+      "tpts": 0.164,
+      "date": "2026-12-02"
     },
     {
       "id": "gorillaz-feel good inc",
@@ -4838,14 +4838,14 @@
       "track": "Feel Good Inc",
       "streams": 1040226897,
       "pts": 269,
-      "move": "-20",
-      "days": 119,
+      "move": "=",
+      "days": 120,
       "peak": 80,
       "peakCount": 36,
       "ptsPlus": 0,
-      "totalPts": 39062,
-      "tpts": 39.062,
-      "date": "2026-12-01"
+      "totalPts": 39331,
+      "tpts": 39.331,
+      "date": "2026-12-02"
     },
     {
       "id": "french montana-unforgettable (w/ swae lee )",
@@ -4855,14 +4855,14 @@
       "track": "Unforgettable (w/ Swae Lee )",
       "streams": 1680885032,
       "pts": 406,
-      "move": "-11",
-      "days": 66,
+      "move": "=",
+      "days": 67,
       "peak": 102,
       "peakCount": 31,
-      "ptsPlus": 42,
-      "totalPts": 26250,
-      "tpts": 26.25,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 26656,
+      "tpts": 26.656,
+      "date": "2026-12-02"
     },
     {
       "id": "tame impala-dracula - jennie remix (w/ jennie )",
@@ -4872,14 +4872,14 @@
       "track": "Dracula - JENNIE Remix (w/ JENNIE )",
       "streams": 598983911,
       "pts": 170,
-      "move": "-26",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 7,
       "peakCount": 29,
-      "ptsPlus": -29,
-      "totalPts": 624451,
-      "tpts": 624.451,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 624621,
+      "tpts": 624.621,
+      "date": "2026-12-02"
     },
     {
       "id": "mariah carey-christmas (baby please come home)",
@@ -4889,14 +4889,14 @@
       "track": "Christmas (Baby Please Come Home)",
       "streams": 210462165,
       "pts": 84,
-      "move": "NEW",
-      "days": 1,
+      "move": "=",
+      "days": 2,
       "peak": 182,
-      "peakCount": 1,
-      "ptsPlus": "—",
-      "totalPts": 84,
-      "tpts": 0.084,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "ptsPlus": 0,
+      "totalPts": 168,
+      "tpts": 0.168,
+      "date": "2026-12-02"
     },
     {
       "id": "banjaare-barsaat (w/ roni )",
@@ -4906,14 +4906,14 @@
       "track": "Barsaat (w/ Roni )",
       "streams": 99159994,
       "pts": 57,
-      "move": "NEW",
-      "days": 1,
+      "move": "=",
+      "days": 2,
       "peak": 183,
-      "peakCount": 1,
-      "ptsPlus": "—",
-      "totalPts": 57,
-      "tpts": 0.057,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "ptsPlus": 0,
+      "totalPts": 114,
+      "tpts": 0.114,
+      "date": "2026-12-02"
     },
     {
       "id": "ed sheeran-perfect",
@@ -4923,14 +4923,14 @@
       "track": "Perfect",
       "streams": 3840886559,
       "pts": 867,
-      "move": "-1",
-      "days": 94,
+      "move": "=",
+      "days": 95,
       "peak": 118,
       "peakCount": 14,
-      "ptsPlus": 146,
-      "totalPts": 72906,
-      "tpts": 72.906,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 73773,
+      "tpts": 73.773,
+      "date": "2026-12-02"
     },
     {
       "id": "anuel aa-los diablos (w/ cosculluela , chris jedi )",
@@ -4940,14 +4940,14 @@
       "track": "Los Diablos (w/ Cosculluela , Chris Jedi )",
       "streams": 5234072,
       "pts": 33,
-      "move": "-92",
-      "days": 7,
+      "move": "=",
+      "days": 8,
       "peak": 19,
       "peakCount": 3,
-      "ptsPlus": -184,
-      "totalPts": 1776,
-      "tpts": 1.776,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1809,
+      "tpts": 1.809,
+      "date": "2026-12-02"
     },
     {
       "id": "mazzy star-fade into you",
@@ -4957,14 +4957,14 @@
       "track": "Fade Into You",
       "streams": 136223823,
       "pts": 60,
-      "move": "NEW",
-      "days": 1,
+      "move": "=",
+      "days": 2,
       "peak": 186,
-      "peakCount": 1,
-      "ptsPlus": "—",
-      "totalPts": 60,
-      "tpts": 0.06,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "ptsPlus": 0,
+      "totalPts": 120,
+      "tpts": 0.12,
+      "date": "2026-12-02"
     },
     {
       "id": "jonas brothers-like it's christmas",
@@ -4974,14 +4974,14 @@
       "track": "Like It's Christmas",
       "streams": 119752738,
       "pts": 54,
-      "move": "NEW",
-      "days": 1,
+      "move": "=",
+      "days": 2,
       "peak": 187,
-      "peakCount": 1,
-      "ptsPlus": "—",
-      "totalPts": 54,
-      "tpts": 0.054,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "ptsPlus": 0,
+      "totalPts": 108,
+      "tpts": 0.108,
+      "date": "2026-12-02"
     },
     {
       "id": "the cranberries-zombie - 2025 remastered",
@@ -4991,14 +4991,14 @@
       "track": "Zombie - 2025 Remastered",
       "streams": 112645054,
       "pts": 50,
-      "move": "-28",
-      "days": 156,
+      "move": "=",
+      "days": 157,
       "peak": 49,
       "peakCount": 17,
-      "ptsPlus": -52,
-      "totalPts": 24269,
-      "tpts": 24.269,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 24319,
+      "tpts": 24.319,
+      "date": "2026-12-02"
     },
     {
       "id": "stella lefty-boston",
@@ -5008,14 +5008,14 @@
       "track": "Boston",
       "streams": 216020166,
       "pts": 71,
-      "move": "-25",
-      "days": 1223,
+      "move": "=",
+      "days": 1224,
       "peak": 64,
       "peakCount": 201,
-      "ptsPlus": -41,
-      "totalPts": 231409,
-      "tpts": 231.409,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 231480,
+      "tpts": 231.48,
+      "date": "2026-12-02"
     },
     {
       "id": "nirvana-smells like teen spirit - remastered",
@@ -5025,14 +5025,14 @@
       "track": "Smells Like Teen Spirit - Remastered",
       "streams": 1187639965,
       "pts": 279,
-      "move": "-33",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 67,
       "peakCount": 172,
-      "ptsPlus": -21,
-      "totalPts": 698578,
-      "tpts": 698.578,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 698857,
+      "tpts": 698.857,
+      "date": "2026-12-02"
     },
     {
       "id": "daniel caesar-who knows",
@@ -5042,14 +5042,14 @@
       "track": "Who Knows",
       "streams": 355819645,
       "pts": 97,
-      "move": "NEW",
-      "days": 1,
+      "move": "=",
+      "days": 2,
       "peak": 191,
-      "peakCount": 1,
-      "ptsPlus": "—",
-      "totalPts": 97,
-      "tpts": 0.097,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "ptsPlus": 0,
+      "totalPts": 194,
+      "tpts": 0.194,
+      "date": "2026-12-02"
     },
     {
       "id": "keane-somewhere only we know",
@@ -5059,14 +5059,14 @@
       "track": "Somewhere Only We Know",
       "streams": 1930049410,
       "pts": 436,
-      "move": "+1",
-      "days": 16,
+      "move": "=",
+      "days": 17,
       "peak": 138,
       "peakCount": 6,
-      "ptsPlus": 76,
-      "totalPts": 6460,
-      "tpts": 6.46,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 6896,
+      "tpts": 6.896,
+      "date": "2026-12-02"
     },
     {
       "id": "dj snake-let me love you (w/ justin bieber )",
@@ -5076,14 +5076,14 @@
       "track": "Let Me Love You (w/ Justin Bieber )",
       "streams": 1686440763,
       "pts": 382,
-      "move": "-17",
-      "days": 111,
+      "move": "=",
+      "days": 112,
       "peak": 103,
       "peakCount": 23,
-      "ptsPlus": 31,
-      "totalPts": 47201,
-      "tpts": 47.201,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 47583,
+      "tpts": 47.583,
+      "date": "2026-12-02"
     },
     {
       "id": "the chainsmokers-closer (w/ halsey )",
@@ -5093,14 +5093,14 @@
       "track": "Closer (w/ Halsey )",
       "streams": 2538817281,
       "pts": 564,
-      "move": "-8",
-      "days": 946,
+      "move": "=",
+      "days": 947,
       "peak": 77,
       "peakCount": 118,
-      "ptsPlus": 81,
-      "totalPts": 553154,
-      "tpts": 553.154,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 553718,
+      "tpts": 553.718,
+      "date": "2026-12-02"
     },
     {
       "id": "coldplay-viva la vida",
@@ -5110,14 +5110,14 @@
       "track": "Viva La Vida",
       "streams": 2466202158,
       "pts": 547,
-      "move": "-25",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 55,
       "peakCount": 64,
-      "ptsPlus": 45,
-      "totalPts": 1131168,
-      "tpts": 1131.168,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 1131715,
+      "tpts": 1131.715,
+      "date": "2026-12-02"
     },
     {
       "id": "guns n' roses-sweet child o' mine",
@@ -5127,14 +5127,14 @@
       "track": "Sweet Child O' Mine",
       "streams": 848993121,
       "pts": 194,
-      "move": "-33",
-      "days": 1786,
+      "move": "=",
+      "days": 1787,
       "peak": 78,
       "peakCount": 150,
-      "ptsPlus": -33,
-      "totalPts": 488378,
-      "tpts": 488.378,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 488572,
+      "tpts": 488.572,
+      "date": "2026-12-02"
     },
     {
       "id": "alyssa grace-bloodstream",
@@ -5144,14 +5144,14 @@
       "track": "bloodstream",
       "streams": 175452124,
       "pts": 46,
-      "move": "NEW",
-      "days": 1,
+      "move": "=",
+      "days": 2,
       "peak": 197,
-      "peakCount": 1,
-      "ptsPlus": "—",
-      "totalPts": 46,
-      "tpts": 0.046,
-      "date": "2026-12-01"
+      "peakCount": 2,
+      "ptsPlus": 0,
+      "totalPts": 92,
+      "tpts": 0.092,
+      "date": "2026-12-02"
     },
     {
       "id": "katseye-animal",
@@ -5161,14 +5161,14 @@
       "track": "Animal",
       "streams": 258806921,
       "pts": 62,
-      "move": "-11",
-      "days": 4,
+      "move": "=",
+      "days": 5,
       "peak": 187,
       "peakCount": 3,
-      "ptsPlus": -12,
-      "totalPts": 284,
-      "tpts": 0.284,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 346,
+      "tpts": 0.346,
+      "date": "2026-12-02"
     },
     {
       "id": "tove lo-blood in your eyes (from gtavi: the album) (w/ grand theft auto vi )",
@@ -5178,14 +5178,14 @@
       "track": "Blood In Your Eyes (from GTAVI: The Album) (w/ Grand Theft Auto VI )",
       "streams": 15257210,
       "pts": 7,
-      "move": "-33",
-      "days": 34,
+      "move": "=",
+      "days": 35,
       "peak": 89,
       "peakCount": 15,
-      "ptsPlus": -66,
-      "totalPts": 4731,
-      "tpts": 4.731,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 4738,
+      "tpts": 4.738,
+      "date": "2026-12-02"
     },
     {
       "id": "mc jvila-geme baixo (w/ menor mc , honaiser , dj dael , dj joão pereira , g.a , galdino )",
@@ -5195,14 +5195,14 @@
       "track": "Geme Baixo (w/ Menor MC , Honaiser , DJ Dael , DJ JOÃO PEREIRA , G.A , Galdino )",
       "streams": 5702645,
       "pts": 3,
-      "move": "-35",
-      "days": 10,
+      "move": "=",
+      "days": 11,
       "peak": 165,
       "peakCount": 9,
-      "ptsPlus": -70,
-      "totalPts": 447,
-      "tpts": 0.447,
-      "date": "2026-12-01"
+      "ptsPlus": 0,
+      "totalPts": 450,
+      "tpts": 0.45,
+      "date": "2026-12-02"
     }
   ]
 }
