@@ -3,1200 +3,1200 @@
     "position": 1,
     "artist": "Mariah Carey",
     "track": "All I Want for Christmas Is You",
-    "streams": 100522033
+    "streams": 100866891
   },
   {
     "position": 2,
     "artist": "Wham!",
     "track": "Last Christmas",
-    "streams": 81497577
+    "streams": 81820738
   },
   {
     "position": 3,
     "artist": "Brenda Lee",
     "track": "Rockin' Around The Christmas Tree",
-    "streams": 89141055
+    "streams": 89459686
   },
   {
     "position": 4,
     "artist": "Bobby Helms",
     "track": "Jingle Bell Rock",
-    "streams": 76870936
+    "streams": 77158671
   },
   {
     "position": 5,
-    "artist": "Ella Langley",
-    "track": "Choosin' Texas",
-    "streams": 73433923
+    "artist": "Kelly Clarkson",
+    "track": "Underneath the Tree",
+    "streams": 50477725
   },
   {
     "position": 6,
-    "artist": "Don Toliver",
-    "track": "VOGUE (w/ Tame Impala , FKA twigs )",
-    "streams": 182301
+    "artist": "Andy Williams",
+    "track": "It's the Most Wonderful Time of the Year",
+    "streams": 66200057
   },
   {
     "position": 7,
-    "artist": "Kelly Clarkson",
-    "track": "Underneath the Tree",
-    "streams": 50228476
+    "artist": "The Ronettes",
+    "track": "Sleigh Ride",
+    "streams": 44044194
   },
   {
     "position": 8,
-    "artist": "Andy Williams",
-    "track": "It's the Most Wonderful Time of the Year",
-    "streams": 65952647
+    "artist": "Ariana Grande",
+    "track": "Santa Tell Me",
+    "streams": 64236195
   },
   {
     "position": 9,
-    "artist": "Ariana Grande",
-    "track": "Santa Tell Me",
-    "streams": 64008854
+    "artist": "Dean Martin",
+    "track": "Let It Snow! Let It Snow! Let It Snow!",
+    "streams": 49798595
   },
   {
     "position": 10,
-    "artist": "Justice",
-    "track": "Flower In A Hurricane (w/ Tame Impala , SZA , Grand Theft Auto VI , King Gizzard & The Lizard Wizard )",
-    "streams": 4586995
+    "artist": "Michael BublÃ©",
+    "track": "It's Beginning to Look a Lot like Christmas",
+    "streams": 68506717
   },
   {
     "position": 11,
-    "artist": "The Ronettes",
-    "track": "Sleigh Ride",
-    "streams": 43813111
+    "artist": "Sia",
+    "track": "Snowman",
+    "streams": 37631218
   },
   {
     "position": 12,
-    "artist": "Dean Martin",
-    "track": "Let It Snow! Let It Snow! Let It Snow!",
-    "streams": 49573494
+    "artist": "JosÃ© Feliciano",
+    "track": "Feliz Navidad",
+    "streams": 45444682
   },
   {
     "position": 13,
-    "artist": "Sia",
-    "track": "Snowman",
-    "streams": 37424484
+    "artist": "Michael BublÃ©",
+    "track": "Holly Jolly Christmas",
+    "streams": 52932147
   },
   {
     "position": 14,
-    "artist": "Tate McRae",
-    "track": "Housewife",
-    "streams": 10563809
+    "artist": "Darlene Love",
+    "track": "Christmas (Baby Please Come Home)",
+    "streams": 29670046
   },
   {
     "position": 15,
-    "artist": "Michael BublÃ©",
-    "track": "It's Beginning to Look a Lot like Christmas",
-    "streams": 68299028
+    "artist": "Nat King Cole",
+    "track": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
+    "streams": 2127843
   },
   {
     "position": 16,
-    "artist": "JosÃ© Feliciano",
-    "track": "Feliz Navidad",
-    "streams": 45243487
+    "artist": "Ella Langley",
+    "track": "Choosin' Texas",
+    "streams": 73615556
   },
   {
     "position": 17,
-    "artist": "Darlene Love",
-    "track": "Christmas (Baby Please Come Home)",
-    "streams": 29477560
+    "artist": "Justin Bieber",
+    "track": "Mistletoe",
+    "streams": 51135065
   },
   {
     "position": 18,
-    "artist": "Michael BublÃ©",
-    "track": "Holly Jolly Christmas",
-    "streams": 52739369
+    "artist": "Perry Como",
+    "track": "It's Beginning to Look a Lot Like Christmas (w/ The Fontane Sisters , Mitchell Ayres & His Orchestra )",
+    "streams": 34553123
   },
   {
     "position": 19,
-    "artist": "Ashe",
-    "track": "Stop The Wedding!",
-    "streams": 8979210
+    "artist": "John Lennon",
+    "track": "Happy Xmas (War Is Over) - Remastered 2010 (w/ Yoko Ono )",
+    "streams": 26202386
   },
   {
     "position": 20,
+    "artist": "Paul McCartney",
+    "track": "Wonderful Christmastime - Edited Version / Remastered 2011",
+    "streams": 25981711
+  },
+  {
+    "position": 21,
+    "artist": "Justice",
+    "track": "Flower In A Hurricane (w/ Tame Impala , SZA , Grand Theft Auto VI , King Gizzard & The Lizard Wizard )",
+    "streams": 4732543
+  },
+  {
+    "position": 22,
+    "artist": "Tate McRae",
+    "track": "Housewife",
+    "streams": 10709313
+  },
+  {
+    "position": 23,
+    "artist": "Don Toliver",
+    "track": "VOGUE (w/ Tame Impala , FKA twigs )",
+    "streams": 324224
+  },
+  {
+    "position": 24,
+    "artist": "Mykola Dmytrovych Leontovych",
+    "track": "Carol of the Bells (w/ John Williams )",
+    "streams": 22730886
+  },
+  {
+    "position": 25,
+    "artist": "Chuck Berry",
+    "track": "Run Rudolph Run - Single Version",
+    "streams": 31136106
+  },
+  {
+    "position": 26,
+    "artist": "Nat King Cole",
+    "track": "Deck The Hall - Remastered 1999",
+    "streams": 1101317
+  },
+  {
+    "position": 27,
+    "artist": "Elvis Presley",
+    "track": "Blue Christmas",
+    "streams": 33923314
+  },
+  {
+    "position": 28,
+    "artist": "Eagles",
+    "track": "Please Come Home for Christmas - Eagles 2013 Remaster",
+    "streams": 20232895
+  },
+  {
+    "position": 29,
+    "artist": "Frank Sinatra",
+    "track": "Jingle Bells - Remastered 1999",
+    "streams": 20066421
+  },
+  {
+    "position": 30,
+    "artist": "Kelly Clarkson",
+    "track": "Santa, Canât You Hear Me (w/ Ariana Grande )",
+    "streams": 13325117
+  },
+  {
+    "position": 31,
+    "artist": "Frank Sinatra",
+    "track": "Let It Snow! Let It Snow! Let It Snow! (w/ B. Swanson Quartet )",
+    "streams": 38393073
+  },
+  {
+    "position": 32,
+    "artist": "Bing Crosby",
+    "track": "White Christmas - 1947 Version (w/ Ken Darby Singers , John Scott Trotter & His Orchestra )",
+    "streams": 11891065
+  },
+  {
+    "position": 33,
+    "artist": "Ashe",
+    "track": "Stop The Wedding!",
+    "streams": 9101230
+  },
+  {
+    "position": 34,
+    "artist": "Burl Ives",
+    "track": "A Holly Jolly Christmas - Single Version",
+    "streams": 38452584
+  },
+  {
+    "position": 35,
+    "artist": "Band Aid",
+    "track": "Do They Know It's Christmas? - 1984 Version",
+    "streams": 33039709
+  },
+  {
+    "position": 36,
+    "artist": "Bing Crosby",
+    "track": "Mele Kalikimaka (Merry Christmas) (w/ The Andrews Sisters )",
+    "streams": 8670520
+  },
+  {
+    "position": 37,
+    "artist": "Eartha Kitt",
+    "track": "Santa Baby (w/ Henri RenÃ© and His Orchestra )",
+    "streams": 892458
+  },
+  {
+    "position": 38,
+    "artist": "Drake",
+    "track": "Janice STFU",
+    "streams": 36367147
+  },
+  {
+    "position": 39,
+    "artist": "The Killers",
+    "track": "Mr. Brightside",
+    "streams": 136518053
+  },
+  {
+    "position": 40,
+    "artist": "Jamie Miller",
+    "track": "Babydoll",
+    "streams": 5237257
+  },
+  {
+    "position": 41,
+    "artist": "Frank Sinatra",
+    "track": "Have Yourself A Merry Little Christmas - Remastered",
+    "streams": 15253209
+  },
+  {
+    "position": 42,
+    "artist": "Olivia Rodrigo",
+    "track": "stupid song",
+    "streams": 21208439
+  },
+  {
+    "position": 43,
+    "artist": "Gwen Stefani",
+    "track": "You Make It Feel Like Christmas (w/ Blake Shelton )",
+    "streams": 19302721
+  },
+  {
+    "position": 44,
+    "artist": "STELLA LEFTY",
+    "track": "Boston",
+    "streams": 26716298
+  },
+  {
+    "position": 45,
+    "artist": "Olivia Rodrigo",
+    "track": "the cure",
+    "streams": 22733586
+  },
+  {
+    "position": 46,
+    "artist": "The Beach Boys",
+    "track": "Little Saint Nick - Stereo Version",
+    "streams": 563061
+  },
+  {
+    "position": 47,
+    "artist": "ADÃLA",
+    "track": "Nicole Kidman",
+    "streams": 12162307
+  },
+  {
+    "position": 48,
+    "artist": "Elton John",
+    "track": "Step Into Christmas",
+    "streams": 17693287
+  },
+  {
+    "position": 49,
+    "artist": "Gene Autry",
+    "track": "Here Comes Santa Claus (Right Down Santa Claus Lane)",
+    "streams": 15508375
+  },
+  {
+    "position": 50,
+    "artist": "Laufey",
+    "track": "Winter Wonderland",
+    "streams": 4554011
+  },
+  {
+    "position": 51,
+    "artist": "Olivia Dean",
+    "track": "Man I Need",
+    "streams": 64155036
+  },
+  {
+    "position": 52,
+    "artist": "Pentatonix",
+    "track": "Hallelujah",
+    "streams": 13652828
+  },
+  {
+    "position": 53,
+    "artist": "Vince Guaraldi Trio",
+    "track": "Christmas Time Is Here - Vocal / Remastered 2026",
+    "streams": 656609
+  },
+  {
+    "position": 54,
+    "artist": "Burl Ives",
+    "track": "Rudolph The Red-Nosed Reindeer",
+    "streams": 15915258
+  },
+  {
+    "position": 55,
+    "artist": "Bruce Springsteen",
+    "track": "Santa Claus Is Comin' to Town - Live at C.W. Post College, Greenvale, NY - December 1975",
+    "streams": 17878331
+  },
+  {
+    "position": 56,
+    "artist": "Sabrina Carpenter",
+    "track": "A Nonsense Christmas",
+    "streams": 9867381
+  },
+  {
+    "position": 57,
+    "artist": "Malcolm Todd",
+    "track": "Earrings",
+    "streams": 32455985
+  },
+  {
+    "position": 58,
+    "artist": "Mariah Carey",
+    "track": "Christmas (Baby Please Come Home)",
+    "streams": 20100881
+  },
+  {
+    "position": 59,
+    "artist": "Jonas Brothers",
+    "track": "Like It's Christmas",
+    "streams": 13481419
+  },
+  {
+    "position": 60,
+    "artist": "Shakin' Stevens",
+    "track": "Merry Christmas Everyone",
+    "streams": 8747629
+  },
+  {
+    "position": 61,
+    "artist": "Ed Sheeran",
+    "track": "Merry Christmas (w/ Elton John )",
+    "streams": 13704054
+  },
+  {
+    "position": 62,
     "artist": "Don Toliver",
     "track": "$100,000,000",
     "streams": 100000000
   },
   {
-    "position": 21,
-    "artist": "Don Toliver",
-    "track": "CENTERSTAGE (w/ Roy Blair )",
-    "streams": 129590
-  },
-  {
-    "position": 22,
-    "artist": "Nat King Cole",
-    "track": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
-    "streams": 1938169
-  },
-  {
-    "position": 23,
-    "artist": "Justin Bieber",
-    "track": "Mistletoe",
-    "streams": 50966045
-  },
-  {
-    "position": 24,
-    "artist": "The Killers",
-    "track": "Mr. Brightside",
-    "streams": 136413916
-  },
-  {
-    "position": 25,
-    "artist": "Don Toliver",
-    "track": "MSG (w/ SZA )",
-    "streams": 112933
-  },
-  {
-    "position": 26,
-    "artist": "Olivia Rodrigo",
-    "track": "stupid song",
-    "streams": 21109511
-  },
-  {
-    "position": 27,
-    "artist": "Drake",
-    "track": "Janice STFU",
-    "streams": 36261369
-  },
-  {
-    "position": 28,
-    "artist": "Olivia Rodrigo",
-    "track": "the cure",
-    "streams": 22636033
-  },
-  {
-    "position": 29,
-    "artist": "Jamie Miller",
-    "track": "Babydoll",
-    "streams": 5135077
-  },
-  {
-    "position": 30,
-    "artist": "Perry Como",
-    "track": "It's Beginning to Look a Lot Like Christmas (w/ The Fontane Sisters , Mitchell Ayres & His Orchestra )",
-    "streams": 34399328
-  },
-  {
-    "position": 31,
-    "artist": "STELLA LEFTY",
-    "track": "Boston",
-    "streams": 26617511
-  },
-  {
-    "position": 32,
-    "artist": "John Lennon",
-    "track": "Happy Xmas (War Is Over) - Remastered 2010 (w/ Yoko Ono )",
-    "streams": 26049007
-  },
-  {
-    "position": 33,
-    "artist": "Paul McCartney",
-    "track": "Wonderful Christmastime - Edited Version / Remastered 2011",
-    "streams": 25832225
-  },
-  {
-    "position": 34,
-    "artist": "Olivia Dean",
-    "track": "Man I Need",
-    "streams": 64060269
-  },
-  {
-    "position": 35,
-    "artist": "Malcolm Todd",
-    "track": "Earrings",
-    "streams": 32366541
-  },
-  {
-    "position": 36,
-    "artist": "ADÃLA",
-    "track": "Nicole Kidman",
-    "streams": 12065972
-  },
-  {
-    "position": 37,
-    "artist": "Don Toliver",
-    "track": "DONCHELLA",
-    "streams": 98751
-  },
-  {
-    "position": 38,
-    "artist": "Don Toliver",
-    "track": "Party With The Boys",
-    "streams": 780205
-  },
-  {
-    "position": 39,
+    "position": 63,
     "artist": "Noah Kahan",
     "track": "Willing and Able",
-    "streams": 16683793
-  },
-  {
-    "position": 40,
-    "artist": "Don Toliver",
-    "track": "Are You In Love?",
-    "streams": 96790
-  },
-  {
-    "position": 41,
-    "artist": "Mykola Dmytrovych Leontovych",
-    "track": "Carol of the Bells (w/ John Williams )",
-    "streams": 22592717
-  },
-  {
-    "position": 42,
-    "artist": "Don Toliver",
-    "track": "CrÃ¨me BrÃ»lÃ©e (w/ YoungBoy Never Broke Again )",
-    "streams": 94789
-  },
-  {
-    "position": 43,
-    "artist": "Whiskey Myers",
-    "track": "Broken Window Serenade",
-    "streams": 25143412
-  },
-  {
-    "position": 44,
-    "artist": "Don Toliver",
-    "track": "2 MUCH $ (w/ THE-DREAM )",
-    "streams": 91607
-  },
-  {
-    "position": 45,
-    "artist": "Elvis Presley",
-    "track": "Blue Christmas",
-    "streams": 33789557
-  },
-  {
-    "position": 46,
-    "artist": "Chuck Berry",
-    "track": "Run Rudolph Run - Single Version",
-    "streams": 31001523
-  },
-  {
-    "position": 47,
-    "artist": "Eagles",
-    "track": "Please Come Home for Christmas - Eagles 2013 Remaster",
-    "streams": 20101363
-  },
-  {
-    "position": 48,
-    "artist": "sombr",
-    "track": "back to friends",
-    "streams": 74620843
-  },
-  {
-    "position": 49,
-    "artist": "Nat King Cole",
-    "track": "Deck The Hall - Remastered 1999",
-    "streams": 967052
-  },
-  {
-    "position": 50,
-    "artist": "Frank Sinatra",
-    "track": "Jingle Bells - Remastered 1999",
-    "streams": 19937107
-  },
-  {
-    "position": 51,
-    "artist": "Kelly Clarkson",
-    "track": "Santa, Canât You Hear Me (w/ Ariana Grande )",
-    "streams": 13199149
-  },
-  {
-    "position": 52,
-    "artist": "Cameron Whitcomb",
-    "track": "Kingdom of Fear",
-    "streams": 20359868
-  },
-  {
-    "position": 53,
-    "artist": "Don Toliver",
-    "track": "NEW LIFE (w/ Ye )",
-    "streams": 88159
-  },
-  {
-    "position": 54,
-    "artist": "The Goo Goo Dolls",
-    "track": "Iris",
-    "streams": 114286793
-  },
-  {
-    "position": 55,
-    "artist": "Frank Sinatra",
-    "track": "Let It Snow! Let It Snow! Let It Snow! (w/ B. Swanson Quartet )",
-    "streams": 38269175
-  },
-  {
-    "position": 56,
-    "artist": "ADÃLA",
-    "track": "Ain't In LA",
-    "streams": 10985379
-  },
-  {
-    "position": 57,
-    "artist": "Don Toliver",
-    "track": "War Hero",
-    "streams": 86492
-  },
-  {
-    "position": 58,
-    "artist": "Travis Scott",
-    "track": "Burn This Shit Down (from GTAVI: The Album) (w/ Grand Theft Auto VI )",
-    "streams": 1096862
-  },
-  {
-    "position": 59,
-    "artist": "Ella Langley",
-    "track": "Be Her",
-    "streams": 29825992
-  },
-  {
-    "position": 60,
-    "artist": "Alex Warren",
-    "track": "Ordinary",
-    "streams": 104129243
-  },
-  {
-    "position": 61,
-    "artist": "Noah Kahan",
-    "track": "Orbiter",
-    "streams": 16605091
-  },
-  {
-    "position": 62,
-    "artist": "Bing Crosby",
-    "track": "White Christmas - 1947 Version (w/ Ken Darby Singers , John Scott Trotter & His Orchestra )",
-    "streams": 11768680
-  },
-  {
-    "position": 63,
-    "artist": "Don Toliver",
-    "track": "Headache",
-    "streams": 81627
+    "streams": 16766641
   },
   {
     "position": 64,
-    "artist": "Burl Ives",
-    "track": "A Holly Jolly Christmas - Single Version",
-    "streams": 38338192
+    "artist": "Don Toliver",
+    "track": "MSG (w/ SZA )",
+    "streams": 195224
   },
   {
     "position": 65,
-    "artist": "Steve Lacy",
-    "track": "nothing",
-    "streams": 3667087
+    "artist": "Whiskey Myers",
+    "track": "Broken Window Serenade",
+    "streams": 25225061
   },
   {
     "position": 66,
-    "artist": "Morgan Wallen",
-    "track": "Last Thing You Need (from GTAVI: The Album) (w/ Grand Theft Auto VI )",
-    "streams": 5410751
+    "artist": "sombr",
+    "track": "back to friends",
+    "streams": 74701881
   },
   {
     "position": 67,
-    "artist": "Temper City",
-    "track": "Self Aware",
-    "streams": 22332163
+    "artist": "Alex Warren",
+    "track": "Ordinary",
+    "streams": 104210102
   },
   {
     "position": 68,
     "artist": "Don Toliver",
-    "track": "SURREAL (w/ SAILORR )",
-    "streams": 79011
+    "track": "CENTERSTAGE (w/ Roy Blair )",
+    "streams": 210413
   },
   {
     "position": 69,
-    "artist": "Dominic Fike",
-    "track": "Babydoll",
-    "streams": 49543856
+    "artist": "The Goo Goo Dolls",
+    "track": "Iris",
+    "streams": 114366279
   },
   {
     "position": 70,
-    "artist": "P!nk",
-    "track": "Just Give Me a Reason (w/ Nate Ruess )",
-    "streams": 7521176
+    "artist": "Cameron Whitcomb",
+    "track": "Kingdom of Fear",
+    "streams": 20439227
   },
   {
     "position": 71,
-    "artist": "Djo",
-    "track": "End of Beginning",
-    "streams": 88356744
+    "artist": "ADÃLA",
+    "track": "Ain't In LA",
+    "streams": 11064538
   },
   {
     "position": 72,
-    "artist": "Eartha Kitt",
-    "track": "Santa Baby (w/ Henri RenÃ© and His Orchestra )",
-    "streams": 783004
+    "artist": "Ella Langley",
+    "track": "Be Her",
+    "streams": 29904909
   },
   {
     "position": 73,
-    "artist": "Band Aid",
-    "track": "Do They Know It's Christmas? - 1984 Version",
-    "streams": 32929141
+    "artist": "Donny Hathaway",
+    "track": "This Christmas",
+    "streams": 11011259
   },
   {
     "position": 74,
-    "artist": "The Neighbourhood",
-    "track": "Sweater Weather",
-    "streams": 148442441
+    "artist": "Travis Scott",
+    "track": "Burn This Shit Down (from GTAVI: The Album) (w/ Grand Theft Auto VI )",
+    "streams": 1174065
   },
   {
     "position": 75,
-    "artist": "Bing Crosby",
-    "track": "Mele Kalikimaka (Merry Christmas) (w/ The Andrews Sisters )",
-    "streams": 8560003
+    "artist": "Chris Rea",
+    "track": "Driving Home for Christmas - 2019 Remaster",
+    "streams": 13158618
   },
   {
     "position": 76,
-    "artist": "Zach Bryan",
-    "track": "Lies (w/ Lana Del Rey )",
-    "streams": 5465727
+    "artist": "Morgan Wallen",
+    "track": "Last Thing You Need (from GTAVI: The Album) (w/ Grand Theft Auto VI )",
+    "streams": 5487502
   },
   {
     "position": 77,
-    "artist": "Fleetwood Mac",
-    "track": "Dreams - 2001 Remaster",
-    "streams": 21069078
+    "artist": "Don Toliver",
+    "track": "Party With The Boys",
+    "streams": 856781
   },
   {
     "position": 78,
-    "artist": "TLC",
-    "track": "No Scrubs",
-    "streams": 16972706
+    "artist": "Olivia Rodrigo",
+    "track": "take me home (4 christmas)",
+    "streams": 430356
   },
   {
     "position": 79,
-    "artist": "Don Toliver",
-    "track": "Company Pt. 4 (w/ USHER )",
-    "streams": 74518
+    "artist": "Noah Kahan",
+    "track": "Orbiter",
+    "streams": 16679050
   },
   {
     "position": 80,
-    "artist": "Ella Langley",
-    "track": "weren't for the wind",
-    "streams": 45400237
+    "artist": "The Jackson 5",
+    "track": "I Saw Mommy Kissing Santa Claus",
+    "streams": 11564669
   },
   {
     "position": 81,
-    "artist": "Ravyn Lenae",
-    "track": "Love Me Not",
-    "streams": 61041347
+    "artist": "P!nk",
+    "track": "Just Give Me a Reason (w/ Nate Ruess )",
+    "streams": 7594576
   },
   {
     "position": 82,
-    "artist": "Don Toliver",
-    "track": "Leave This Moment (w/ Malcolm Todd )",
-    "streams": 72091
+    "artist": "TLC",
+    "track": "No Scrubs",
+    "streams": 17045765
   },
   {
     "position": 83,
-    "artist": "Gwen Stefani",
-    "track": "You Make It Feel Like Christmas (w/ Blake Shelton )",
-    "streams": 19203830
+    "artist": "The Pogues",
+    "track": "Fairytale of New York (w/ Kirsty MacColl )",
+    "streams": 11236200
   },
   {
     "position": 84,
-    "artist": "sombr",
-    "track": "My Body Isn't Ready",
-    "streams": 6342688
+    "artist": "Fleetwood Mac",
+    "track": "Dreams - 2001 Remaster",
+    "streams": 21141444
   },
   {
     "position": 85,
-    "artist": "Don Toliver",
-    "track": "Let's Get Back",
-    "streams": 71360
+    "artist": "Taylor Swift",
+    "track": "Christmas Tree Farm",
+    "streams": 13773248
   },
   {
     "position": 86,
-    "artist": "sombr",
-    "track": "Homewrecker",
-    "streams": 24718167
+    "artist": "Temper City",
+    "track": "Self Aware",
+    "streams": 22403955
   },
   {
     "position": 87,
-    "artist": "Tame Impala",
-    "track": "Loser",
-    "streams": 11906157
+    "artist": "Steve Lacy",
+    "track": "nothing",
+    "streams": 3738131
   },
   {
     "position": 88,
-    "artist": "Gene Autry",
-    "track": "Here Comes Santa Claus (Right Down Santa Claus Lane)",
-    "streams": 15412590
+    "artist": "Dominic Fike",
+    "track": "Babydoll",
+    "streams": 49614889
   },
   {
     "position": 89,
-    "artist": "Frank Sinatra",
-    "track": "Have Yourself A Merry Little Christmas - Remastered",
-    "streams": 15152726
+    "artist": "Britney Spears",
+    "track": "My Only Wish (This Year)",
+    "streams": 17058263
   },
   {
     "position": 90,
-    "artist": "Noah Kahan",
-    "track": "Draw You Out (w/ The Hunger Games )",
-    "streams": 4091911
+    "artist": "Don Toliver",
+    "track": "DONCHELLA",
+    "streams": 168280
   },
   {
     "position": 91,
-    "artist": "Pentatonix",
-    "track": "Hallelujah",
-    "streams": 13558866
+    "artist": "Djo",
+    "track": "End of Beginning",
+    "streams": 88426184
   },
   {
     "position": 92,
-    "artist": "Noah Kahan",
-    "track": "Stick Season",
-    "streams": 139451583
+    "artist": "Bing Crosby",
+    "track": "Do You Hear What I Hear? - Remastered 2006",
+    "streams": 3377258
   },
   {
     "position": 93,
-    "artist": "Mac Miller",
-    "track": "Cinderella (w/ Ty Dolla $ign )",
-    "streams": 18533542
+    "artist": "The Neighbourhood",
+    "track": "Sweater Weather",
+    "streams": 148511200
   },
   {
     "position": 94,
-    "artist": "The Beach Boys",
-    "track": "Little Saint Nick - Stereo Version",
-    "streams": 466592
+    "artist": "Don Toliver",
+    "track": "CrÃ¨me BrÃ»lÃ©e (w/ YoungBoy Never Broke Again )",
+    "streams": 163539
   },
   {
     "position": 95,
-    "artist": "Sam Fender",
-    "track": "Rein Me In (w/ Olivia Dean )",
-    "streams": 17287040
+    "artist": "Zach Bryan",
+    "track": "Lies (w/ Lana Del Rey )",
+    "streams": 5533976
   },
   {
     "position": 96,
-    "artist": "Disco Lines",
-    "track": "No Broke Boys (w/ Tinashe )",
-    "streams": 59666217
+    "artist": "Ella Langley",
+    "track": "weren't for the wind",
+    "streams": 45468370
   },
   {
     "position": 97,
-    "artist": "Ariana Grande",
-    "track": "hate that i made you love me",
-    "streams": 20836672
+    "artist": "Ravyn Lenae",
+    "track": "Love Me Not",
+    "streams": 61109187
   },
   {
     "position": 98,
-    "artist": "Carly Rae Jepsen",
-    "track": "Run Away With Me",
-    "streams": 1600731
+    "artist": "Don Toliver",
+    "track": "2 MUCH $ (w/ THE-DREAM )",
+    "streams": 158893
   },
   {
     "position": 99,
-    "artist": "Don Toliver",
-    "track": "E85",
-    "streams": 25585246
+    "artist": "Justin Bieber",
+    "track": "Beauty And A Beat (w/ Nicki Minaj )",
+    "streams": 25175638
   },
   {
     "position": 100,
-    "artist": "Elton John",
-    "track": "Step Into Christmas",
-    "streams": 17597346
+    "artist": "Don Toliver",
+    "track": "War Hero",
+    "streams": 151088
   },
   {
     "position": 101,
-    "artist": "Arctic Monkeys",
-    "track": "505",
-    "streams": 70314751
+    "artist": "Disco Lines",
+    "track": "No Broke Boys (w/ Tinashe )",
+    "streams": 59730487
   },
   {
     "position": 102,
-    "artist": "Zach Bryan",
-    "track": "Something in the Orange",
-    "streams": 152183391
+    "artist": "Don Toliver",
+    "track": "Are You In Love?",
+    "streams": 160874
   },
   {
     "position": 103,
-    "artist": "Laufey",
-    "track": "Winter Wonderland",
-    "streams": 4459241
+    "artist": "Dean Martin",
+    "track": "Silver Bells",
+    "streams": 8112372
   },
   {
     "position": 104,
-    "artist": "Justin Bieber",
-    "track": "Beauty And A Beat (w/ Nicki Minaj )",
-    "streams": 25111008
+    "artist": "Michael BublÃ©",
+    "track": "Santa Claus Is Coming to Town",
+    "streams": 17626019
   },
   {
     "position": 105,
-    "artist": "Vince Guaraldi Trio",
-    "track": "Christmas Time Is Here - Vocal / Remastered 2026",
-    "streams": 562967
+    "artist": "Don Toliver",
+    "track": "NEW LIFE (w/ Ye )",
+    "streams": 151424
   },
   {
     "position": 106,
-    "artist": "Steve Lacy",
-    "track": "the feeling",
-    "streams": 3909029
+    "artist": "Tame Impala",
+    "track": "Loser",
+    "streams": 11969348
   },
   {
     "position": 107,
-    "artist": "Burl Ives",
-    "track": "Rudolph The Red-Nosed Reindeer",
-    "streams": 15821677
+    "artist": "Nat King Cole",
+    "track": "Joy To The World - Remastered 1999",
+    "streams": 110005
   },
   {
     "position": 108,
-    "artist": "Benson Boone",
-    "track": "Beautiful Things",
-    "streams": 161027020
+    "artist": "Bleachers",
+    "track": "Merry Christmas, Please Don't Call",
+    "streams": 1317261
   },
   {
     "position": 109,
-    "artist": "Sabrina Carpenter",
-    "track": "A Nonsense Christmas",
-    "streams": 9777643
+    "artist": "Noah Kahan",
+    "track": "Draw You Out (w/ The Hunger Games )",
+    "streams": 4155005
   },
   {
     "position": 110,
-    "artist": "Zach Bryan",
-    "track": "I Remember Everything (w/ Kacey Musgraves )",
-    "streams": 142310086
+    "artist": "Benson Boone",
+    "track": "Beautiful Things",
+    "streams": 161089921
   },
   {
     "position": 111,
-    "artist": "Mariah Carey",
-    "track": "Christmas (Baby Please Come Home)",
-    "streams": 20012767
+    "artist": "sombr",
+    "track": "Homewrecker",
+    "streams": 24780082
   },
   {
     "position": 112,
-    "artist": "Olivia Dean",
-    "track": "So Easy (To Fall In Love)",
-    "streams": 42291722
+    "artist": "sombr",
+    "track": "My Body Isn't Ready",
+    "streams": 6404479
   },
   {
     "position": 113,
-    "artist": "Ed Sheeran",
-    "track": "Merry Christmas (w/ Elton John )",
-    "streams": 13617044
+    "artist": "Noah Kahan",
+    "track": "Stick Season",
+    "streams": 139512404
   },
   {
     "position": 114,
-    "artist": "Jonas Brothers",
-    "track": "Like It's Christmas",
-    "streams": 13393829
+    "artist": "Vance Joy",
+    "track": "Riptide",
+    "streams": 140248515
   },
   {
     "position": 115,
-    "artist": "FINNEAS",
-    "track": "My Moon My Man",
-    "streams": 470181
+    "artist": "Michael BublÃ©",
+    "track": "Christmas (Baby Please Come Home)",
+    "streams": 7141197
   },
   {
     "position": 116,
-    "artist": "Vance Joy",
-    "track": "Riptide",
-    "streams": 140187698
+    "artist": "KAROL G",
+    "track": "BbY WOW (w/ Judeline , rusowsky )",
+    "streams": 5102449
   },
   {
     "position": 117,
-    "artist": "Olivia Rodrigo",
-    "track": "drop dead",
-    "streams": 22737509
+    "artist": "Mac Miller",
+    "track": "Cinderella (w/ Ty Dolla $ign )",
+    "streams": 18594196
   },
   {
     "position": 118,
-    "artist": "Shaboozey",
-    "track": "A Bar Song (Tipsy)",
-    "streams": 162831353
+    "artist": "Sam Fender",
+    "track": "Rein Me In (w/ Olivia Dean )",
+    "streams": 17347661
   },
   {
     "position": 119,
-    "artist": "Faouzia",
-    "track": "UNETHICAL",
-    "streams": 2579317
+    "artist": "Carly Rae Jepsen",
+    "track": "Run Away With Me",
+    "streams": 1661201
   },
   {
     "position": 120,
-    "artist": "Season 25",
-    "track": "Shotta's.",
-    "streams": 1746821
+    "artist": "Don Toliver",
+    "track": "SURREAL (w/ SAILORR )",
+    "streams": 139167
   },
   {
     "position": 121,
-    "artist": "Radiohead",
-    "track": "Creep",
-    "streams": 49003643
+    "artist": "Olivia Dean",
+    "track": "So Easy (To Fall In Love)",
+    "streams": 42351730
   },
   {
     "position": 122,
-    "artist": "Drake",
-    "track": "Headlines",
-    "streams": 36149767
+    "artist": "Shaboozey",
+    "track": "A Bar Song (Tipsy)",
+    "streams": 162891353
   },
   {
     "position": 123,
-    "artist": "Harry Styles",
-    "track": "Sign of the Times",
-    "streams": 24109250
+    "artist": "Andy Williams",
+    "track": "Happy Holiday / The Holiday Season",
+    "streams": 8896188
   },
   {
     "position": 124,
-    "artist": "Noah Kahan",
-    "track": "The Great Divide",
-    "streams": 21496679
+    "artist": "Gayla Peevey",
+    "track": "I Want a Hippopotamus for Christmas (Hippo the Hero)",
+    "streams": 6021830
   },
   {
     "position": 125,
-    "artist": "KAROL G",
-    "track": "BbY WOW (w/ Judeline , rusowsky )",
-    "streams": 5041770
+    "artist": "Zach Bryan",
+    "track": "I Remember Everything (w/ Kacey Musgraves )",
+    "streams": 142369275
   },
   {
     "position": 126,
-    "artist": "Bruce Springsteen",
-    "track": "Santa Claus Is Comin' to Town - Live at C.W. Post College, Greenvale, NY - December 1975",
-    "streams": 17788199
+    "artist": "Arctic Monkeys",
+    "track": "505",
+    "streams": 70373923
   },
   {
     "position": 127,
-    "artist": "sombr",
-    "track": "12 to 12",
-    "streams": 37372425
+    "artist": "Ariana Grande",
+    "track": "hate that i made you love me",
+    "streams": 20895792
   },
   {
     "position": 128,
-    "artist": "Shakin' Stevens",
-    "track": "Merry Christmas Everyone",
-    "streams": 8660200
+    "artist": "Freya Skye",
+    "track": "2000 Miles - Spotify Singles Holiday",
+    "streams": 154395
   },
   {
     "position": 129,
-    "artist": "Thekidszn",
-    "track": "IMPULSIVE",
-    "streams": 2634316
+    "artist": "Don Toliver",
+    "track": "Leave This Moment (w/ Malcolm Todd )",
+    "streams": 130965
   },
   {
     "position": 130,
-    "artist": "Taylor Swift",
-    "track": "The Fate of Ophelia",
-    "streams": 65572734
+    "artist": "Don Toliver",
+    "track": "E85",
+    "streams": 25643872
   },
   {
     "position": 131,
-    "artist": "Harry Styles",
-    "track": "Coming Up Roses",
-    "streams": 4699804
+    "artist": "Zara Larsson",
+    "track": "Lush Life",
+    "streams": 44801741
   },
   {
     "position": 132,
-    "artist": "Gigi Perez",
-    "track": "Sailor Song",
-    "streams": 84811463
+    "artist": "Michael BublÃ©",
+    "track": "White Christmas (duet with Shania Twain) (w/ Shania Twain )",
+    "streams": 12568643
   },
   {
     "position": 133,
-    "artist": "SIENNA SPIRO",
-    "track": "Great Expectation",
-    "streams": 8500553
+    "artist": "Laufey",
+    "track": "Santa Baby",
+    "streams": 3575149
   },
   {
     "position": 134,
-    "artist": "Foo Fighters",
-    "track": "Everlong",
-    "streams": 33260086
+    "artist": "Drake",
+    "track": "Headlines",
+    "streams": 36207851
   },
   {
     "position": 135,
-    "artist": "Miguel",
-    "track": "Sure Thing",
-    "streams": 45647955
+    "artist": "Zach Bryan",
+    "track": "Something in the Orange",
+    "streams": 152241445
   },
   {
     "position": 136,
-    "artist": "Cody Johnson",
-    "track": "Take Me Back (Leave Me There)",
-    "streams": 7022633
+    "artist": "FINNEAS",
+    "track": "My Moon My Man",
+    "streams": 527865
   },
   {
     "position": 137,
-    "artist": "Morgan Wallen",
-    "track": "Been By Now",
-    "streams": 12007060
+    "artist": "Shakira",
+    "track": "Dai Dai (w/ Burna Boy )",
+    "streams": 16219261
   },
   {
     "position": 138,
-    "artist": "Katy Perry",
-    "track": "The One That Got Away",
-    "streams": 16073229
+    "artist": "Season 25",
+    "track": "Shotta's.",
+    "streams": 1803973
   },
   {
     "position": 139,
-    "artist": "Zara Larsson",
-    "track": "Lush Life",
-    "streams": 44743303
+    "artist": "Thekidszn",
+    "track": "IMPULSIVE",
+    "streams": 2691409
   },
   {
     "position": 140,
-    "artist": "Olivia Rodrigo",
-    "track": "take me home (4 christmas)",
-    "streams": 355057
+    "artist": "Idina Menzel",
+    "track": "Baby It's Cold Outside (duet with Michael BublÃ©) (w/ Michael BublÃ© )",
+    "streams": 13171671
   },
   {
     "position": 141,
-    "artist": "Taylor Swift",
-    "track": "Patient Zero",
-    "streams": 8319977
+    "artist": "Drake",
+    "track": "One Dance (w/ Wizkid , Kyla )",
+    "streams": 143737423
   },
   {
     "position": 142,
-    "artist": "Donny Hathaway",
-    "track": "This Christmas",
-    "streams": 10933819
+    "artist": "Olivia Rodrigo",
+    "track": "drop dead",
+    "streams": 22793274
   },
   {
     "position": 143,
-    "artist": "Drake",
-    "track": "One Dance (w/ Wizkid , Kyla )",
-    "streams": 143681570
+    "artist": "Radiohead",
+    "track": "Creep",
+    "streams": 49059193
   },
   {
     "position": 144,
-    "artist": "Justin Bieber",
-    "track": "DAISIES",
-    "streams": 54332145
+    "artist": "AC/DC",
+    "track": "Thunderstruck",
+    "streams": 46252478
   },
   {
     "position": 145,
-    "artist": "Nickelback",
-    "track": "How You Remind Me",
-    "streams": 56596100
+    "artist": "Harry Styles",
+    "track": "Sign of the Times",
+    "streams": 24164447
   },
   {
     "position": 146,
-    "artist": "Dua Lipa",
-    "track": "Go Easy (from GTAVI: The Album) (w/ Grand Theft Auto VI )",
-    "streams": 900880
+    "artist": "Steve Lacy",
+    "track": "the feeling",
+    "streams": 3964196
   },
   {
     "position": 147,
-    "artist": "Chris Rea",
-    "track": "Driving Home for Christmas - 2019 Remaster",
-    "streams": 13081432
+    "artist": "Taylor Swift",
+    "track": "The Fate of Ophelia",
+    "streams": 65627813
   },
   {
     "position": 148,
-    "artist": "Bad Bunny",
-    "track": "DtMF",
-    "streams": 40368958
+    "artist": "Michael Jackson",
+    "track": "Billie Jean",
+    "streams": 30010339
   },
   {
     "position": 149,
-    "artist": "Olivia Rodrigo",
-    "track": "deja vu",
-    "streams": 34558782
+    "artist": "sombr",
+    "track": "12 to 12",
+    "streams": 37427204
   },
   {
     "position": 150,
-    "artist": "Buffalo Traffic Jam",
-    "track": "Fool's Gold",
-    "streams": 3623672
+    "artist": "SIENNA SPIRO",
+    "track": "Great Expectation",
+    "streams": 8554935
   },
   {
     "position": 151,
-    "artist": "Bella Kay",
-    "track": "iloveitiloveitiloveit",
-    "streams": 25417729
+    "artist": "Elvis Presley",
+    "track": "Here Comes Santa Claus (Right Down Santa Claus Lane)",
+    "streams": 9993757
   },
   {
     "position": 152,
-    "artist": "Tory Lanez",
-    "track": "The Color Violet",
-    "streams": 89729717
+    "artist": "Katy Perry",
+    "track": "The One That Got Away",
+    "streams": 16127421
   },
   {
     "position": 153,
-    "artist": "Slayyyter",
-    "track": "brand new chanel$",
-    "streams": 55096
+    "artist": "Miguel",
+    "track": "Sure Thing",
+    "streams": 45702097
   },
   {
     "position": 154,
-    "artist": "Kings of Leon",
-    "track": "Sex on Fire",
-    "streams": 23161495
+    "artist": "HUNTR/X",
+    "track": "Golden (w/ EJae , AUDREY NUNA , REI AMI , KPop Demon Hunters Cast )",
+    "streams": 79024747
   },
   {
     "position": 155,
-    "artist": "Michael Jackson",
-    "track": "Billie Jean",
-    "streams": 29955332
+    "artist": "Faouzia",
+    "track": "UNETHICAL",
+    "streams": 2633223
   },
   {
     "position": 156,
-    "artist": "PinkPantheress",
-    "track": "Stateside + Zara Larsson (w/ Zara Larsson )",
-    "streams": 32034860
+    "artist": "Foo Fighters",
+    "track": "Everlong",
+    "streams": 33313953
   },
   {
     "position": 157,
-    "artist": "Dexter and The Moonrocks",
-    "track": "Freakinâ Out",
-    "streams": 16011166
+    "artist": "Taylor Swift",
+    "track": "Patient Zero",
+    "streams": 8373776
   },
   {
     "position": 158,
-    "artist": "Olivia Rodrigo",
-    "track": "cigarette smoke",
-    "streams": 3034080
+    "artist": "Don Toliver",
+    "track": "Company Pt. 4 (w/ USHER )",
+    "streams": 128305
   },
   {
     "position": 159,
-    "artist": "Kings of Leon",
-    "track": "Wait for Me",
-    "streams": 3861363
+    "artist": "Gigi Perez",
+    "track": "Sailor Song",
+    "streams": 84865211
   },
   {
     "position": 160,
-    "artist": "Tate McRae",
-    "track": "Sports car",
-    "streams": 54795402
+    "artist": "Morgan Wallen",
+    "track": "Been By Now",
+    "streams": 12060597
   },
   {
     "position": 161,
-    "artist": "Alyssa Grace",
-    "track": "bloodstream",
-    "streams": 9324181
+    "artist": "Justin Bieber",
+    "track": "DAISIES",
+    "streams": 54385483
   },
   {
     "position": 162,
-    "artist": "Hozier",
-    "track": "Too Sweet",
-    "streams": 109520951
+    "artist": "Harry Styles",
+    "track": "Coming Up Roses",
+    "streams": 4752738
   },
   {
     "position": 163,
-    "artist": "Teddy Swims",
-    "track": "Lose Control",
-    "streams": 130969766
+    "artist": "Olivia Rodrigo",
+    "track": "deja vu",
+    "streams": 34611653
   },
   {
     "position": 164,
-    "artist": "Chris Stapleton",
-    "track": "Tennessee Whiskey",
-    "streams": 106172139
+    "artist": "Don Toliver",
+    "track": "Headache",
+    "streams": 134399
   },
   {
     "position": 165,
-    "artist": "Post Malone",
-    "track": "I Had Some Help (Feat. Morgan Wallen) (w/ Morgan Wallen )",
-    "streams": 140845943
+    "artist": "Cody Johnson",
+    "track": "Take Me Back (Leave Me There)",
+    "streams": 7075199
   },
   {
     "position": 166,
-    "artist": "Taylor Swift",
-    "track": "Christmas Tree Farm",
-    "streams": 13701423
+    "artist": "Ella Fitzgerald",
+    "track": "Frosty The Snowman",
+    "streams": 9429667
   },
   {
     "position": 167,
-    "artist": "Shakira",
-    "track": "Dai Dai (w/ Burna Boy )",
-    "streams": 16161977
+    "artist": "Macklemore & Ryan Lewis",
+    "track": "Can't Hold Us (w/ Macklemore , Ryan Lewis , Ray Dalton )",
+    "streams": 85187119
   },
   {
     "position": 168,
-    "artist": "The Jackson 5",
-    "track": "I Saw Mommy Kissing Santa Claus",
-    "streams": 11491193
+    "artist": "Don Toliver",
+    "track": "Let's Get Back",
+    "streams": 123620
   },
   {
     "position": 169,
-    "artist": "A Boogie Wit da Hoodie",
-    "track": "Still Think About You",
-    "streams": 897897
+    "artist": "Bing Crosby",
+    "track": "Winter Wonderland - Remastered 2006",
+    "streams": 543789
   },
   {
     "position": 170,
-    "artist": "Steve Lacy",
-    "track": "oh yeah?",
-    "streams": 9334437
+    "artist": "*NSYNC",
+    "track": "Merry Christmas, Happy Holidays",
+    "streams": 11073649
   },
   {
     "position": 171,
-    "artist": "Britney Spears",
-    "track": "My Only Wish (This Year)",
-    "streams": 16987845
+    "artist": "Coldplay",
+    "track": "Christmas Lights",
+    "streams": 7905664
   },
   {
     "position": 172,
-    "artist": "Zach Bryan",
-    "track": "Pink Skies",
-    "streams": 83521230
+    "artist": "Noah Kahan",
+    "track": "The Great Divide",
+    "streams": 21548336
   },
   {
     "position": 173,
-    "artist": "comehelpglo",
-    "track": "onsra",
-    "streams": 6003492
+    "artist": "Bad Bunny",
+    "track": "DtMF",
+    "streams": 40420338
   },
   {
     "position": 174,
-    "artist": "The Pogues",
-    "track": "Fairytale of New York (w/ Kirsty MacColl )",
-    "streams": 11163827
+    "artist": "Hozier",
+    "track": "Too Sweet",
+    "streams": 109571960
   },
   {
     "position": 175,
-    "artist": "Morgan Wallen",
-    "track": "I Got Better",
-    "streams": 44964458
+    "artist": "Chris Stapleton",
+    "track": "Tennessee Whiskey",
+    "streams": 106222574
   },
   {
     "position": 176,
-    "artist": "CODE KUNST",
-    "track": "Love is Blind (Feat. Jung Kook of BTS) (w/ Jung Kook )",
-    "streams": 103217
+    "artist": "The Jackson 5",
+    "track": "Santa Claus Is Coming To Town",
+    "streams": 15567163
   },
   {
     "position": 177,
-    "artist": "Ella Langley",
-    "track": "I Can't Love You Anymore (w/ Morgan Wallen )",
-    "streams": 16757426
+    "artist": "Nickelback",
+    "track": "How You Remind Me",
+    "streams": 56646255
   },
   {
     "position": 178,
-    "artist": "Sam Barber",
-    "track": "Indigo (w/ Avery Anna )",
-    "streams": 33783041
+    "artist": "Teddy Swims",
+    "track": "Lose Control",
+    "streams": 131019884
   },
   {
     "position": 179,
-    "artist": "AC/DC",
-    "track": "Thunderstruck",
-    "streams": 46197175
+    "artist": "Dua Lipa",
+    "track": "Go Easy (from GTAVI: The Album) (w/ Grand Theft Auto VI )",
+    "streams": 950966
   },
   {
     "position": 180,
     "artist": "Rihanna",
     "track": "Don't Stop The Music",
-    "streams": 30199672
+    "streams": 30249486
   },
   {
     "position": 181,
-    "artist": "Lady Gaga",
-    "track": "Die With A Smile (w/ Bruno Mars )",
-    "streams": 104657058
+    "artist": "Perry Como",
+    "track": "(There's No Place Like) Home for the Holidays - 1959 Version",
+    "streams": 6354837
   },
   {
     "position": 182,
-    "artist": "Bing Crosby",
-    "track": "Do You Hear What I Hear? - Remastered 2006",
-    "streams": 3308019
+    "artist": "Tory Lanez",
+    "track": "The Color Violet",
+    "streams": 89779095
   },
   {
     "position": 183,
-    "artist": "Journey",
-    "track": "Don't Stop Believin' (2022 Remaster)",
-    "streams": 72849729
+    "artist": "Zara Larsson",
+    "track": "Midnight Sun",
+    "streams": 19325321
   },
   {
     "position": 184,
-    "artist": "Zara Larsson",
-    "track": "Midnight Sun",
-    "streams": 19276225
+    "artist": "Journey",
+    "track": "Don't Stop Believin' (2022 Remaster)",
+    "streams": 72898748
   },
   {
     "position": 185,
-    "artist": "Noah Kahan",
-    "track": "Northern Attitude",
-    "streams": 19273858
+    "artist": "PinkPantheress",
+    "track": "Stateside + Zara Larsson (w/ Zara Larsson )",
+    "streams": 32083751
   },
   {
     "position": 186,
-    "artist": "Evanescence",
-    "track": "Bring Me To Life",
-    "streams": 11952629
+    "artist": "Kings of Leon",
+    "track": "Sex on Fire",
+    "streams": 23210140
   },
   {
     "position": 187,
-    "artist": "BigXthaPlug",
-    "track": "Hell At Night (w/ Ella Langley )",
-    "streams": 22299362
+    "artist": "Post Malone",
+    "track": "I Had Some Help (Feat. Morgan Wallen) (w/ Morgan Wallen )",
+    "streams": 140894557
   },
   {
     "position": 188,
-    "artist": "HUNTR/X",
-    "track": "Golden (w/ EJae , AUDREY NUNA , REI AMI , KPop Demon Hunters Cast )",
-    "streams": 78970728
+    "artist": "Michael BublÃ©",
+    "track": "Winter Wonderland",
+    "streams": 2589844
   },
   {
     "position": 189,
-    "artist": "Dave",
-    "track": "Raindance (w/ Tems )",
-    "streams": 21921881
+    "artist": "Alyssa Grace",
+    "track": "bloodstream",
+    "streams": 9372537
   },
   {
     "position": 190,
-    "artist": "The Police",
-    "track": "Every Breath You Take",
-    "streams": 52385153
+    "artist": "Kings of Leon",
+    "track": "Wait for Me",
+    "streams": 3909350
   },
   {
     "position": 191,
-    "artist": "Bleachers",
-    "track": "Merry Christmas, Please Don't Call",
-    "streams": 1254153
+    "artist": "Lady Gaga",
+    "track": "Die With A Smile (w/ Bruno Mars )",
+    "streams": 104704928
   },
   {
     "position": 192,
-    "artist": "Riley Green",
-    "track": "Worst Way",
-    "streams": 45752955
+    "artist": "Buffalo Traffic Jam",
+    "track": "Fool's Gold",
+    "streams": 3671427
   },
   {
     "position": 193,
-    "artist": "F3miii",
-    "track": "NOBLE",
-    "streams": 14924581
+    "artist": "Ella Langley",
+    "track": "you look like you love me (w/ Riley Green )",
+    "streams": 30764580
   },
   {
     "position": 194,
-    "artist": "French Montana",
-    "track": "Unforgettable (w/ Swae Lee )",
-    "streams": 93660239
+    "artist": "Tate McRae",
+    "track": "Sports car",
+    "streams": 54842934
   },
   {
     "position": 195,
-    "artist": "Creedence Clearwater Revival",
-    "track": "Have You Ever Seen The Rain",
-    "streams": 83348874
+    "artist": "Daryl Hall & John Oates",
+    "track": "Jingle Bell Rock - Daryl's Version",
+    "streams": 13384055
   },
   {
     "position": 196,
-    "artist": "Feist",
-    "track": "My Moon My Man",
-    "streams": 1292822
+    "artist": "Creedence Clearwater Revival",
+    "track": "Have You Ever Seen The Rain",
+    "streams": 83396052
   },
   {
     "position": 197,
-    "artist": "Bruno Mars",
-    "track": "Risk It All",
-    "streams": 21876612
+    "artist": "Slayyyter",
+    "track": "brand new chanel$",
+    "streams": 102208
   },
   {
     "position": 198,
-    "artist": "Mazzy Star",
-    "track": "Fade Into You",
-    "streams": 12098403
+    "artist": "Queen",
+    "track": "Thank God It's Christmas",
+    "streams": 46970
   },
   {
     "position": 199,
-    "artist": "Lord Huron",
-    "track": "The Night We Met",
-    "streams": 76217740
+    "artist": "Morgan Wallen",
+    "track": "I Got Better",
+    "streams": 45011232
   },
   {
     "position": 200,
-    "artist": "Oasis",
-    "track": "Wonderwall - Remastered",
-    "streams": 15818908
+    "artist": "Michael BublÃ©",
+    "track": "Have Yourself a Merry Little Christmas",
+    "streams": 4777144
   }
 ]
